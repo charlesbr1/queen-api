@@ -6,9 +6,6 @@
     },
     {
       "path": "packages/queen-client"
-    },
-    {
-      "path": "packages/queen-server"
     }
   ]
 }

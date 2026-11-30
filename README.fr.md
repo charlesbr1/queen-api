@@ -2,7 +2,7 @@
 
 [English](README.md) · **Français**
 
-Queen API réunit un générateur d’avatars local et un SDK navigateur. Le générateur construit un portrait `.queen` affichable à partir d’une image de référence, avec des modèles de génération et des vérifications de qualité. Le SDK anime le visage et synchronise les mouvements des lèvres avec un enregistrement fourni. L’application peut aussi piloter la pose, le regard, les clignements et l’expression.
+Queen API réunit un générateur d’avatars local et un SDK navigateur TypeScript. Le générateur construit un portrait `.queen` affichable à partir d’une image de référence, avec des modèles de génération et des vérifications de qualité. Le SDK anime le visage et synchronise les mouvements des lèvres avec un enregistrement fourni. L’application peut aussi piloter la pose, le regard, les clignements et l’expression.
 
 [Guide de génération](docs/generation.fr.md) · [API HTTP](docs/http-api.fr.md) · [Format](docs/format.fr.md) · [API cliente](docs/client-api.fr.md) · [Parole et animation](docs/speech.fr.md) · [Démo navigateur](examples/browser/)
 
@@ -12,7 +12,7 @@ Queen API réunit un générateur d’avatars local et un SDK navigateur. Le gé
 | --- | --- |
 | <img src="docs/media/vesper-reference.png" alt="Portrait de référence de Vesper de face" width="360"> | <img src="docs/media/vesper-speaking.gif" alt="Visage de Vesper animé par Queen avec des lèvres synchronisées, un clignement et une rotation de tête" width="360"> |
 
-Le GIF silencieux a été rendu localement avec le SDK navigateur Queen. Une voix enregistrée et ses repères temporels pilotent les lèvres. Les mouvements de tête et le clignement sont commandés par l’application.
+L’image fixe est le frontal retenu pour produire l’avatar de Vesper. Le GIF silencieux a été rendu localement avec le SDK navigateur Queen. Une voix enregistrée et ses repères temporels pilotent les lèvres. Les mouvements de tête et le clignement sont commandés par l’application.
 
 ## Fonctionnement
 
@@ -23,7 +23,6 @@ Le GIF silencieux a été rendu localement avec le SDK navigateur Queen. Une voi
 | Générateur de portraits | Préparer la référence, acquérir et mesurer les vues et les expressions, calibrer les matériaux et la géométrie, puis encoder et vérifier l’archive. |
 | API HTTP locale | Mettre les générations en file, suivre leur progression, les annuler et fournir un résultat vérifié avec sa taille et son SHA-256. |
 | SDK navigateur | Afficher un portrait `.queen` en WebGL2, piloter le visage et synchroniser les lèvres et la mâchoire avec la lecture audio. |
-| Outils audio | Préparer le texte et les repères phonétiques. Les outils serveur aident à préparer l’audio et à l’aligner localement. |
 
 La génération et la lecture utilisent des environnements distincts. La chaîne photo native s’appuie sur une configuration macOS et des fichiers de modèles externes. La lecture nécessite un navigateur avec WebGL2, `createImageBitmap` et `OffscreenCanvas`. Le générateur peut conserver des étapes intermédiaires et reprendre un travail avec les mêmes entrées. Une archive vérifiée peut être ouverte dans le lecteur pour contrôler son apparence et son articulation. [Détail de la chaîne](docs/generation.fr.md)
 
@@ -61,9 +60,10 @@ Le SDK prépare l’articulation à partir de l’audio, de sa transcription et,
 
 - [`packages/queen-client`](packages/queen-client/) contient le lecteur et le moteur de rendu.
 - [`packages/queen-commons`](packages/queen-commons/) contient les contrats partagés d’archive et de parole.
-- [`packages/queen-server`](packages/queen-server/) contient les outils audio côté serveur.
 - [`tools/queen-generator`](tools/queen-generator/) contient le générateur et l’API locale.
 - Lancez `npm test` pour construire les paquets et exécuter les tests portables.
+
+Les statistiques de langage GitHub portent sur l’intégration du SDK et les contrats partagés. Le moteur de rendu facial utilise JavaScript. La chaîne de génération utilise JavaScript et Python.
 
 ## Licence
 

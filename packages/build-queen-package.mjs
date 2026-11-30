@@ -3,7 +3,7 @@ import { spawnSync } from "node:child_process";
 import { fileURLToPath } from "node:url";
 
 const name = process.argv[2];
-if (!["queen-client", "queen-server", "queen-commons"].includes(name)) {
+if (!["queen-client", "queen-commons"].includes(name)) {
   throw new Error("Unknown Queen package");
 }
 const directory = new URL(`./${name}/`, import.meta.url);

@@ -10,11 +10,10 @@
   },
   "workspaces": [
     "packages/queen-commons",
-    "packages/queen-client",
-    "packages/queen-server"
+    "packages/queen-client"
   ],
   "scripts": {
-    "build": "npm run build -w @cercle/queen-commons && npm run build -w @cercle/queen-client && npm run build -w @cercle/queen-server",
+    "build": "npm run build -w @cercle/queen-commons && npm run build -w @cercle/queen-client",
     "test": "npm run build && npm run test:sdk && npm run test:generator",
     "test:sdk": "npm run test -w @cercle/queen-commons && npm run test -w @cercle/queen-client",
     "test:generator": "npm --prefix tools/queen-generator test",

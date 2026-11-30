@@ -1,0 +1,10 @@
+# Scope the GitHub language summary to SDK integration and shared contracts.
+tools/queen-generator/** -linguist-detectable
+examples/** -linguist-detectable
+packages/*/examples/** -linguist-detectable
+packages/*/build/** -linguist-detectable
+packages/*/test/** -linguist-detectable
+
+# Keep the public head API in the summary, with renderer internals outside it.
+packages/queen-client/src/head/**/*.mjs -linguist-detectable
+packages/queen-client/src/head/webgpu/catalogue.generated.mjs linguist-generated

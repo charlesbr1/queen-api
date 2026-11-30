@@ -2,7 +2,7 @@
 
 **English** · [Français](README.fr.md)
 
-Queen API is a local avatar generation toolkit and browser SDK. The generator builds a renderable `.queen` portrait from a reference photo, subject to its generation models and quality checks. The browser SDK animates the portrait’s face and aligns lip articulation with a supplied voice recording. Pose, gaze, blinking, and expression can also be controlled by the application.
+Queen API is a local avatar generation toolkit and TypeScript browser SDK. The generator builds a renderable `.queen` portrait from a reference photo, subject to its generation models and quality checks. The browser SDK animates the portrait’s face and aligns lip articulation with a supplied voice recording. Pose, gaze, blinking, and expression can also be controlled by the application.
 
 [Generation guide](docs/generation.md) · [HTTP API](docs/http-api.md) · [Format](docs/format.md) · [Client API](docs/client-api.md) · [Speech and animation](docs/speech.md) · [Browser example](examples/browser/)
 
@@ -12,7 +12,7 @@ Queen API is a local avatar generation toolkit and browser SDK. The generator bu
 | --- | --- |
 | <img src="docs/media/vesper-reference.png" alt="Vesper reference portrait, facing the camera" width="360"> | <img src="docs/media/vesper-speaking.gif" alt="Vesper’s face animated by Queen with synchronized lip motion, a blink, and a head turn" width="360"> |
 
-The silent GIF was rendered locally with the Queen browser SDK. Its lip motion is driven by a recorded voice and its timing data. The head pose and blink are application controls.
+The still is the frontal reference selected to build Vesper’s avatar. The silent GIF was rendered locally with the Queen browser SDK. Its lip motion is driven by a recorded voice and its timing data. The head pose and blink are application controls.
 
 ## How Queen works
 
@@ -23,7 +23,6 @@ The silent GIF was rendered locally with the Queen browser SDK. Its lip motion i
 | Photo generator | Prepare the reference, acquire and measure views and expressions, calibrate materials and geometry, then encode and validate the avatar archive. |
 | Local HTTP API | Queue photo-to-avatar jobs, report status, cancel work, and let the client retrieve a validated result with a byte length and SHA-256 digest. |
 | Browser SDK | Render a `.queen` portrait with WebGL2, control face motion, and present lip and jaw movement on the voice playback clock. |
-| Audio tools | Prepare the transcript and phonetic timing for the renderer. On the server, helpers support local audio packaging and alignment workflows. |
 
 Generation and playback run in separate environments. The native photo pipeline uses a configured macOS toolchain and external model files. Playback uses a browser with WebGL2, `createImageBitmap`, and `OffscreenCanvas` support. The generator can preserve intermediate checkpoints and resume a job with matching inputs. A validated archive is ready to load, and its appearance and articulation can then be reviewed in the renderer. [Pipeline details](docs/generation.md)
 
@@ -61,9 +60,10 @@ The SDK prepares articulation from audio, its transcript, and optional word or p
 
 - [`packages/queen-client`](packages/queen-client/) contains the renderer and player.
 - [`packages/queen-commons`](packages/queen-commons/) contains shared archive and speech contracts.
-- [`packages/queen-server`](packages/queen-server/) contains server-side speech helpers.
 - [`tools/queen-generator`](tools/queen-generator/) contains the generator and local API.
 - Run `npm test` to build the packages and run the portable suites.
+
+GitHub’s language summary focuses on SDK integration and the shared contracts. The facial rendering backends use JavaScript, and the generation pipeline uses JavaScript and Python.
 
 ## License
 
