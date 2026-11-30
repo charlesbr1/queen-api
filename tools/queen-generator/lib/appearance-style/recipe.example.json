@@ -1,0 +1,15 @@
+{
+  "schema": "queen.makeup.mouth-paint.v1",
+  "inventory": "../inventaire/inventory.json",
+  "reference": { "file": "reference-rouge.jpg", "sha256": "REMPLACER_PAR_SHA256" },
+  "referenceMask": { "file": "reference-lips-rg.png", "sha256": "REMPLACER_PAR_SHA256" },
+  "calibrationMask": { "file": "base-lips-rg.png", "sha256": "REMPLACER_PAR_SHA256" },
+  "images": [
+    { "group": "portrait", "index": 0, "mask": { "file": "portrait-0-lips-rg.png", "sha256": "REMPLACER_PAR_SHA256" } },
+    { "group": "expressions", "index": 0, "mask": { "file": "expressions-0-lips-rg.png", "sha256": "REMPLACER_PAR_SHA256" } },
+    { "group": "expressions", "index": 1, "mask": { "file": "expressions-1-lips-rg.png", "sha256": "REMPLACER_PAR_SHA256" } },
+    { "group": "mouth", "index": 0, "mask": { "file": "mouth-0-lips-rg.png", "sha256": "REMPLACER_PAR_SHA256" } },
+    { "group": "volume", "index": 0, "mask": { "file": "volume-0-lips-rg.png", "sha256": "REMPLACER_PAR_SHA256" } },
+    { "group": "volume", "index": 1, "mask": { "file": "volume-1-lips-rg.png", "sha256": "REMPLACER_PAR_SHA256" } }
+  ]
+}

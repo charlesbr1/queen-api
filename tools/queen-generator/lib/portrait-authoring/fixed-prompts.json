@@ -1,0 +1,29 @@
+{
+  "schema": "queen.authored-pose-prompts.v1",
+  "preserveHead": "Preserve the same identity, facial proportions, skin texture, hairstyle, camera position, portrait crop, lighting and background. Keep the neck base and shoulders in their original position, visible within the original crop.",
+  "head": {
+    "left": "Edit this photograph: turn only the head {degrees} degrees toward the left side of the picture. The face is clearly turned, with the nose pointing left; both eyes remain visible. Keep the head upright, without raising or lowering the chin. The shoulders still face the camera.",
+    "right": "Edit this photograph: turn only the head {degrees} degrees toward the right side of the picture. The face is clearly turned, with the nose pointing right; both eyes remain visible. Keep the head upright, without raising or lowering the chin. The shoulders still face the camera.",
+    "up": "Edit this photograph: tilt only the head back at the neck by {degrees} degrees. Raise the chin so more of the underside of the nose and jaw is visible. Keep the face centered, without turning sideways or tilting toward either shoulder.",
+    "down": "Edit this photograph: bow only the head forward at the neck by {degrees} degrees. The chin moves toward the chest and the forehead leans toward the camera, revealing more of the top of the head. Keep the face centered, without turning sideways or tilting toward either shoulder."
+  },
+  "headExpression": "Both eyes stay naturally open and look directly into the camera, independently of the head orientation. Keep the lips fully closed and relaxed.",
+  "preserveExpression": "Keep the exact reference head angle, gaze, nose perspective, facial identity, skin texture, hair, neck, shoulders, crop and lighting. Preserve the natural shape and asymmetry of the lips. Change only the lips and the necessary lower-jaw motion.",
+  "expressions": {
+    "blink": "Edit only the eyelids in this photograph. Both eyes are gently and completely closed in a natural blink; the upper lids cover the pupils and the lower lids stay relaxed. Keep the exact head angle, eyebrows, nose, closed lips, jaw, identity, hair, neck, shoulders, crop and lighting.",
+    "frontOpen": "The same person is sustaining a clear ah vowel with a comfortable full speaking opening. Lower the jaw so a tall, clearly visible oval separates the relaxed upper and lower lips. Keep the mouth at its natural width, without smiling or stretching the lip corners.",
+    "angledOpen": "The same person is saying a relaxed ah vowel. The lower jaw drops naturally and the lips separate into a clearly visible, comfortably open oval. Keep the mouth at its natural width without smiling; the skull remains at exactly the reference angle."
+  },
+  "oral": {
+    "closed": "The upper and lower lips touch along the entire seam, including both corners, as the person hums mmm. Keep the mouth fully closed, with no visible opening.",
+    "frontSmall": "The person holds the middle of a spoken vowel. Lower the jaw to a moderate speaking position, halfway between closed and a comfortable full opening. The space between the lips is a clearly visible vertical oval, with the upper lip relaxed.",
+    "small": "The person begins a quiet spoken vowel. The jaw is slightly lowered and the lips are gently parted, leaving a small but clearly visible opening.",
+    "frontOpen": "The person sustains a clear open vowel. Lower the jaw to a comfortable full speaking opening, with a tall, clearly visible space between the relaxed lips.",
+    "open": "The person sustains a relaxed vowel. Lower the jaw naturally and keep a clearly open space between the lips, larger than a slightly parted mouth.",
+    "narrowClosed": "Gently round and narrow the closed lips, without protruding them. The seam stays completely closed.",
+    "wideClosed": "Gently spread the closed lip corners sideways, without smiling. The seam stays completely closed.",
+    "narrow": "Round and narrow the lips for oo; keep the specified opening clearly visible inside the rounded shape.",
+    "neutral": "Keep the lips at their natural resting width.",
+    "wide": "Spread the lip corners slightly sideways for eh, without smiling or thinning the upper lip."
+  }
+}

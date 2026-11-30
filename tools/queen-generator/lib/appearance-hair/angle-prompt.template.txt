@@ -1,0 +1,5 @@
+Use case: identity-preserve. One photographic angular observation of the same avatar.
+Image 1 is the exact authenticated native photo for this node and the edit target: {{ANGLE_DESCRIPTION}}. Preserve its head orientation, tilt, perspective, feature coordinates, face scale, camera framing and skin texture. Keep all the facial pixels in the same positions.
+Image 2 is the approved new FRONTAL MASTER. Use its new haircut, hair pigment, texture and placement behind/in front of the shoulders.
+Keep fine irregular individual fibres, small overlapping locks, stray hairs, subtle natural gloss, forehead baby hairs and the intended ear contact. No thick sculpted bundles, regular ribbons, uniform curls, smoothing, broad grey/brown highlights or relighting. The hair colour must remain consistent with the approved frontal across all views.
+Neutral closed mouth. Native transparent RGBA background with zero alpha in open spaces between strands and curls, fully opaque skin, natural partial alpha on fine hairs and continuous temple/ear/hair contact. No grey fringe or baked checkerboard. Same square crop as the angle target. One image, no text.

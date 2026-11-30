@@ -1,0 +1,43 @@
+:root {
+  color-scheme: dark;
+  font: 16px/1.5 system-ui, sans-serif;
+  color: #f6f1ff;
+  background: #15121b;
+  accent-color: #c4a5fa;
+}
+
+* { box-sizing: border-box; }
+body { margin: 0; }
+main { max-width: 68rem; margin: 0 auto; padding: clamp(1rem, 5vw, 3.5rem); }
+header { margin-bottom: 1.5rem; }
+h1 { margin: 0; font-size: clamp(2rem, 6vw, 3.75rem); line-height: 1.05; }
+p { margin: .65rem 0 0; color: #c9c0d4; }
+.brand { margin: 0 0 .35rem; color: #d6baff; font-weight: 700; }
+.layout { display: grid; grid-template-columns: minmax(0, 1.3fr) minmax(0, 1fr); gap: 1rem; align-items: start; }
+.preview, .controls { min-width: 0; border: 1px solid #473c53; border-radius: .9rem; background: #211b2a; padding: 1rem; }
+.portrait { display: grid; place-items: center; aspect-ratio: 1; border-radius: .55rem; overflow: hidden; background: radial-gradient(circle, #453651, #1b1722 72%); }
+.portrait p { margin: 1rem; text-align: center; }
+.portrait canvas { display: block; width: 100%; height: 100%; object-fit: contain; }
+.pose { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .75rem; margin-top: .75rem; }
+.pose input { display: block; width: 100%; }
+form { display: grid; gap: .5rem; }
+label, summary { font-weight: 650; }
+details { margin-top: 1rem; border-top: 1px solid #473c53; padding-top: 1rem; }
+summary { cursor: pointer; }
+details form { margin-top: .65rem; }
+#archive-form details { margin: .25rem 0; padding: .55rem 0; }
+#archive-form details[open] label { display: block; margin-top: .4rem; }
+#job-form p { margin: 0 0 .25rem; }
+input, button { min-width: 0; font: inherit; }
+input[type="text"], input[type="url"], input[type="password"], input[type="file"] {
+  width: 100%; border: 1px solid #665774; border-radius: .4rem; background: #18131e; color: inherit; padding: .55rem;
+}
+button { border: 1px solid #a388ca; border-radius: .4rem; padding: .45rem .75rem; background: #d5b9fe; color: #251936; font-weight: 700; cursor: pointer; }
+button:disabled { opacity: .45; cursor: default; }
+#cancel { background: transparent; color: #e3d2f8; }
+.actions { display: flex; gap: .5rem; flex-wrap: wrap; }
+#status:empty { display: none; }
+#status { overflow-wrap: anywhere; }
+#status[data-error] { color: #ffc4cb; }
+:focus-visible { outline: 2px solid #f2dcff; outline-offset: 3px; }
+@media (max-width: 46rem) { .layout { grid-template-columns: minmax(0, 1fr); } }

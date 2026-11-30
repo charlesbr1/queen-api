@@ -1,0 +1,5 @@
+(version 1)
+(allow default)
+(deny network*)
+(deny file-read* (require-all (regex #".*[.](p|queen)(/.*)?$") (require-not (subpath (param "WRITE_ROOT")))))
+(deny file-write* (require-not (require-any (subpath (param "WRITE_ROOT")) (literal "/dev/null"))))

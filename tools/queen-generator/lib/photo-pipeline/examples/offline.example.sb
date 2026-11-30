@@ -1,0 +1,13 @@
+; EXAMPLE ONLY: must be reviewed/proved by the caller for its local runtime.
+; Preflight verifies bytes and WRITE_ROOT binding; it does not execute policy probes.
+(version 1)
+(deny default)
+(allow process*)
+(allow mach-lookup)
+(allow sysctl-read)
+(allow file-read*)
+(deny network*)
+(deny file-read* (regex "(?i)\\.(p|queen)(/|$)"))
+; Compiler-owned outputs can be read inside the supplied fresh-job scope.
+(allow file-read* (subpath (param "WRITE_ROOT")))
+(allow file-write* (subpath (param "WRITE_ROOT")))

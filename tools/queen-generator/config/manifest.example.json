@@ -1,0 +1,494 @@
+{
+  "schema": "queen.head.photo-manifest.v1",
+  "runtime": {
+    "writeRoot": "../output",
+    "executables": {
+      "pythonImages": "../toolchain/python/images/bin/python",
+      "node": "/opt/homebrew/bin/node",
+      "python": "../toolchain/python/scientific/bin/python",
+      "pythonFlux": "../toolchain/python/flux/bin/python",
+      "pythonMatting": "../toolchain/python/matting/bin/python",
+      "vision": "../toolchain/bin/vision-landmarks",
+      "mask": "../toolchain/bin/vision-person-mask",
+      "cwebp": "/opt/homebrew/bin/cwebp",
+      "pythonScientific": "../toolchain/python/scientific/bin/python",
+      "pythonEyelids": "../toolchain/python/eyelids/bin/python",
+      "rife": "../toolchain/rife/bin/rife-metal"
+    },
+    "sources": {
+      "photoCore": "../python/photo_preparation.py",
+      "headCore": "../python/head_photo_preparation.py",
+      "prepare": "../lib/photo-pipeline/python/prepare-head-photo.py",
+      "flux": "../python/generate_raw_photo_views.py",
+      "fluxSupport": "../python/generate_flux_views.py",
+      "bank": "../python/bank_from_raw.py",
+      "observedPrepare": "../python/prepare_observed_head.py",
+      "fit": "../python/fit_head_grid.py",
+      "media": "../python/prepare_head_media.py",
+      "compile": "../lib/nodal2d/compile-observed-head.mjs",
+      "expressionFlux": "../python/generate_expression_views.py",
+      "expressionPrepare": "../python/prepare_expression_tracks.py",
+      "expressionFit": "../python/fit_expression_meshes.py",
+      "expressionCompile": "../lib/nodal2d/compile-expression-tracks.mjs",
+      "eyelidMeasure": "../python/measure_native_expressions.py",
+      "eyelidModel": "../toolchain/models/face_landmarker.task",
+      "rifeModel": "../toolchain/rife/share/rife-metal/rife-v4.26.rmw",
+      "poseMeasure": "../python/measure_native_pose.py",
+      "stablePrepare": "../python/prepare_stable_appearance.py",
+      "stableGuides": "../python/prepare_stable_guides.py",
+      "stableRepair": "../python/generate_stable_repairs.py",
+      "faceTopology": "../python/native-face-topology.json",
+      "faceParserCode": "../toolchain/face-parser/bisenet.py",
+      "faceParserWeights": "../toolchain/models/parsing_bisenet.pth",
+      "sourceSubjectCore": "../python/source_subject_mask.py"
+    },
+    "dependencies": [
+      "../python/head_matting.py",
+      "../python/prepare_head_media.py",
+      "../lib/nodal2d",
+      "../python/observed_bank.py",
+      "../python/expression_tracks.py",
+      "../../../packages/queen-client/src/head/nodal2d",
+      "../python/expression_measurements.py",
+      "../toolchain/face-parser",
+      "../toolchain/rife/share/rife-metal",
+      "../../../packages/queen-client/src/head/stable-appearance",
+      "../lib/portrait-authoring/python/closed_head_contour.py",
+      "../lib/portrait-authoring/python/closed_lips.py"
+    ],
+    "weights": [
+      {
+        "path": "../toolchain/weights/ce0d934f24652ca44c43bb75f29337dbe7d9073a0eac8eeccf2d735330e3e541",
+        "sha256": "ce0d934f24652ca44c43bb75f29337dbe7d9073a0eac8eeccf2d735330e3e541",
+        "bytes": 2135435091
+      },
+      {
+        "path": "../toolchain/weights/8aeafe3b9e0d6d91d9b5f29bc2c5bcfc65d0b6af1643a83c82e89bc5d0b4913a",
+        "sha256": "8aeafe3b9e0d6d91d9b5f29bc2c5bcfc65d0b6af1643a83c82e89bc5d0b4913a",
+        "bytes": 127582109
+      },
+      {
+        "path": "../toolchain/weights/473013582eda6d5e53c303a266e3c06319584d6d872349356676c61976a76341",
+        "sha256": "473013582eda6d5e53c303a266e3c06319584d6d872349356676c61976a76341",
+        "bytes": 51332
+      },
+      {
+        "path": "../toolchain/weights/a55ee1b1660128b7098723e0abcd92caa0788061051c62d51cbe87d9cf1974d8",
+        "sha256": "a55ee1b1660128b7098723e0abcd92caa0788061051c62d51cbe87d9cf1974d8",
+        "bytes": 4168
+      },
+      {
+        "path": "../toolchain/weights/be75606093db2094d7cd20f3c2f385c212750648bd6ea4fb2bf507a6a4c55506",
+        "sha256": "be75606093db2094d7cd20f3c2f385c212750648bd6ea4fb2bf507a6a4c55506",
+        "bytes": 11422650
+      },
+      {
+        "path": "../toolchain/weights/12d954e6dd43cefa344345292406442871ea7f3237065d2f068f6a0402f92bf6",
+        "sha256": "12d954e6dd43cefa344345292406442871ea7f3237065d2f068f6a0402f92bf6",
+        "bytes": 703
+      },
+      {
+        "path": "../toolchain/weights/e41477939bd671e513b2e0cbf296ab315eaf6552654483ede0ac049b4537bca7",
+        "sha256": "e41477939bd671e513b2e0cbf296ab315eaf6552654483ede0ac049b4537bca7",
+        "bytes": 2145323701
+      },
+      {
+        "path": "../toolchain/weights/0bcdef7560025d155128152e1135aa7db53c1c8f352bc209d02ffa11d710d8b4",
+        "sha256": "0bcdef7560025d155128152e1135aa7db53c1c8f352bc209d02ffa11d710d8b4",
+        "bytes": 34727730
+      },
+      {
+        "path": "../toolchain/weights/39b4b575326064b262f294c63c5db6ceb27c05e5d6131002f4829c83a1ace96e",
+        "sha256": "39b4b575326064b262f294c63c5db6ceb27c05e5d6131002f4829c83a1ace96e",
+        "bytes": 26908
+      },
+      {
+        "path": "../toolchain/weights/3bcd0e35c46efb728378e6a8a07f2bfb2aabda1d992f138cd098ffb670236bd5",
+        "sha256": "3bcd0e35c46efb728378e6a8a07f2bfb2aabda1d992f138cd098ffb670236bd5",
+        "bytes": 165107912
+      },
+      {
+        "path": "../toolchain/weights/a7849ede655020cc52cde4aca036a9612596a24fbb68dde763f3c9ef9c43fed2",
+        "sha256": "a7849ede655020cc52cde4aca036a9612596a24fbb68dde763f3c9ef9c43fed2",
+        "bytes": 17547
+      },
+      {
+        "path": "../toolchain/weights/01c6ce74e26a3b2eb3430eb2c0bdb490e2725cb2f2bf6136c2b0e98148bc0ee1",
+        "sha256": "01c6ce74e26a3b2eb3430eb2c0bdb490e2725cb2f2bf6136c2b0e98148bc0ee1",
+        "bytes": 11347088
+      },
+      {
+        "path": "../toolchain/weights/468e13ca13a9b43cc0881a9f99083a430e9c0a38abd935431d1c28ee94b26567",
+        "sha256": "468e13ca13a9b43cc0881a9f99083a430e9c0a38abd935431d1c28ee94b26567",
+        "bytes": 53289463
+      }
+    ],
+    "env": {
+      "PATH": "/opt/homebrew/bin:/usr/bin:/bin",
+      "PYTHONPATH": "../python",
+      "HF_HUB_CACHE": "../toolchain/huggingface/hub",
+      "DEVELOPER_DIR": "/Library/Developer/CommandLineTools",
+      "CC": "/Library/Developer/CommandLineTools/usr/bin/clang",
+      "CXX": "/Library/Developer/CommandLineTools/usr/bin/clang++",
+      "SDKROOT": "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk",
+      "MACOSX_DEPLOYMENT_TARGET": "15.0",
+      "MFLUX_MLX_CACHE_LIMIT_GB": "0.25"
+    },
+    "sandbox": {
+      "executable": "/usr/bin/sandbox-exec",
+      "args": [
+        "-f",
+        "{sandboxProfile}",
+        "-D",
+        "WRITE_ROOT={writeRoot}"
+      ],
+      "profile": "offline-native.sb",
+      "profileSha256": "2a3e2e552990fc5ab94098a0c9ff126bde64c00f5b09041faa63d87a49823d65",
+      "networkDenied": true,
+      "writesConfined": true,
+      "packReadsDenied": true
+    },
+    "recipe": {
+      "head": "raw-photo-observation-review-v1",
+      "flux": {
+        "model": "AbstractFramework/flux.2-klein-4b-4bit",
+        "revision": "4540c0084d0bcfdd29b19a2b0f62c77bef18f5bd",
+        "mlxGen": "0.38.0",
+        "steps": 4,
+        "guidance": 1,
+        "seed": 86,
+        "size": [
+          768,
+          768
+        ],
+        "inputMode": "original-photo-only",
+        "helperSha256": "b130a0fd2eea63b4c2526a3cbb96c7e7ff24a138bcc742d6c205f52c20e52296",
+        "fixedHelperSha256": "75088f3b2671a05e8050f913e1ae04961115a3007e22c5a1bf2a79b774beadfd",
+        "scheduler": "flow_match_euler_discrete",
+        "canvasPolicy": "source-aspect"
+      },
+      "rawRequests": [
+        {
+          "pointId": 5,
+          "yaw": -22,
+          "pitch": 0,
+          "prompt": "Edit the head pose in this exact photograph. Rotate ONLY the head toward the LEFT side of the picture by about 22 degrees relative to the original photograph. Keep the original upright head inclination: do not lift or tuck the chin. No upward or downward nod. No tilt toward either shoulder. Both eyes remain visible. Preserve the exact person, facial proportions, haircut, skin, original camera position, framing, scale, neck base, shoulders, lighting and plain medium gray background. Eyes open and looking at the camera. Lips relaxed and fully closed. Photorealistic."
+        },
+        {
+          "pointId": 13,
+          "yaw": 22,
+          "pitch": 0,
+          "prompt": "Edit the head pose in this exact photograph. Rotate ONLY the head toward the RIGHT side of the picture by about 22 degrees relative to the original photograph. Keep the original upright head inclination: do not lift or tuck the chin. No upward or downward nod. No tilt toward either shoulder. Both eyes remain visible. Preserve the exact person, facial proportions, haircut, skin, original camera position, framing, scale, neck base, shoulders, lighting and plain medium gray background. Eyes open and looking at the camera. Lips relaxed and fully closed. Photorealistic."
+        },
+        {
+          "pointId": 10,
+          "yaw": 0,
+          "pitch": -14,
+          "prompt": "Edit the head pose in this exact photograph. Make a small centered UPWARD nod of about 14 degrees relative to the original photograph. Rotate at the neck only. The nose still points to the center of the picture: no sideways turn and no tilt toward either shoulder. Both eyes stay open with the gaze directed toward the camera. Preserve the exact person, facial proportions, haircut, skin, original camera position, framing, scale, neck base, shoulders, lighting and plain medium gray background. Eyes open and looking at the camera. Lips relaxed and fully closed. Photorealistic."
+        },
+        {
+          "pointId": 1,
+          "yaw": 0,
+          "pitch": 14,
+          "prompt": "She lowers her entire face to look toward her chest, bowing her head forward 15 degrees. Her chin approaches her neck. Her forehead moves forward, the top of her hair is more visible, the underside of her nose is hidden. The nose stays on the vertical centerline. Preserve her identity, hair, skin, camera, shoulders, lighting and gray background. Closed relaxed lips. Both eyes open with pupils looking at the viewer."
+        }
+      ],
+      "observedBank": {
+        "routes": [
+          {
+            "pointId": 5,
+            "control": [
+              -1,
+              0
+            ],
+            "label": "Gauche"
+          },
+          {
+            "pointId": 10,
+            "control": [
+              0,
+              -1
+            ],
+            "label": "T\u00eate relev\u00e9e"
+          },
+          {
+            "pointId": 13,
+            "control": [
+              1,
+              0
+            ],
+            "label": "Droite"
+          },
+          {
+            "pointId": 1,
+            "control": [
+              0,
+              1
+            ],
+            "label": "Nouvelle baisse mod\u00e9r\u00e9e"
+          }
+        ],
+        "topology": [
+          [
+            0,
+            1,
+            2
+          ],
+          [
+            0,
+            2,
+            3
+          ],
+          [
+            0,
+            3,
+            4
+          ],
+          [
+            0,
+            4,
+            1
+          ]
+        ],
+        "boundarySpan": 210,
+        "coverageInterpolation": "signed-distance-native-alpha-v1"
+      },
+      "expressionTracks": [
+        {
+          "id": "frontal-mouth",
+          "anchor": 0,
+          "channel": "jawOpen",
+          "amount": 1,
+          "label": "Bouche frontale plus ouverte",
+          "prompt": "Photograph this same person at the full open stage of saying AH naturally. Lower the jaw comfortably, with relaxed lips forming an open oval. Keep the head facing the camera at exactly the original angle. Preserve the person's identity, natural lip shape, eyes, skin, hair, shoulders, lighting, framing and background."
+        },
+        {
+          "id": "frontal-blink",
+          "anchor": 0,
+          "channel": "blink",
+          "amount": 1,
+          "label": "Clignement frontal natif",
+          "prompt": "Photograph this exact person at the exact same frontal head angle, position, scale and lighting. Both eyes are gently CLOSED in a normal blink. The upper eyelids cover the pupils; the lower eyelids stay relaxed. Keep their exact face shape, eyebrows, nose, closed lips, jaw, hair, neck, shoulders and gray background unchanged. Only the eyelids move. Photorealistic."
+        },
+        {
+          "id": "down-mouth",
+          "anchor": 4,
+          "channel": "jawOpen",
+          "amount": 1,
+          "label": "Bouche baiss\u00e9e plus ouverte",
+          "prompt": "Edit this exact photograph, preserving precisely the SAME DOWNWARD HEAD ANGLE and gaze. Open their mouth for a relaxed spoken ah, with a CLEAR BUT MODEST vertical gap between the upper and lower teeth. Lower their jaw slightly further than a barely parted mouth. their lips are naturally separated and relaxed, not smiling, not shouting. Keep their upper lip shape, forehead, nose, eyes, eyebrows, facial proportions, haircut, neck, shoulders, lighting, framing, scale and gray background unchanged. Only the lips, lower jaw and chin move naturally. Photorealistic."
+        },
+        {
+          "id": "left-mouth",
+          "anchor": 1,
+          "channel": "jawOpen",
+          "amount": 1,
+          "label": "left-mouth",
+          "prompt": "Edit this exact photograph of this person, preserving the exact same head angle, position, perspective and gaze shown in this photograph. Open the mouth for a relaxed spoken ah, with a clear but modest vertical gap between the upper and lower teeth. The lips are naturally separated, relaxed, not smiling, not shouting. Keep the exact identity, upper lip shape, eyes, eyebrows, nose, skin details, hairstyle, neck, shoulders, lighting, framing, scale and gray background unchanged. Only the lips, lower jaw and chin move naturally. Photorealistic."
+        },
+        {
+          "id": "left-blink",
+          "anchor": 1,
+          "channel": "blink",
+          "amount": 1,
+          "label": "left-blink",
+          "prompt": "Edit this exact photograph of this person, preserving the exact same head angle, position, perspective and gaze shown in this photograph. Both eyes are gently fully CLOSED together in a normal natural blink. The upper eyelids cover the pupils completely. The lower eyelids are relaxed. Keep the exact face shape, eyebrows, nose, closed lips, jaw, hair, neck, shoulders, lighting, framing, scale and gray background unchanged. Only the eyelids move. Photorealistic."
+        },
+        {
+          "id": "up-mouth",
+          "anchor": 2,
+          "channel": "jawOpen",
+          "amount": 1,
+          "label": "up-mouth",
+          "prompt": "Edit this exact photograph of this person, preserving the exact same head angle, position, perspective and gaze shown in this photograph. Open the mouth for a relaxed spoken ah, with a clear but modest vertical gap between the upper and lower teeth. The lips are naturally separated, relaxed, not smiling, not shouting. Keep the exact identity, upper lip shape, eyes, eyebrows, nose, skin details, hairstyle, neck, shoulders, lighting, framing, scale and gray background unchanged. Only the lips, lower jaw and chin move naturally. Photorealistic."
+        },
+        {
+          "id": "up-blink",
+          "anchor": 2,
+          "channel": "blink",
+          "amount": 1,
+          "label": "up-blink",
+          "prompt": "Edit this exact photograph of this person, preserving the exact same head angle, position, perspective and gaze shown in this photograph. Both eyes are gently fully CLOSED together in a normal natural blink. The upper eyelids cover the pupils completely. The lower eyelids are relaxed. Keep the exact face shape, eyebrows, nose, closed lips, jaw, hair, neck, shoulders, lighting, framing, scale and gray background unchanged. Only the eyelids move. Photorealistic."
+        },
+        {
+          "id": "right-mouth",
+          "anchor": 3,
+          "channel": "jawOpen",
+          "amount": 1,
+          "label": "right-mouth",
+          "prompt": "Edit this exact photograph of this person, preserving the exact same head angle, position, perspective and gaze shown in this photograph. Open the mouth for a relaxed spoken ah, with a clear but modest vertical gap between the upper and lower teeth. The lips are naturally separated, relaxed, not smiling, not shouting. Keep the exact identity, upper lip shape, eyes, eyebrows, nose, skin details, hairstyle, neck, shoulders, lighting, framing, scale and gray background unchanged. Only the lips, lower jaw and chin move naturally. Photorealistic."
+        },
+        {
+          "id": "right-blink",
+          "anchor": 3,
+          "channel": "blink",
+          "amount": 1,
+          "label": "right-blink",
+          "prompt": "Edit this exact photograph of this person, preserving the exact same head angle, position, perspective and gaze shown in this photograph. Both eyes are gently fully CLOSED together in a normal natural blink. The upper eyelids cover the pupils completely. The lower eyelids are relaxed. Keep the exact face shape, eyebrows, nose, closed lips, jaw, hair, neck, shoulders, lighting, framing, scale and gray background unchanged. Only the eyelids move. Photorealistic."
+        },
+        {
+          "id": "down-blink",
+          "anchor": 4,
+          "channel": "blink",
+          "amount": 1,
+          "label": "down-blink",
+          "prompt": "Edit this exact photograph of this person, preserving the exact same head angle, position, perspective and gaze shown in this photograph. Both eyes are gently fully CLOSED together in a normal natural blink. The upper eyelids cover the pupils completely. The lower eyelids are relaxed. Keep the exact face shape, eyebrows, nose, closed lips, jaw, hair, neck, shoulders, lighting, framing, scale and gray background unchanged. Only the eyelids move. Photorealistic."
+        }
+      ],
+      "expressionComposition": "native-local-features-v1",
+      "neutralViewPolicy": {
+        "schema": "queen.head.neutral-view-policy.v1",
+        "retries": [
+          {
+            "pointId": 5,
+            "attempts": [
+              {
+                "pointId": 5,
+                "yaw": -20,
+                "pitch": 0,
+                "prompt": "Photograph the same person at one controlled head angle. Rotate ONLY the head toward the LEFT side of the picture by about 20 degrees relative to the original photograph. Keep the original upright head inclination: do not lift or tuck the chin. No upward or downward nod. No tilt toward either shoulder. Both eyes remain visible. Preserve the exact person, facial proportions, haircut, skin, original camera position, framing, scale, neck base, shoulders, lighting and plain medium gray background. Eyes open and looking at the camera. Lips relaxed and fully closed. Photorealistic."
+              },
+              {
+                "pointId": 5,
+                "yaw": -24,
+                "pitch": 0,
+                "prompt": "Change only the head orientation, keeping every other feature of this original portrait. Rotate ONLY the head toward the LEFT side of the picture by about 24 degrees relative to the original photograph. Keep the original upright head inclination: do not lift or tuck the chin. No upward or downward nod. No tilt toward either shoulder. Both eyes remain visible. Preserve the exact person, facial proportions, haircut, skin, original camera position, framing, scale, neck base, shoulders, lighting and plain medium gray background. Eyes open and looking at the camera. Lips relaxed and fully closed. Photorealistic."
+              },
+              {
+                "pointId": 5,
+                "yaw": -22,
+                "pitch": 0,
+                "prompt": "A realistic portrait of this person holding a precise, isolated head movement. Rotate ONLY the head toward the LEFT side of the picture by about 22 degrees relative to the original photograph. Keep the original upright head inclination: do not lift or tuck the chin. No upward or downward nod. No tilt toward either shoulder. Both eyes remain visible. Preserve the exact person, facial proportions, haircut, skin, original camera position, framing, scale, neck base, shoulders, lighting and plain medium gray background. Eyes open and looking at the camera. Lips relaxed and fully closed. Photorealistic."
+              }
+            ]
+          },
+          {
+            "pointId": 13,
+            "attempts": [
+              {
+                "pointId": 13,
+                "yaw": 20,
+                "pitch": 0,
+                "prompt": "Photograph the same person at one controlled head angle. Rotate ONLY the head toward the RIGHT side of the picture by about 20 degrees relative to the original photograph. Keep the original upright head inclination: do not lift or tuck the chin. No upward or downward nod. No tilt toward either shoulder. Both eyes remain visible. Preserve the exact person, facial proportions, haircut, skin, original camera position, framing, scale, neck base, shoulders, lighting and plain medium gray background. Eyes open and looking at the camera. Lips relaxed and fully closed. Photorealistic."
+              },
+              {
+                "pointId": 13,
+                "yaw": 24,
+                "pitch": 0,
+                "prompt": "Change only the head orientation, keeping every other feature of this original portrait. Rotate ONLY the head toward the RIGHT side of the picture by about 24 degrees relative to the original photograph. Keep the original upright head inclination: do not lift or tuck the chin. No upward or downward nod. No tilt toward either shoulder. Both eyes remain visible. Preserve the exact person, facial proportions, haircut, skin, original camera position, framing, scale, neck base, shoulders, lighting and plain medium gray background. Eyes open and looking at the camera. Lips relaxed and fully closed. Photorealistic."
+              },
+              {
+                "pointId": 13,
+                "yaw": 22,
+                "pitch": 0,
+                "prompt": "A realistic portrait of this person holding a precise, isolated head movement. Rotate ONLY the head toward the RIGHT side of the picture by about 22 degrees relative to the original photograph. Keep the original upright head inclination: do not lift or tuck the chin. No upward or downward nod. No tilt toward either shoulder. Both eyes remain visible. Preserve the exact person, facial proportions, haircut, skin, original camera position, framing, scale, neck base, shoulders, lighting and plain medium gray background. Eyes open and looking at the camera. Lips relaxed and fully closed. Photorealistic."
+              }
+            ]
+          },
+          {
+            "pointId": 10,
+            "attempts": [
+              {
+                "pointId": 10,
+                "yaw": 0,
+                "pitch": -12,
+                "prompt": "Photograph the same person at one controlled head angle. Make a small centered UPWARD nod of about 12 degrees relative to the original photograph. Rotate at the neck only. The nose still points to the center of the picture: no sideways turn and no tilt toward either shoulder. Both eyes stay open with the gaze directed toward the camera. Preserve the exact person, facial proportions, haircut, skin, original camera position, framing, scale, neck base, shoulders, lighting and plain medium gray background. Eyes open and looking at the camera. Lips relaxed and fully closed. Photorealistic."
+              },
+              {
+                "pointId": 10,
+                "yaw": 0,
+                "pitch": -16,
+                "prompt": "Change only the head orientation, keeping every other feature of this original portrait. Make a small centered UPWARD nod of about 16 degrees relative to the original photograph. Rotate at the neck only. The nose still points to the center of the picture: no sideways turn and no tilt toward either shoulder. Both eyes stay open with the gaze directed toward the camera. Preserve the exact person, facial proportions, haircut, skin, original camera position, framing, scale, neck base, shoulders, lighting and plain medium gray background. Eyes open and looking at the camera. Lips relaxed and fully closed. Photorealistic."
+              },
+              {
+                "pointId": 10,
+                "yaw": 0,
+                "pitch": -14,
+                "prompt": "A realistic portrait of this person holding a precise, isolated head movement. Make a small centered UPWARD nod of about 14 degrees relative to the original photograph. Rotate at the neck only. The nose still points to the center of the picture: no sideways turn and no tilt toward either shoulder. Both eyes stay open with the gaze directed toward the camera. Preserve the exact person, facial proportions, haircut, skin, original camera position, framing, scale, neck base, shoulders, lighting and plain medium gray background. Eyes open and looking at the camera. Lips relaxed and fully closed. Photorealistic."
+              }
+            ]
+          },
+          {
+            "pointId": 1,
+            "attempts": [
+              {
+                "pointId": 1,
+                "yaw": 0,
+                "pitch": 12,
+                "prompt": "Photograph the same person at one controlled head angle. Make a small centered DOWNWARD nod of about 12 degrees relative to the original photograph. Rotate at the neck only. The nose still points to the center of the picture: no sideways turn and no tilt toward either shoulder. Both eyes stay open with the gaze directed toward the camera. Preserve the exact person, facial proportions, haircut, skin, original camera position, framing, scale, neck base, shoulders, lighting and plain medium gray background. Eyes open and looking at the camera. Lips relaxed and fully closed. Photorealistic."
+              },
+              {
+                "pointId": 1,
+                "yaw": 0,
+                "pitch": 16,
+                "prompt": "Change only the head orientation, keeping every other feature of this original portrait. Make a small centered DOWNWARD nod of about 16 degrees relative to the original photograph. Rotate at the neck only. The nose still points to the center of the picture: no sideways turn and no tilt toward either shoulder. Both eyes stay open with the gaze directed toward the camera. Preserve the exact person, facial proportions, haircut, skin, original camera position, framing, scale, neck base, shoulders, lighting and plain medium gray background. Eyes open and looking at the camera. Lips relaxed and fully closed. Photorealistic."
+              },
+              {
+                "pointId": 1,
+                "yaw": 0,
+                "pitch": 14,
+                "prompt": "A realistic portrait of this person holding a precise, isolated head movement. Make a small centered DOWNWARD nod of about 14 degrees relative to the original photograph. Rotate at the neck only. The nose still points to the center of the picture: no sideways turn and no tilt toward either shoulder. Both eyes stay open with the gaze directed toward the camera. Preserve the exact person, facial proportions, haircut, skin, original camera position, framing, scale, neck base, shoulders, lighting and plain medium gray background. Eyes open and looking at the camera. Lips relaxed and fully closed. Photorealistic."
+              }
+            ]
+          }
+        ]
+      },
+      "nativePosePolicy": {
+        "schema": "queen.native-pose-policy.v3",
+        "minimumPitchDelta": 10,
+        "maximumPitchDelta": 24,
+        "minimumYawDelta": 16,
+        "maximumYawDelta": 32,
+        "maximumOffAxisDelta": 8,
+        "maximumRollDelta": 6,
+        "targetYawDelta": 22,
+        "targetPitchDelta": 14,
+        "commonDegreesPerUnit": {
+          "yaw": 16,
+          "pitch": 9
+        },
+        "retryStrategy": "measured-bank-feedback-v1"
+      },
+      "nativeAcquisition": {
+        "schema": "queen.head.acquisition-policy.v1",
+        "attempts": 1,
+        "prompt": "Edit the FIRST photograph. Preserve its exact head pose, camera, framing and already closed lips. Open both eyes naturally toward the camera. Use the SECOND photograph only to preserve the same eye identity, iris color, pupil size and relaxed eye shape. Lift the upper eyelids naturally without a surprised expression. Preserve the first photograph's eyebrows, nose, face proportions, skin, hair, neck, lighting and gray background. Photorealistic."
+      },
+      "nativeNeutralCorrection": {
+        "schema": "queen.native-neutral-correction-policy.v1",
+        "prompt": "Edit ONLY the eyelids, gaze and lips in this exact photograph. Open both eyes, with the irises clearly visible and the pupils directed at the viewer. Gently close the lips. Preserve the PRECISE current head tilt and camera angle. Preserve exactly the same face identity, forehead, nose, cheeks, chin, facial shape, hair, neck, shoulders, framing, scale, gray background and lighting. No head rotation. Photorealistic."
+      },
+      "stableAppearance": {
+        "schema": "queen.stable-appearance.recipe.v3",
+        "surface": "continuous-reference-depth-v1",
+        "appearance": "bounded-native-lateral-v1",
+        "expressions": "surface-attached-reference-v2",
+        "sourceMaskRefinement": "semantic-subject-support-v1",
+        "headGridExterior": "reference-v1",
+        "degreesPerUnit": 9,
+        "maximumRepairPoseDrift": 3,
+        "repairControls": [],
+        "motionRig": "measured-face-motion-v1"
+      }
+    },
+    "graceMs": 1000,
+    "timeoutMs": 3600000,
+    "commands": {
+      "fluxRaw": {
+        "executable": "pythonFlux",
+        "args": [
+          "{source.flux}",
+          "--manifest",
+          "{manifest}",
+          "--output",
+          "{out}"
+        ]
+      }
+    }
+  },
+  "template": {
+    "resources": "framing/no-template-blobs.json",
+    "landmarks": "framing/head-layout-vision87.json",
+    "validationWeights": "framing/no-template-weights.json"
+  }
+}

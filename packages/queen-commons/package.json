@@ -1,0 +1,94 @@
+{
+  "name": "@cercle/queen-commons",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "license": "MIT",
+  "description": "Shared Queen archive and speech contracts",
+  "files": [
+    "dist"
+  ],
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    },
+    "./speech": {
+      "types": "./dist/speech.d.ts",
+      "import": "./dist/speech.js"
+    },
+    "./archive": {
+      "types": "./dist/archive.d.ts",
+      "import": "./dist/archive.js"
+    },
+    "./internal/buddy/motion/queens-motion-layout": {
+      "types": "./dist/buddy/motion/queens-motion-layout.d.ts",
+      "import": "./dist/buddy/motion/queens-motion-layout.js"
+    },
+    "./internal/buddy/speech/speech-sample-time": {
+      "types": "./dist/buddy/speech/speech-sample-time.d.ts",
+      "import": "./dist/buddy/speech/speech-sample-time.js"
+    },
+    "./internal/buddy/speech/word-alignment": {
+      "types": "./dist/buddy/speech/word-alignment.d.ts",
+      "import": "./dist/buddy/speech/word-alignment.js"
+    },
+    "./internal/engine/speech/english-pronunciation": {
+      "types": "./dist/engine/speech/english-pronunciation.d.ts",
+      "import": "./dist/engine/speech/english-pronunciation.js"
+    },
+    "./internal/engine/speech/german-pronunciation": {
+      "types": "./dist/engine/speech/german-pronunciation.d.ts",
+      "import": "./dist/engine/speech/german-pronunciation.js"
+    },
+    "./internal/engine/speech/ipa-visual-phone": {
+      "types": "./dist/engine/speech/ipa-visual-phone.d.ts",
+      "import": "./dist/engine/speech/ipa-visual-phone.js"
+    },
+    "./internal/engine/speech/italian-pronunciation": {
+      "types": "./dist/engine/speech/italian-pronunciation.d.ts",
+      "import": "./dist/engine/speech/italian-pronunciation.js"
+    },
+    "./internal/engine/speech/portuguese-pronunciation": {
+      "types": "./dist/engine/speech/portuguese-pronunciation.d.ts",
+      "import": "./dist/engine/speech/portuguese-pronunciation.js"
+    },
+    "./internal/engine/speech/pronounceable-speech": {
+      "types": "./dist/engine/speech/pronounceable-speech.d.ts",
+      "import": "./dist/engine/speech/pronounceable-speech.js"
+    },
+    "./internal/engine/speech/spanish-pronunciation": {
+      "types": "./dist/engine/speech/spanish-pronunciation.d.ts",
+      "import": "./dist/engine/speech/spanish-pronunciation.js"
+    },
+    "./internal/engine/speech/speech-language": {
+      "types": "./dist/engine/speech/speech-language.d.ts",
+      "import": "./dist/engine/speech/speech-language.js"
+    },
+    "./internal/engine/speech/visual-pronunciation": {
+      "types": "./dist/engine/speech/visual-pronunciation.d.ts",
+      "import": "./dist/engine/speech/visual-pronunciation.js"
+    },
+    "./internal/speech-text-contract": {
+      "types": "./dist/speech-text-contract.d.ts",
+      "import": "./dist/speech-text-contract.js"
+    },
+    "./internal/tts-text-segmentation": {
+      "types": "./dist/tts-text-segmentation.d.ts",
+      "import": "./dist/tts-text-segmentation.js"
+    },
+    "./internal/unicode-text-normalization": {
+      "types": "./dist/unicode-text-normalization.d.ts",
+      "import": "./dist/unicode-text-normalization.js"
+    },
+    "./internal/word-alignment-wire": {
+      "types": "./dist/word-alignment-wire.d.ts",
+      "import": "./dist/word-alignment-wire.js"
+    }
+  },
+  "scripts": {
+    "build": "node ../build-queen-package.mjs queen-commons",
+    "typecheck": "node ../../node_modules/tsc7/bin/tsc -p tsconfig.json --noEmit",
+    "test": "node --test test/*.test.mjs"
+  }
+}

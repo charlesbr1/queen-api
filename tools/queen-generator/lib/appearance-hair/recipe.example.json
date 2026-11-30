@@ -1,0 +1,43 @@
+{
+  "schema": "queen.hair.production-recipe.v1",
+  "queen": "SUBJECT",
+  "cutId": "SUBJECT-CUT",
+  "base": { "file": "CURRENT.queen", "sha256": "REQUIRED_CURRENT_SHA256" },
+  "reference": { "file": "APPROVED_HAIR_REFERENCE.png", "sha256": "REFERENCE_SHA256", "use": "hairstyle-only" },
+  "description": {
+    "hairstyle": "DESCRIBE_CUT_AND_PART",
+    "earAndTempleContact": "DESCRIBE_EAR_COVERAGE_AND_BABY_HAIRS",
+    "lowerLengths": "DESCRIBE_FRONT_AND_REAR_SHOULDER_PLACEMENT"
+  },
+  "frontal": {
+    "editTarget": "EXACT_CURRENT_QUEEN_FRONTAL.png",
+    "rawImageGen": "FRONTAL_RAW.png",
+    "frameComparison": "FRONTAL_REGISTRATION.json",
+    "visualReview": "FRONTAL_REVIEW.json"
+  },
+  "angles": {
+    "schema": "queen.hair.angle-input.v1",
+    "baseSha256": "REQUIRED_CURRENT_SHA256",
+    "targetSha256": "FILL_AFTER_RECONSTRUCTION",
+    "views": {
+      "left": { "reference": "NATIVE_LEFT_768.png", "candidate": "LEFT_RAW.png" },
+      "up": { "reference": "NATIVE_UP_768.png", "candidate": "UP_RAW.png" },
+      "right": { "reference": "NATIVE_RIGHT_768.png", "candidate": "RIGHT_RAW.png" },
+      "down": { "reference": "NATIVE_DOWN_768.png", "candidate": "DOWN_RAW.png" }
+    }
+  },
+  "reviewedCopy": "ISOLATED_REVIEWED_COPY.queen",
+  "textureMasters": "texture-masters/manifest.json",
+  "policy": {
+    "photoEncoding": "webp90",
+    "photographicMasters": "registered-png-kept-separately",
+    "watermark": "trustmark-q-verified-after-encoding",
+    "maskEncoding": "webp-lossless",
+    "maximumFieldProjectionErrorPx": 0.001,
+    "keepOriginalQueen": true,
+    "keepNeutralMeshAndFacialRig": true,
+    "keepAllMouthPhotographs": true,
+    "photographsReconstructedByteExactly": true,
+    "factorizationOnlyIfCompleteFileSmaller": true
+  }
+}

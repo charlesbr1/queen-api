@@ -1,0 +1,1483 @@
+{
+  "schema": "queens.buddy.expressionTracks2D",
+  "version": 3,
+  "type": "face-expression-tracks-nodal2D",
+  "diagnostic": true,
+  "grid": [
+    80,
+    80
+  ],
+  "size": [
+    768,
+    768
+  ],
+  "nodes": [
+    [
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      -1,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      -1,
+      0,
+      0
+    ],
+    [
+      1,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      1,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      1,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      1
+    ],
+    [
+      0,
+      1,
+      1,
+      0
+    ],
+    [
+      -1,
+      0,
+      1,
+      0
+    ],
+    [
+      -1,
+      0,
+      0,
+      1
+    ],
+    [
+      0,
+      -1,
+      1,
+      0
+    ],
+    [
+      0,
+      -1,
+      0,
+      1
+    ],
+    [
+      1,
+      0,
+      1,
+      0
+    ],
+    [
+      1,
+      0,
+      0,
+      1
+    ],
+    [
+      0,
+      1,
+      0,
+      1
+    ]
+  ],
+  "neutralNode": 0,
+  "head": {
+    "schema": "queens.buddy.nodal2D",
+    "version": 2,
+    "type": "head-nodal2D",
+    "diagnostic": true,
+    "grid": [
+      80,
+      80
+    ],
+    "size": [
+      768,
+      768
+    ],
+    "nodes": [
+      [
+        0,
+        0
+      ],
+      [
+        -1,
+        0
+      ],
+      [
+        0,
+        -1
+      ],
+      [
+        1,
+        0
+      ],
+      [
+        0,
+        1
+      ]
+    ],
+    "neutralNode": 0,
+    "coverageInterpolation": "signed-distance-native-alpha-v1",
+    "geometry": {
+      "chunk": 1,
+      "encoding": "q14-neutral-residual-delta-soa-v1",
+      "neutralOmitted": true
+    },
+    "motionInterpolation": "observed-simplex",
+    "observations": [
+      {
+        "label": "Synthetic head 0",
+        "sourceSha256": "cc1d15313c5916e8c6ee6df9c77d5ab049f554da11516a946e56d6580447a396",
+        "poseProxy": null
+      },
+      {
+        "label": "Synthetic head 1",
+        "sourceSha256": "5f6e2c6964dbfb6ad3a6cdbe47324f94593786e7327ad81c8ee03952f369bb2e",
+        "poseProxy": null
+      },
+      {
+        "label": "Synthetic head 2",
+        "sourceSha256": "f4d7881e2fa130a5313c0ae056ce14f70d5180ca23b9f211ee83bcd2f433535f",
+        "poseProxy": null
+      },
+      {
+        "label": "Synthetic head 3",
+        "sourceSha256": "a7158cf893e9dfbde35682e97e56b35b3cb2fe8e6eaab5bb010856532a737219",
+        "poseProxy": null
+      },
+      {
+        "label": "Synthetic head 4",
+        "sourceSha256": "5f39601765515c99e2a36ef5ac73797019653288da2a31ad693ed7f562d063b9",
+        "poseProxy": null
+      }
+    ],
+    "controls": {
+      "order": [
+        "yaw",
+        "pitch"
+      ],
+      "domain": [
+        [
+          -1,
+          1
+        ],
+        [
+          -1,
+          1
+        ]
+      ],
+      "initial": [
+        0,
+        0
+      ],
+      "units": "observation-relative"
+    },
+    "fan": {
+      "mode": "observed-triangles",
+      "patches": [
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          0,
+          2,
+          3
+        ],
+        [
+          0,
+          3,
+          4
+        ],
+        [
+          0,
+          4,
+          1
+        ]
+      ],
+      "textureIds": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ]
+    },
+    "media": {
+      "encoding": "webp-rgba-q85-alpha-lossless-v1",
+      "rowOrder": "top-left",
+      "banks": [
+        {
+          "textureId": 0,
+          "imageChunk": 2
+        },
+        {
+          "textureId": 1,
+          "imageChunk": 3
+        },
+        {
+          "textureId": 2,
+          "imageChunk": 4
+        },
+        {
+          "textureId": 3,
+          "imageChunk": 5
+        },
+        {
+          "textureId": 4,
+          "imageChunk": 6
+        }
+      ]
+    }
+  },
+  "headArchiveSha256": "064e2010e420061d21e4ca3d29928c4c6e707062ed8c0f12e575af9824737da7",
+  "geometry": {
+    "chunk": 1,
+    "encoding": "q14-neutral-residual-delta-soa-v1",
+    "neutralOmitted": true
+  },
+  "coverageInterpolation": "signed-distance-native-alpha-v1",
+  "controls": {
+    "order": [
+      "yaw",
+      "pitch",
+      "jawOpen",
+      "blink"
+    ],
+    "domain": [
+      [
+        -1,
+        1
+      ],
+      [
+        -1,
+        1
+      ],
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        1
+      ]
+    ],
+    "initial": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "units": "observation-relative"
+  },
+  "fan": {
+    "textureIds": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14
+    ]
+  },
+  "tracks": [
+    {
+      "id": "front-mouth",
+      "anchor": 0,
+      "channel": "jawOpen",
+      "from": 0,
+      "amount": 1,
+      "node": 5
+    },
+    {
+      "id": "front-blink",
+      "anchor": 0,
+      "channel": "blink",
+      "from": 0,
+      "amount": 1,
+      "node": 6
+    },
+    {
+      "id": "down-mouth",
+      "anchor": 4,
+      "channel": "jawOpen",
+      "from": 4,
+      "amount": 1,
+      "node": 7
+    },
+    {
+      "id": "left-mouth",
+      "anchor": 1,
+      "channel": "jawOpen",
+      "from": 1,
+      "amount": 1,
+      "node": 8
+    },
+    {
+      "id": "left-blink",
+      "anchor": 1,
+      "channel": "blink",
+      "from": 1,
+      "amount": 1,
+      "node": 9
+    },
+    {
+      "id": "up-mouth",
+      "anchor": 2,
+      "channel": "jawOpen",
+      "from": 2,
+      "amount": 1,
+      "node": 10
+    },
+    {
+      "id": "up-blink",
+      "anchor": 2,
+      "channel": "blink",
+      "from": 2,
+      "amount": 1,
+      "node": 11
+    },
+    {
+      "id": "right-mouth",
+      "anchor": 3,
+      "channel": "jawOpen",
+      "from": 3,
+      "amount": 1,
+      "node": 12
+    },
+    {
+      "id": "right-blink",
+      "anchor": 3,
+      "channel": "blink",
+      "from": 3,
+      "amount": 1,
+      "node": 13
+    },
+    {
+      "id": "down-blink",
+      "anchor": 4,
+      "channel": "blink",
+      "from": 4,
+      "amount": 1,
+      "node": 14
+    }
+  ],
+  "features": [
+    {
+      "trackId": "front-mouth",
+      "polygons": [
+        {
+          "from": [
+            [
+              9667,
+              11141
+            ],
+            [
+              9235,
+              11350
+            ],
+            [
+              8192,
+              11436
+            ],
+            [
+              7149,
+              11350
+            ],
+            [
+              6717,
+              11141
+            ],
+            [
+              7149,
+              10933
+            ],
+            [
+              8192,
+              10846
+            ],
+            [
+              9235,
+              10933
+            ]
+          ],
+          "to": [
+            [
+              9667,
+              11305
+            ],
+            [
+              9235,
+              11687
+            ],
+            [
+              8192,
+              11846
+            ],
+            [
+              7149,
+              11687
+            ],
+            [
+              6717,
+              11305
+            ],
+            [
+              7149,
+              10923
+            ],
+            [
+              8192,
+              10764
+            ],
+            [
+              9235,
+              10923
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "trackId": "front-blink",
+      "polygons": [
+        {
+          "from": [
+            [
+              7127,
+              7045
+            ],
+            [
+              6676,
+              7371
+            ],
+            [
+              5775,
+              7371
+            ],
+            [
+              5325,
+              7045
+            ],
+            [
+              5775,
+              6719
+            ],
+            [
+              6676,
+              6719
+            ]
+          ],
+          "to": [
+            [
+              7127,
+              7127
+            ],
+            [
+              6676,
+              7212
+            ],
+            [
+              5775,
+              7212
+            ],
+            [
+              5325,
+              7127
+            ],
+            [
+              5775,
+              7042
+            ],
+            [
+              6676,
+              7042
+            ]
+          ]
+        },
+        {
+          "from": [
+            [
+              11059,
+              7045
+            ],
+            [
+              10609,
+              7371
+            ],
+            [
+              9708,
+              7371
+            ],
+            [
+              9257,
+              7045
+            ],
+            [
+              9708,
+              6719
+            ],
+            [
+              10609,
+              6719
+            ]
+          ],
+          "to": [
+            [
+              11059,
+              7127
+            ],
+            [
+              10609,
+              7212
+            ],
+            [
+              9708,
+              7212
+            ],
+            [
+              9257,
+              7127
+            ],
+            [
+              9708,
+              7042
+            ],
+            [
+              10609,
+              7042
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "trackId": "down-mouth",
+      "polygons": [
+        {
+          "from": [
+            [
+              9667,
+              11370
+            ],
+            [
+              9235,
+              11579
+            ],
+            [
+              8192,
+              11665
+            ],
+            [
+              7149,
+              11579
+            ],
+            [
+              6717,
+              11370
+            ],
+            [
+              7149,
+              11162
+            ],
+            [
+              8192,
+              11076
+            ],
+            [
+              9235,
+              11162
+            ]
+          ],
+          "to": [
+            [
+              9667,
+              11534
+            ],
+            [
+              9235,
+              11917
+            ],
+            [
+              8192,
+              12075
+            ],
+            [
+              7149,
+              11917
+            ],
+            [
+              6717,
+              11534
+            ],
+            [
+              7149,
+              11152
+            ],
+            [
+              8192,
+              10994
+            ],
+            [
+              9235,
+              11152
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "trackId": "left-mouth",
+      "polygons": [
+        {
+          "from": [
+            [
+              9372,
+              11141
+            ],
+            [
+              8940,
+              11350
+            ],
+            [
+              7897,
+              11436
+            ],
+            [
+              6854,
+              11350
+            ],
+            [
+              6423,
+              11141
+            ],
+            [
+              6854,
+              10933
+            ],
+            [
+              7897,
+              10846
+            ],
+            [
+              8940,
+              10933
+            ]
+          ],
+          "to": [
+            [
+              9372,
+              11305
+            ],
+            [
+              8940,
+              11687
+            ],
+            [
+              7897,
+              11846
+            ],
+            [
+              6854,
+              11687
+            ],
+            [
+              6423,
+              11305
+            ],
+            [
+              6854,
+              10923
+            ],
+            [
+              7897,
+              10764
+            ],
+            [
+              8940,
+              10923
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "trackId": "left-blink",
+      "polygons": [
+        {
+          "from": [
+            [
+              6832,
+              7045
+            ],
+            [
+              6382,
+              7371
+            ],
+            [
+              5480,
+              7371
+            ],
+            [
+              5030,
+              7045
+            ],
+            [
+              5480,
+              6719
+            ],
+            [
+              6382,
+              6719
+            ]
+          ],
+          "to": [
+            [
+              6832,
+              7127
+            ],
+            [
+              6382,
+              7212
+            ],
+            [
+              5480,
+              7212
+            ],
+            [
+              5030,
+              7127
+            ],
+            [
+              5480,
+              7042
+            ],
+            [
+              6382,
+              7042
+            ]
+          ]
+        },
+        {
+          "from": [
+            [
+              10764,
+              7045
+            ],
+            [
+              10314,
+              7371
+            ],
+            [
+              9413,
+              7371
+            ],
+            [
+              8962,
+              7045
+            ],
+            [
+              9413,
+              6719
+            ],
+            [
+              10314,
+              6719
+            ]
+          ],
+          "to": [
+            [
+              10764,
+              7127
+            ],
+            [
+              10314,
+              7212
+            ],
+            [
+              9413,
+              7212
+            ],
+            [
+              8962,
+              7127
+            ],
+            [
+              9413,
+              7042
+            ],
+            [
+              10314,
+              7042
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "trackId": "up-mouth",
+      "polygons": [
+        {
+          "from": [
+            [
+              9667,
+              10912
+            ],
+            [
+              9235,
+              11120
+            ],
+            [
+              8192,
+              11207
+            ],
+            [
+              7149,
+              11120
+            ],
+            [
+              6717,
+              10912
+            ],
+            [
+              7149,
+              10703
+            ],
+            [
+              8192,
+              10617
+            ],
+            [
+              9235,
+              10703
+            ]
+          ],
+          "to": [
+            [
+              9667,
+              11076
+            ],
+            [
+              9235,
+              11458
+            ],
+            [
+              8192,
+              11616
+            ],
+            [
+              7149,
+              11458
+            ],
+            [
+              6717,
+              11076
+            ],
+            [
+              7149,
+              10693
+            ],
+            [
+              8192,
+              10535
+            ],
+            [
+              9235,
+              10693
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "trackId": "up-blink",
+      "polygons": [
+        {
+          "from": [
+            [
+              7127,
+              6816
+            ],
+            [
+              6676,
+              7142
+            ],
+            [
+              5775,
+              7142
+            ],
+            [
+              5325,
+              6816
+            ],
+            [
+              5775,
+              6489
+            ],
+            [
+              6676,
+              6489
+            ]
+          ],
+          "to": [
+            [
+              7127,
+              6898
+            ],
+            [
+              6676,
+              6983
+            ],
+            [
+              5775,
+              6983
+            ],
+            [
+              5325,
+              6898
+            ],
+            [
+              5775,
+              6813
+            ],
+            [
+              6676,
+              6813
+            ]
+          ]
+        },
+        {
+          "from": [
+            [
+              11059,
+              6816
+            ],
+            [
+              10609,
+              7142
+            ],
+            [
+              9708,
+              7142
+            ],
+            [
+              9257,
+              6816
+            ],
+            [
+              9708,
+              6489
+            ],
+            [
+              10609,
+              6489
+            ]
+          ],
+          "to": [
+            [
+              11059,
+              6898
+            ],
+            [
+              10609,
+              6983
+            ],
+            [
+              9708,
+              6983
+            ],
+            [
+              9257,
+              6898
+            ],
+            [
+              9708,
+              6813
+            ],
+            [
+              10609,
+              6813
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "trackId": "right-mouth",
+      "polygons": [
+        {
+          "from": [
+            [
+              9961,
+              11141
+            ],
+            [
+              9530,
+              11350
+            ],
+            [
+              8487,
+              11436
+            ],
+            [
+              7444,
+              11350
+            ],
+            [
+              7012,
+              11141
+            ],
+            [
+              7444,
+              10933
+            ],
+            [
+              8487,
+              10846
+            ],
+            [
+              9530,
+              10933
+            ]
+          ],
+          "to": [
+            [
+              9961,
+              11305
+            ],
+            [
+              9530,
+              11687
+            ],
+            [
+              8487,
+              11846
+            ],
+            [
+              7444,
+              11687
+            ],
+            [
+              7012,
+              11305
+            ],
+            [
+              7444,
+              10923
+            ],
+            [
+              8487,
+              10764
+            ],
+            [
+              9530,
+              10923
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "trackId": "right-blink",
+      "polygons": [
+        {
+          "from": [
+            [
+              7422,
+              7045
+            ],
+            [
+              6971,
+              7371
+            ],
+            [
+              6070,
+              7371
+            ],
+            [
+              5620,
+              7045
+            ],
+            [
+              6070,
+              6719
+            ],
+            [
+              6971,
+              6719
+            ]
+          ],
+          "to": [
+            [
+              7422,
+              7127
+            ],
+            [
+              6971,
+              7212
+            ],
+            [
+              6070,
+              7212
+            ],
+            [
+              5620,
+              7127
+            ],
+            [
+              6070,
+              7042
+            ],
+            [
+              6971,
+              7042
+            ]
+          ]
+        },
+        {
+          "from": [
+            [
+              11354,
+              7045
+            ],
+            [
+              10904,
+              7371
+            ],
+            [
+              10002,
+              7371
+            ],
+            [
+              9552,
+              7045
+            ],
+            [
+              10002,
+              6719
+            ],
+            [
+              10904,
+              6719
+            ]
+          ],
+          "to": [
+            [
+              11354,
+              7127
+            ],
+            [
+              10904,
+              7212
+            ],
+            [
+              10002,
+              7212
+            ],
+            [
+              9552,
+              7127
+            ],
+            [
+              10002,
+              7042
+            ],
+            [
+              10904,
+              7042
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "trackId": "down-blink",
+      "polygons": [
+        {
+          "from": [
+            [
+              7127,
+              7274
+            ],
+            [
+              6676,
+              7601
+            ],
+            [
+              5775,
+              7601
+            ],
+            [
+              5325,
+              7274
+            ],
+            [
+              5775,
+              6948
+            ],
+            [
+              6676,
+              6948
+            ]
+          ],
+          "to": [
+            [
+              7127,
+              7356
+            ],
+            [
+              6676,
+              7442
+            ],
+            [
+              5775,
+              7442
+            ],
+            [
+              5325,
+              7356
+            ],
+            [
+              5775,
+              7271
+            ],
+            [
+              6676,
+              7271
+            ]
+          ]
+        },
+        {
+          "from": [
+            [
+              11059,
+              7274
+            ],
+            [
+              10609,
+              7601
+            ],
+            [
+              9708,
+              7601
+            ],
+            [
+              9257,
+              7274
+            ],
+            [
+              9708,
+              6948
+            ],
+            [
+              10609,
+              6948
+            ]
+          ],
+          "to": [
+            [
+              11059,
+              7356
+            ],
+            [
+              10609,
+              7442
+            ],
+            [
+              9708,
+              7442
+            ],
+            [
+              9257,
+              7356
+            ],
+            [
+              9708,
+              7271
+            ],
+            [
+              10609,
+              7271
+            ]
+          ]
+        }
+      ]
+    }
+  ],
+  "media": {
+    "encoding": "webp-rgba-q85-alpha-lossless-v1",
+    "rowOrder": "top-left",
+    "banks": [
+      {
+        "textureId": 0,
+        "imageChunk": 2
+      },
+      {
+        "textureId": 1,
+        "imageChunk": 3
+      },
+      {
+        "textureId": 2,
+        "imageChunk": 4
+      },
+      {
+        "textureId": 3,
+        "imageChunk": 5
+      },
+      {
+        "textureId": 4,
+        "imageChunk": 6
+      },
+      {
+        "textureId": 5,
+        "imageChunk": 7
+      },
+      {
+        "textureId": 6,
+        "imageChunk": 8
+      },
+      {
+        "textureId": 7,
+        "imageChunk": 9
+      },
+      {
+        "textureId": 8,
+        "imageChunk": 10
+      },
+      {
+        "textureId": 9,
+        "imageChunk": 11
+      },
+      {
+        "textureId": 10,
+        "imageChunk": 12
+      },
+      {
+        "textureId": 11,
+        "imageChunk": 13
+      },
+      {
+        "textureId": 12,
+        "imageChunk": 14
+      },
+      {
+        "textureId": 13,
+        "imageChunk": 15
+      },
+      {
+        "textureId": 14,
+        "imageChunk": 16
+      }
+    ]
+  },
+  "observations": [
+    {
+      "label": "Synthetic head 0",
+      "sourceSha256": "cc1d15313c5916e8c6ee6df9c77d5ab049f554da11516a946e56d6580447a396",
+      "visiblePupils": true
+    },
+    {
+      "label": "Synthetic head 1",
+      "sourceSha256": "5f6e2c6964dbfb6ad3a6cdbe47324f94593786e7327ad81c8ee03952f369bb2e",
+      "visiblePupils": true
+    },
+    {
+      "label": "Synthetic head 2",
+      "sourceSha256": "f4d7881e2fa130a5313c0ae056ce14f70d5180ca23b9f211ee83bcd2f433535f",
+      "visiblePupils": true
+    },
+    {
+      "label": "Synthetic head 3",
+      "sourceSha256": "a7158cf893e9dfbde35682e97e56b35b3cb2fe8e6eaab5bb010856532a737219",
+      "visiblePupils": true
+    },
+    {
+      "label": "Synthetic head 4",
+      "sourceSha256": "5f39601765515c99e2a36ef5ac73797019653288da2a31ad693ed7f562d063b9",
+      "visiblePupils": true
+    },
+    {
+      "label": "Synthetic front-mouth",
+      "sourceSha256": "daabc35ab75fa9f7a6190f9e5d998f5958b7e850f3662519c3e587ef0957bb2d",
+      "visiblePupils": true
+    },
+    {
+      "label": "Synthetic front-blink",
+      "sourceSha256": "4df62c22b99b1b300866810b05d49278c27afb4ef176e0e1390da991c61ee55e",
+      "visiblePupils": false
+    },
+    {
+      "label": "Synthetic down-mouth",
+      "sourceSha256": "98e0dd77525b45672a2c4cdb903b350dfa2b3ba53bf9b06b1edd4a4d308dcdf5",
+      "visiblePupils": true
+    },
+    {
+      "label": "Synthetic left-mouth",
+      "sourceSha256": "957ce154ba44da736b58b4d3b2ab008b044a6cc13a0ea5629478b783b1490c07",
+      "visiblePupils": true
+    },
+    {
+      "label": "Synthetic left-blink",
+      "sourceSha256": "f7a17696a963ca165c1dfe680c51900110b020ae93be908945ea520d78c61ace",
+      "visiblePupils": false
+    },
+    {
+      "label": "Synthetic up-mouth",
+      "sourceSha256": "359853b54d76abd5354c93bb28ace3b6afb7be3e0fe507719dad111927572ecb",
+      "visiblePupils": true
+    },
+    {
+      "label": "Synthetic up-blink",
+      "sourceSha256": "d367107c8ce8fb200782666ea94d8926368ce01125cd1ad1c9699334e68767bc",
+      "visiblePupils": false
+    },
+    {
+      "label": "Synthetic right-mouth",
+      "sourceSha256": "c3121bb46f4f7e977d23e7702a87db092d8083e5978f5f0236a1a0e1df1cc326",
+      "visiblePupils": true
+    },
+    {
+      "label": "Synthetic right-blink",
+      "sourceSha256": "0c0f82a8f2226ac54480d9b901fde36f9247c24d5e0dcb39014c3d8ccd7e358b",
+      "visiblePupils": false
+    },
+    {
+      "label": "Synthetic down-blink",
+      "sourceSha256": "0cf72175bd96f796e945427331238c935a88a09c611372be2bfe54e0c7d66f82",
+      "visiblePupils": false
+    }
+  ]
+}

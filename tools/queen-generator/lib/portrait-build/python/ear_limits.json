@@ -1,0 +1,14 @@
+{
+  "maxVertices": 16384,
+  "maxTriangles": 32768,
+  "maxImageSide": 768,
+  "maxSupportVertices": 384,
+  "maxBendingCoefficients": 1000000,
+  "maxProjectionConstraints": 200000,
+  "maxInputBytes": 8388608,
+  "maxProposalBytes": 8388608,
+  "maxRequestBytes": 167772160,
+  "maxResultBytes": 2097152,
+  "maxConstraintJacobianCoefficients": 8000000,
+  "projectionPoseCount": 243
+}

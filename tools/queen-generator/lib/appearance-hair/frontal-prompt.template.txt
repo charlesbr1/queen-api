@@ -1,0 +1,8 @@
+Use case: identity-preserve. High fidelity PHOTOGRAPHIC edit of IMAGE 1.
+Image 1 is the exact decoded frontal of the CURRENT .queen. It is the only source of face identity, face coordinates, camera, skin appearance, original hair pigment and lighting.
+Change ONLY the hairstyle into: {{HAIRSTYLE_DESCRIPTION}}.
+Preserve finely resolved irregular individual hair fibres, small overlapping locks, fine stray hairs and natural photographic detail. Preserve the original hair pigment, restrained highlights and fine hairline baby hairs. Maintain realistic contact and the intended partial ear coverage: {{EAR_AND_TEMPLE_CONTACT}}.
+The face and framing are locked: same square crop, face scale, eye/nose/mouth/chin/shoulder positions and orientation. Preserve the original complexion, pores, natural lips, eyebrows, eyes and neutral expression. Keep the lower hair placement explicit: {{LOWER_LENGTH_PLACEMENT}}.
+Native transparent RGBA background with zero alpha in open spaces between strands and curls. Keep opaque facial skin and natural partial alpha on fine hairs. No grey fringe or baked checkerboard. One frontal photograph, no text, no new accessories.
+Avoid thick sculpted bundles, regular glossy ribbons, uniform sinusoidal waves, painted/CGI hair, broad artificial highlights, skin smoothing, global relighting or colour grading.
+If extra references are supplied, they show ONLY the requested hair arrangement. Their face, camera and complexion must not replace image 1's.

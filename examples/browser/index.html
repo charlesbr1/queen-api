@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Queen API · Portrait viewer</title>
+  <link rel="stylesheet" href="./viewer.css">
+  <script type="module" src="./viewer.js"></script>
+</head>
+<body>
+  <main>
+    <header>
+      <p class="brand">Queen API</p>
+      <h1>Portrait viewer</h1>
+      <p>Open a <code>.queen</code> portrait or generate one with a local Queen API service.</p>
+    </header>
+    <div class="layout">
+      <section class="preview" aria-label="Avatar preview">
+        <div id="portrait" class="portrait">
+          <p>Choose an archive to preview a portrait.</p>
+        </div>
+        <div class="pose">
+          <label>Yaw <input id="yaw" type="range" min="-16" max="16" value="0" disabled></label>
+          <label>Pitch <input id="pitch" type="range" min="-9" max="9" value="0" disabled></label>
+        </div>
+      </section>
+      <section class="controls" aria-label="Portrait source">
+        <form id="archive-form">
+          <label for="archive">Portrait archive</label>
+          <input id="archive" type="file" accept=".queen" required>
+          <details>
+            <summary>Separate portrait materials</summary>
+            <p>For a split portrait, add its matching makeup and optional hair files.</p>
+            <label for="makeup">Makeup source</label>
+            <input id="makeup" type="file" accept=".makeup">
+            <label for="hair">Hair source</label>
+            <input id="hair" type="file" accept=".hair">
+          </details>
+          <button id="open" type="submit">Open portrait</button>
+        </form>
+        <details>
+          <summary>Generate with the local API</summary>
+          <form id="job-form">
+            <p>The service reads the image from its own filesystem. Enter its absolute path and start the job.</p>
+            <label for="endpoint">Loopback API address</label>
+            <input id="endpoint" type="url" value="http://127.0.0.1:8787" required>
+            <label for="token">Bearer token</label>
+            <input id="token" type="password" autocomplete="off" required>
+            <label for="photo">Image path on the API host</label>
+            <input id="photo" type="text" placeholder="/absolute/path/portrait.png" required>
+            <div class="actions">
+              <button id="generate" type="submit">Generate portrait</button>
+              <button id="cancel" type="button" disabled>Cancel job</button>
+            </div>
+          </form>
+        </details>
+        <p id="status" role="status" aria-live="polite"></p>
+      </section>
+    </div>
+  </main>
+</body>
+</html>

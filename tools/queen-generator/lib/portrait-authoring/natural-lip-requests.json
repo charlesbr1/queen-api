@@ -1,0 +1,335 @@
+{
+  "schema": "queen.natural-lip-pose-prompts.v1",
+  "grids": {
+    "front": [
+      {
+        "id": "front-narrow-closed",
+        "expression": {
+          "jawOpen": 0,
+          "mouthWidth": -1
+        },
+        "prompt": "Her lips touch gently along their whole seam as she hums mmm. Her lips are gently rounded and narrower for the sound oo. Keep the same person, natural lip thickness, exact head angle, gaze, framing and lighting. Change only the lips and the necessary lower-jaw motion."
+      },
+      {
+        "id": "front-wide-closed",
+        "expression": {
+          "jawOpen": 0,
+          "mouthWidth": 1
+        },
+        "prompt": "Her lips touch gently along their whole seam as she hums mmm. Her lip corners are slightly spread sideways for the sound eh, without smiling. Keep the same person, natural lip thickness, exact head angle, gaze, framing and lighting. Change only the lips and the necessary lower-jaw motion."
+      },
+      {
+        "id": "front-narrow-small",
+        "expression": {
+          "jawOpen": 0.5,
+          "mouthWidth": -1
+        },
+        "prompt": "She holds the middle of a spoken ah: her jaw is lowered and the opening between her lips is a clearly visible oval, halfway between closed and fully open. Her lips are gently rounded and narrower for the sound oo. Keep the same person, natural lip thickness, exact head angle, gaze, framing and lighting. Change only the lips and the necessary lower-jaw motion."
+      },
+      {
+        "id": "front-neutral-small",
+        "expression": {
+          "jawOpen": 0.5,
+          "mouthWidth": 0
+        },
+        "prompt": "She holds the middle of a spoken ah: her jaw is lowered and the opening between her lips is a clearly visible oval, halfway between closed and fully open. Her lips keep their natural resting width. Keep the same person, natural lip thickness, exact head angle, gaze, framing and lighting. Change only the lips and the necessary lower-jaw motion."
+      },
+      {
+        "id": "front-wide-small",
+        "expression": {
+          "jawOpen": 0.5,
+          "mouthWidth": 1
+        },
+        "prompt": "She holds the middle of a spoken ah: her jaw is lowered and the opening between her lips is a clearly visible oval, halfway between closed and fully open. Her lip corners are slightly spread sideways for the sound eh, without smiling. Keep the same person, natural lip thickness, exact head angle, gaze, framing and lighting. Change only the lips and the necessary lower-jaw motion."
+      },
+      {
+        "id": "front-narrow-open-correction",
+        "expression": {
+          "jawOpen": 1,
+          "mouthWidth": -1
+        },
+        "prompt": "She fully opens her mouth to articulate a clear sustained vowel, with her lower jaw lowered and a tall, clearly visible opening between her lips. Her lips are gently rounded and narrower for the sound oo. Keep the same person, natural lip thickness, exact head angle, gaze, framing and lighting. Change only the lips and the necessary lower-jaw motion."
+      },
+      {
+        "id": "front-neutral-open",
+        "expression": {
+          "jawOpen": 1,
+          "mouthWidth": 0
+        },
+        "prompt": "She fully opens her mouth to articulate a clear sustained vowel, with her lower jaw lowered and a tall, clearly visible opening between her lips. Her lips keep their natural resting width. Keep the same person, natural lip thickness, exact head angle, gaze, framing and lighting. Change only the lips and the necessary lower-jaw motion."
+      },
+      {
+        "id": "front-wide-open",
+        "expression": {
+          "jawOpen": 1,
+          "mouthWidth": 1
+        },
+        "prompt": "She fully opens her mouth to articulate a clear sustained vowel, with her lower jaw lowered and a tall, clearly visible opening between her lips. Her lip corners are slightly spread sideways for the sound eh, without smiling. Keep the same person, natural lip thickness, exact head angle, gaze, framing and lighting. Change only the lips and the necessary lower-jaw motion."
+      }
+    ],
+    "left": [
+      {
+        "id": "left-narrow-closed",
+        "expression": {
+          "jawOpen": 0,
+          "mouthWidth": -1
+        },
+        "prompt": "Her lips touch gently along their whole seam as she hums mmm. Her lips are gently rounded and narrower for the sound oo. Keep the same person, natural lip thickness, exact head angle, gaze, framing and lighting. Change only the lips and the necessary lower-jaw motion."
+      },
+      {
+        "id": "left-wide-closed",
+        "expression": {
+          "jawOpen": 0,
+          "mouthWidth": 1
+        },
+        "prompt": "Her lips touch gently along their whole seam as she hums mmm. Her lip corners are slightly spread sideways for the sound eh, without smiling. Keep the same person, natural lip thickness, exact head angle, gaze, framing and lighting. Change only the lips and the necessary lower-jaw motion."
+      },
+      {
+        "id": "left-narrow-small",
+        "expression": {
+          "jawOpen": 0.5,
+          "mouthWidth": -1
+        },
+        "prompt": "She begins a quiet spoken vowel with her lips slightly parted and a small relaxed opening. Her lips are gently rounded and narrower for the sound oo. Keep the same person, natural lip thickness, exact head angle, gaze, framing and lighting. Change only the lips and the necessary lower-jaw motion."
+      },
+      {
+        "id": "left-neutral-small",
+        "expression": {
+          "jawOpen": 0.5,
+          "mouthWidth": 0
+        },
+        "prompt": "She begins a quiet spoken vowel with her lips slightly parted and a small relaxed opening. Her lips keep their natural resting width. Keep the same person, natural lip thickness, exact head angle, gaze, framing and lighting. Change only the lips and the necessary lower-jaw motion."
+      },
+      {
+        "id": "left-wide-small",
+        "expression": {
+          "jawOpen": 0.5,
+          "mouthWidth": 1
+        },
+        "prompt": "She begins a quiet spoken vowel with her lips slightly parted and a small relaxed opening. Her lip corners are slightly spread sideways for the sound eh, without smiling. Keep the same person, natural lip thickness, exact head angle, gaze, framing and lighting. Change only the lips and the necessary lower-jaw motion."
+      },
+      {
+        "id": "left-narrow-open",
+        "expression": {
+          "jawOpen": 1,
+          "mouthWidth": -1
+        },
+        "prompt": "She is saying a relaxed spoken vowel, with a comfortable open mouth and her lower jaw gently lowered. Her lips are gently rounded and narrower for the sound oo. Keep the same person, natural lip thickness, exact head angle, gaze, framing and lighting. Change only the lips and the necessary lower-jaw motion."
+      },
+      {
+        "id": "left-neutral-open",
+        "expression": {
+          "jawOpen": 1,
+          "mouthWidth": 0
+        },
+        "prompt": "She is saying a relaxed spoken vowel, with a comfortable open mouth and her lower jaw gently lowered. Her lips keep their natural resting width. Keep the same person, natural lip thickness, exact head angle, gaze, framing and lighting. Change only the lips and the necessary lower-jaw motion."
+      },
+      {
+        "id": "left-wide-open",
+        "expression": {
+          "jawOpen": 1,
+          "mouthWidth": 1
+        },
+        "prompt": "She is saying a relaxed spoken vowel, with a comfortable open mouth and her lower jaw gently lowered. Her lip corners are slightly spread sideways for the sound eh, without smiling. Keep the same person, natural lip thickness, exact head angle, gaze, framing and lighting. Change only the lips and the necessary lower-jaw motion."
+      }
+    ],
+    "up": [
+      {
+        "id": "up-narrow-closed",
+        "expression": {
+          "jawOpen": 0,
+          "mouthWidth": -1
+        },
+        "prompt": "Her lips touch gently along their whole seam as she hums mmm. Her lips are gently rounded and narrower for the sound oo. Keep the same person, natural lip thickness, exact head angle, gaze, framing and lighting. Change only the lips and the necessary lower-jaw motion."
+      },
+      {
+        "id": "up-wide-closed",
+        "expression": {
+          "jawOpen": 0,
+          "mouthWidth": 1
+        },
+        "prompt": "Her lips touch gently along their whole seam as she hums mmm. Her lip corners are slightly spread sideways for the sound eh, without smiling. Keep the same person, natural lip thickness, exact head angle, gaze, framing and lighting. Change only the lips and the necessary lower-jaw motion."
+      },
+      {
+        "id": "up-narrow-small",
+        "expression": {
+          "jawOpen": 0.5,
+          "mouthWidth": -1
+        },
+        "prompt": "She begins a quiet spoken vowel with her lips slightly parted and a small relaxed opening. Her lips are gently rounded and narrower for the sound oo. Keep the same person, natural lip thickness, exact head angle, gaze, framing and lighting. Change only the lips and the necessary lower-jaw motion."
+      },
+      {
+        "id": "up-neutral-small",
+        "expression": {
+          "jawOpen": 0.5,
+          "mouthWidth": 0
+        },
+        "prompt": "She begins a quiet spoken vowel with her lips slightly parted and a small relaxed opening. Her lips keep their natural resting width. Keep the same person, natural lip thickness, exact head angle, gaze, framing and lighting. Change only the lips and the necessary lower-jaw motion."
+      },
+      {
+        "id": "up-wide-small",
+        "expression": {
+          "jawOpen": 0.5,
+          "mouthWidth": 1
+        },
+        "prompt": "She begins a quiet spoken vowel with her lips slightly parted and a small relaxed opening. Her lip corners are slightly spread sideways for the sound eh, without smiling. Keep the same person, natural lip thickness, exact head angle, gaze, framing and lighting. Change only the lips and the necessary lower-jaw motion."
+      },
+      {
+        "id": "up-narrow-open",
+        "expression": {
+          "jawOpen": 1,
+          "mouthWidth": -1
+        },
+        "prompt": "She is saying a relaxed spoken vowel, with a comfortable open mouth and her lower jaw gently lowered. Her lips are gently rounded and narrower for the sound oo. Keep the same person, natural lip thickness, exact head angle, gaze, framing and lighting. Change only the lips and the necessary lower-jaw motion."
+      },
+      {
+        "id": "up-neutral-open",
+        "expression": {
+          "jawOpen": 1,
+          "mouthWidth": 0
+        },
+        "prompt": "She is saying a relaxed spoken vowel, with a comfortable open mouth and her lower jaw gently lowered. Her lips keep their natural resting width. Keep the same person, natural lip thickness, exact head angle, gaze, framing and lighting. Change only the lips and the necessary lower-jaw motion."
+      },
+      {
+        "id": "up-wide-open",
+        "expression": {
+          "jawOpen": 1,
+          "mouthWidth": 1
+        },
+        "prompt": "She is saying a relaxed spoken vowel, with a comfortable open mouth and her lower jaw gently lowered. Her lip corners are slightly spread sideways for the sound eh, without smiling. Keep the same person, natural lip thickness, exact head angle, gaze, framing and lighting. Change only the lips and the necessary lower-jaw motion."
+      }
+    ],
+    "right": [
+      {
+        "id": "right-narrow-closed",
+        "expression": {
+          "jawOpen": 0,
+          "mouthWidth": -1
+        },
+        "prompt": "Her lips touch gently along their whole seam as she hums mmm. Her lips are gently rounded and narrower for the sound oo. Keep the same person, natural lip thickness, exact head angle, gaze, framing and lighting. Change only the lips and the necessary lower-jaw motion."
+      },
+      {
+        "id": "right-wide-closed",
+        "expression": {
+          "jawOpen": 0,
+          "mouthWidth": 1
+        },
+        "prompt": "Her lips touch gently along their whole seam as she hums mmm. Her lip corners are slightly spread sideways for the sound eh, without smiling. Keep the same person, natural lip thickness, exact head angle, gaze, framing and lighting. Change only the lips and the necessary lower-jaw motion."
+      },
+      {
+        "id": "right-narrow-small",
+        "expression": {
+          "jawOpen": 0.5,
+          "mouthWidth": -1
+        },
+        "prompt": "She begins a quiet spoken vowel with her lips slightly parted and a small relaxed opening. Her lips are gently rounded and narrower for the sound oo. Keep the same person, natural lip thickness, exact head angle, gaze, framing and lighting. Change only the lips and the necessary lower-jaw motion."
+      },
+      {
+        "id": "right-neutral-small",
+        "expression": {
+          "jawOpen": 0.5,
+          "mouthWidth": 0
+        },
+        "prompt": "She begins a quiet spoken vowel with her lips slightly parted and a small relaxed opening. Her lips keep their natural resting width. Keep the same person, natural lip thickness, exact head angle, gaze, framing and lighting. Change only the lips and the necessary lower-jaw motion."
+      },
+      {
+        "id": "right-wide-small",
+        "expression": {
+          "jawOpen": 0.5,
+          "mouthWidth": 1
+        },
+        "prompt": "She begins a quiet spoken vowel with her lips slightly parted and a small relaxed opening. Her lip corners are slightly spread sideways for the sound eh, without smiling. Keep the same person, natural lip thickness, exact head angle, gaze, framing and lighting. Change only the lips and the necessary lower-jaw motion."
+      },
+      {
+        "id": "right-narrow-open",
+        "expression": {
+          "jawOpen": 1,
+          "mouthWidth": -1
+        },
+        "prompt": "She is saying a relaxed spoken vowel, with a comfortable open mouth and her lower jaw gently lowered. Her lips are gently rounded and narrower for the sound oo. Keep the same person, natural lip thickness, exact head angle, gaze, framing and lighting. Change only the lips and the necessary lower-jaw motion."
+      },
+      {
+        "id": "right-neutral-open",
+        "expression": {
+          "jawOpen": 1,
+          "mouthWidth": 0
+        },
+        "prompt": "She is saying a relaxed spoken vowel, with a comfortable open mouth and her lower jaw gently lowered. Her lips keep their natural resting width. Keep the same person, natural lip thickness, exact head angle, gaze, framing and lighting. Change only the lips and the necessary lower-jaw motion."
+      },
+      {
+        "id": "right-wide-open",
+        "expression": {
+          "jawOpen": 1,
+          "mouthWidth": 1
+        },
+        "prompt": "She is saying a relaxed spoken vowel, with a comfortable open mouth and her lower jaw gently lowered. Her lip corners are slightly spread sideways for the sound eh, without smiling. Keep the same person, natural lip thickness, exact head angle, gaze, framing and lighting. Change only the lips and the necessary lower-jaw motion."
+      }
+    ],
+    "down": [
+      {
+        "id": "down-narrow-closed",
+        "expression": {
+          "jawOpen": 0,
+          "mouthWidth": -1
+        },
+        "prompt": "Her lips touch gently along their whole seam as she hums mmm. Her lips are gently rounded and narrower for the sound oo. Keep the same person, natural lip thickness, exact head angle, gaze, framing and lighting. Change only the lips and the necessary lower-jaw motion."
+      },
+      {
+        "id": "down-wide-closed",
+        "expression": {
+          "jawOpen": 0,
+          "mouthWidth": 1
+        },
+        "prompt": "Her lips touch gently along their whole seam as she hums mmm. Her lip corners are slightly spread sideways for the sound eh, without smiling. Keep the same person, natural lip thickness, exact head angle, gaze, framing and lighting. Change only the lips and the necessary lower-jaw motion."
+      },
+      {
+        "id": "down-narrow-small",
+        "expression": {
+          "jawOpen": 0.5,
+          "mouthWidth": -1
+        },
+        "prompt": "She begins a quiet spoken vowel with her lips slightly parted and a small relaxed opening. Her lips are gently rounded and narrower for the sound oo. Keep the same person, natural lip thickness, exact head angle, gaze, framing and lighting. Change only the lips and the necessary lower-jaw motion."
+      },
+      {
+        "id": "down-neutral-small",
+        "expression": {
+          "jawOpen": 0.5,
+          "mouthWidth": 0
+        },
+        "prompt": "She begins a quiet spoken vowel with her lips slightly parted and a small relaxed opening. Her lips keep their natural resting width. Keep the same person, natural lip thickness, exact head angle, gaze, framing and lighting. Change only the lips and the necessary lower-jaw motion."
+      },
+      {
+        "id": "down-wide-small",
+        "expression": {
+          "jawOpen": 0.5,
+          "mouthWidth": 1
+        },
+        "prompt": "She begins a quiet spoken vowel with her lips slightly parted and a small relaxed opening. Her lip corners are slightly spread sideways for the sound eh, without smiling. Keep the same person, natural lip thickness, exact head angle, gaze, framing and lighting. Change only the lips and the necessary lower-jaw motion."
+      },
+      {
+        "id": "down-narrow-open",
+        "expression": {
+          "jawOpen": 1,
+          "mouthWidth": -1
+        },
+        "prompt": "She is saying a relaxed spoken vowel, with a comfortable open mouth and her lower jaw gently lowered. Her lips are gently rounded and narrower for the sound oo. Keep the same person, natural lip thickness, exact head angle, gaze, framing and lighting. Change only the lips and the necessary lower-jaw motion."
+      },
+      {
+        "id": "down-neutral-open",
+        "expression": {
+          "jawOpen": 1,
+          "mouthWidth": 0
+        },
+        "prompt": "She is saying a relaxed spoken vowel, with a comfortable open mouth and her lower jaw gently lowered. Her lips keep their natural resting width. Keep the same person, natural lip thickness, exact head angle, gaze, framing and lighting. Change only the lips and the necessary lower-jaw motion."
+      },
+      {
+        "id": "down-wide-open",
+        "expression": {
+          "jawOpen": 1,
+          "mouthWidth": 1
+        },
+        "prompt": "She is saying a relaxed spoken vowel, with a comfortable open mouth and her lower jaw gently lowered. Her lip corners are slightly spread sideways for the sound eh, without smiling. Keep the same person, natural lip thickness, exact head angle, gaze, framing and lighting. Change only the lips and the necessary lower-jaw motion."
+      }
+    ]
+  }
+}

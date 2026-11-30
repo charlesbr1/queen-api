@@ -1,0 +1,13 @@
+import fs from'node:fs/promises';import path from'node:path';import os from'node:os';import{createHash}from'node:crypto';import{execFile}from'node:child_process';import{promisify}from'node:util';import{parseArgs}from'node:util';
+import{decodeRuntimePortrait}from'../../../../packages/queen-client/src/head/stable-appearance/runtime-codec.mjs';import{decodePortraitHair,applyPortraitHair}from'../../../../packages/queen-client/src/appearance/portrait-hair.mjs';
+const run=promisify(execFile),sha=b=>createHash('sha256').update(b).digest('hex');
+export async function verifyPortraitHair(baseBytes,hairBytes,{python='python3'}={}){
+ const base=await decodeRuntimePortrait(baseBytes),hair=await decodePortraitHair(hairBytes),temp=await fs.mkdtemp(path.join(os.tmpdir(),'queen-hair-verify-'));
+ try{
+  const decoded=await applyPortraitHair(base,hair,{baseSha256:sha(baseBytes),maskDecoder:async p=>{const input=path.join(temp,p.name+'.webp'),output=path.join(temp,p.name+'.pixels');await fs.writeFile(input,p.image);await run(python,[path.join(import.meta.dirname,'encode-mask.py'),'--decode','--input',input,'--output',output,'--channels',String(p.channels)]);return new Uint8Array(await fs.readFile(output));}});
+  if(decoded.mouthBank!==base.mouthBank||decoded.rig.plan!==base.rig.plan||decoded.geometry.reference!==base.geometry.reference||decoded.geometry.indices!==base.geometry.indices||JSON.stringify(decoded.manifest.mouthBank)!==JSON.stringify(base.manifest.mouthBank))throw Error('Hair changed shared facial data');
+  return{passed:true,baseSha256:sha(baseBytes),hairSha256:sha(hairBytes),hairBytes:hairBytes.length,physicalPhotos:new Set(hair.photos.map(p=>p.imageSha256)).size,masks:hair.masks.length,photographsByteExact:true,masksPixelExact:true,oralPhotographsShared:true,facialFeaturePlanShared:true,mouthMetadataShared:true,neutralMeshShared:true};
+ }finally{await fs.rm(temp,{recursive:true,force:true});}
+}
+export async function main(args){const{values:v}=parseArgs({args,strict:true,options:{base:{type:'string'},hair:{type:'string'},out:{type:'string'},python:{type:'string'},help:{type:'boolean'}}});if(v.help){console.log('queen:hair:verify --base BASE.queen --hair CUT.hair [--out NEW-REPORT.json] [--python PYTHON]');return;}if(!v.base||!v.hair)throw Error('--base and --hair required');const report=await verifyPortraitHair(await fs.readFile(v.base),await fs.readFile(v.hair),{python:v.python??'python3'});if(v.out)await fs.writeFile(v.out,JSON.stringify(report,null,2)+'\n',{flag:'wx'});console.log(JSON.stringify(report));}
+if(process.argv[1]===import.meta.filename)main(process.argv.slice(2)).catch(e=>{console.error(e.stack);process.exitCode=1;});

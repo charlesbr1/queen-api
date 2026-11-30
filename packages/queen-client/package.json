@@ -1,0 +1,32 @@
+{
+  "name": "@cercle/queen-client",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "license": "MIT",
+  "description": "Final Queen portrait renderer and synchronized speech",
+  "files": [
+    "dist"
+  ],
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    },
+    "./photo-body": {
+      "types": "./dist/photo-body.d.ts",
+      "import": "./dist/photo-body.js"
+    }
+  },
+  "scripts": {
+    "build": "node build.mjs",
+    "typecheck": "node ../../node_modules/tsc7/bin/tsc -p tsconfig.json --noEmit",
+    "test": "node --test test/*.test.mjs"
+  },
+  "dependencies": {
+    "@cercle/queen-commons": "1.0.0"
+  },
+  "devDependencies": {
+    "esbuild": "0.28.2"
+  }
+}

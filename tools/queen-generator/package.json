@@ -1,0 +1,17 @@
+{
+  "name": "queen-generator",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "generate": "node scripts/generate.mjs",
+    "api": "node scripts/serve-generator.mjs",
+    "test": "node --test lib/photo-http/test/transport.test.mjs lib/photo-pipeline/test/*.test.mjs lib/nodal2d/test-observed-head.mjs test/*.test.mjs tests/*.test.mjs",
+    "generate:native": "node lib/photo-pipeline/cli.mjs"
+  },
+  "version": "1.0.0",
+  "description": "Queen portrait generator sharing the current client geometry and archive validator",
+  "license": "MIT",
+  "engines": {
+    "node": ">=26.8.1 <27"
+  }
+}

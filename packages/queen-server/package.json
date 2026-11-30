@@ -1,0 +1,26 @@
+{
+  "name": "@cercle/queen-server",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "license": "MIT",
+  "description": "Queen server-side speech preparation and local audio services",
+  "files": [
+    "dist",
+    "python"
+  ],
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "browser": null,
+      "import": "./dist/index.js"
+    }
+  },
+  "scripts": {
+    "build": "node ../build-queen-package.mjs queen-server",
+    "typecheck": "node ../../node_modules/tsc7/bin/tsc -p tsconfig.json --noEmit"
+  },
+  "dependencies": {
+    "@cercle/queen-commons": "1.0.0"
+  }
+}

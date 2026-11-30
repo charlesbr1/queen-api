@@ -1,0 +1,484 @@
+{
+  "schema": "queen.authored-pose-prompts.v2",
+  "status": "experimental-unqualified",
+  "prompts": [
+    {
+      "kind": "head",
+      "role": "5",
+      "prompt": "Create a photograph based on the supplied image, preserving the same person and original portrait framing. Turn only the head toward frame-left into a clear left-facing three-quarter view, with the nose seen from the side and the far cheek partly hidden behind the facial angle. Keep the head upright, without raising or lowering the chin. Both eyes stay open, with the gaze directed straight toward the camera; the near eye is fully visible and the far eye remains naturally visible in perspective. Keep the exact identity, facial proportions, natural lip shape and calm neutral expression. The lips remain closed. Keep the original hair, skin texture, head scale, lighting and background. The neck base and shoulders remain facing forward in their original position, visible within the original head-and-shoulders crop. Change only the head orientation.",
+      "target": {
+        "yaw": -22,
+        "pitch": 0
+      }
+    },
+    {
+      "kind": "head",
+      "role": "13",
+      "prompt": "Create a photograph based on the supplied image, preserving the same person and original portrait framing. Turn only the head toward frame-right into a clear right-facing three-quarter view, with the nose seen from the side and the far cheek partly hidden behind the facial angle. Keep the head upright, without raising or lowering the chin. Both eyes stay open, with the gaze directed straight toward the camera; the near eye is fully visible and the far eye remains naturally visible in perspective. Keep the exact identity, facial proportions, natural lip shape and calm neutral expression. The lips remain closed. Keep the original hair, skin texture, head scale, lighting and background. The neck base and shoulders remain facing forward in their original position, visible within the original head-and-shoulders crop. Change only the head orientation.",
+      "target": {
+        "yaw": 22,
+        "pitch": 0
+      }
+    },
+    {
+      "kind": "head",
+      "role": "10",
+      "prompt": "Tilt only the head upward at the neck approximately 14 degrees. Raise the chin so the face points upward and more of the nostrils and underside of the jaw is visible. Keep the nose on the vertical centerline, without a sideways turn. Both eyes remain open and directed at the camera independently of the head orientation. Keep the lips fully closed and relaxed. Preserve the identity, facial proportions, natural lip shape, skin texture, hair, camera position, original head-and-shoulders framing, lighting and background. Keep the neck base and shoulders in their original position and visible within the original crop.",
+      "target": {
+        "yaw": 0,
+        "pitch": -14
+      }
+    },
+    {
+      "kind": "head",
+      "role": "1",
+      "prompt": "Bow only the head forward at the neck approximately 14 degrees. The chin approaches the chest, the nose points downward and the forehead leans toward the camera. Keep the nose on the vertical centerline, without a sideways turn. Both eyes remain open and directed at the camera independently of the head orientation. Keep the lips fully closed and relaxed. Preserve the identity, facial proportions, natural lip shape, skin texture, hair, camera position, original head-and-shoulders framing, lighting and background. Keep the neck base and shoulders in their original position and visible within the original crop.",
+      "target": {
+        "yaw": 0,
+        "pitch": 14
+      }
+    },
+    {
+      "kind": "expression",
+      "role": "frontal-mouth",
+      "prompt": "Fully open the mouth to articulate a clear sustained vowel. Lower the lower jaw naturally while retaining the original upper-jaw position and facial proportions, creating a tall, clearly visible opening between the lips. The upper lip stays relaxed and the lower lip moves down with the jaw, revealing the oral cavity and naturally visible teeth and tongue. The mouth is fully open for speech, not merely parted. Keep the lips at their natural resting width and thickness, without stretching the corners sideways. Edit the supplied photograph of this same person. Change only the lips and the necessary lower-jaw motion. Keep the exact reference head angle, gaze, nose perspective, upper jaw, facial proportions, skin texture, hair, neck, shoulders, camera, crop, lighting and background. Preserve the natural lip color, texture, thickness and asymmetry. Keep the upper lip border and Cupid's bow aligned with the reference philtrum and head perspective; do not twist the mouth sideways. The rest of the face stays relaxed, without a smile or raised cheeks.",
+      "channel": "jawOpen",
+      "amount": 1
+    },
+    {
+      "kind": "expression",
+      "role": "frontal-blink",
+      "prompt": "Edit only the eyelids in the supplied photograph. Both eyes are gently and completely closed in a natural blink; the upper lids cover the pupils and the lower lids stay relaxed. Do not squint or lift the eyebrows. Preserve the exact reference head angle, nose perspective, closed lips, upper lip border, jaw, identity, skin texture, hair, neck, shoulders, camera, crop, lighting and background.",
+      "channel": "blink",
+      "amount": 1
+    },
+    {
+      "kind": "expression",
+      "role": "down-mouth",
+      "prompt": "The person sustains a spoken vowel with a comfortably open mouth. The lower jaw drops naturally and the upper and lower lips separate into a clearly visible open oval, revealing the oral cavity and naturally visible teeth. The opening is distinctly larger than a slightly parted mouth. Keep the lips at their natural resting width and thickness, without stretching the corners sideways. Edit the supplied photograph of this same person. Change only the lips and the necessary lower-jaw motion. Keep the exact reference head angle, gaze, nose perspective, upper jaw, facial proportions, skin texture, hair, neck, shoulders, camera, crop, lighting and background. Preserve the natural lip color, texture, thickness and asymmetry. Keep the upper lip border and Cupid's bow aligned with the reference philtrum and head perspective; do not twist the mouth sideways. The rest of the face stays relaxed, without a smile or raised cheeks.",
+      "channel": "jawOpen",
+      "amount": 1
+    },
+    {
+      "kind": "expression",
+      "role": "left-mouth",
+      "prompt": "The person sustains a spoken vowel with a comfortably open mouth. The lower jaw drops naturally and the upper and lower lips separate into a clearly visible open oval, revealing the oral cavity and naturally visible teeth. The opening is distinctly larger than a slightly parted mouth. Keep the lips at their natural resting width and thickness, without stretching the corners sideways. Edit the supplied photograph of this same person. Change only the lips and the necessary lower-jaw motion. Keep the exact reference head angle, gaze, nose perspective, upper jaw, facial proportions, skin texture, hair, neck, shoulders, camera, crop, lighting and background. Preserve the natural lip color, texture, thickness and asymmetry. Keep the upper lip border and Cupid's bow aligned with the reference philtrum and head perspective; do not twist the mouth sideways. The rest of the face stays relaxed, without a smile or raised cheeks.",
+      "channel": "jawOpen",
+      "amount": 1
+    },
+    {
+      "kind": "expression",
+      "role": "up-mouth",
+      "prompt": "The person sustains a spoken vowel with a comfortably open mouth. The lower jaw drops naturally and the upper and lower lips separate into a clearly visible open oval, revealing the oral cavity and naturally visible teeth. The opening is distinctly larger than a slightly parted mouth. Keep the lips at their natural resting width and thickness, without stretching the corners sideways. Edit the supplied photograph of this same person. Change only the lips and the necessary lower-jaw motion. Keep the exact reference head angle, gaze, nose perspective, upper jaw, facial proportions, skin texture, hair, neck, shoulders, camera, crop, lighting and background. Preserve the natural lip color, texture, thickness and asymmetry. Keep the upper lip border and Cupid's bow aligned with the reference philtrum and head perspective; do not twist the mouth sideways. The rest of the face stays relaxed, without a smile or raised cheeks.",
+      "channel": "jawOpen",
+      "amount": 1
+    },
+    {
+      "kind": "expression",
+      "role": "right-mouth",
+      "prompt": "The person sustains a spoken vowel with a comfortably open mouth. The lower jaw drops naturally and the upper and lower lips separate into a clearly visible open oval, revealing the oral cavity and naturally visible teeth. The opening is distinctly larger than a slightly parted mouth. Keep the lips at their natural resting width and thickness, without stretching the corners sideways. Edit the supplied photograph of this same person. Change only the lips and the necessary lower-jaw motion. Keep the exact reference head angle, gaze, nose perspective, upper jaw, facial proportions, skin texture, hair, neck, shoulders, camera, crop, lighting and background. Preserve the natural lip color, texture, thickness and asymmetry. Keep the upper lip border and Cupid's bow aligned with the reference philtrum and head perspective; do not twist the mouth sideways. The rest of the face stays relaxed, without a smile or raised cheeks.",
+      "channel": "jawOpen",
+      "amount": 1
+    },
+    {
+      "kind": "oral",
+      "role": "front-narrow-closed",
+      "prompt": "The upper and lower lips touch along the entire seam, including both corners, as the person hums mmm. There is no opening between the lips and no visible teeth. Gently round and narrow the closed lips without protruding them. Preserve their natural thickness and keep the entire seam closed. Edit the supplied photograph of this same person. Change only the lips and the necessary lower-jaw motion. Keep the exact reference head angle, gaze, nose perspective, upper jaw, facial proportions, skin texture, hair, neck, shoulders, camera, crop, lighting and background. Preserve the natural lip color, texture, thickness and asymmetry. Keep the upper lip border and Cupid's bow aligned with the reference philtrum and head perspective; do not twist the mouth sideways. The rest of the face stays relaxed, without a smile or raised cheeks.",
+      "angle": "front",
+      "expression": {
+        "jawOpen": 0,
+        "mouthWidth": -1
+      }
+    },
+    {
+      "kind": "oral",
+      "role": "front-wide-closed",
+      "prompt": "The upper and lower lips touch along the entire seam, including both corners, as the person hums mmm. There is no opening between the lips and no visible teeth. Gently spread the closed lip corners sideways. Preserve their natural thickness and keep the entire seam closed, without smiling or lifting the cheeks. Edit the supplied photograph of this same person. Change only the lips and the necessary lower-jaw motion. Keep the exact reference head angle, gaze, nose perspective, upper jaw, facial proportions, skin texture, hair, neck, shoulders, camera, crop, lighting and background. Preserve the natural lip color, texture, thickness and asymmetry. Keep the upper lip border and Cupid's bow aligned with the reference philtrum and head perspective; do not twist the mouth sideways. The rest of the face stays relaxed, without a smile or raised cheeks.",
+      "angle": "front",
+      "expression": {
+        "jawOpen": 0,
+        "mouthWidth": 1
+      }
+    },
+    {
+      "kind": "oral",
+      "role": "front-narrow-small",
+      "prompt": "The person holds the middle of a spoken vowel. Lower the jaw so the opening between the lips is a clearly visible oval, halfway between closed and fully open. The upper and lower lips separate enough to reveal the inner mouth, while the upper lip remains relaxed. Shape the lips into a gently rounded, narrower oval for oo. Maintain the specified vertical opening inside the rounded shape and preserve the natural lip thickness, without pushing the lips forward. Edit the supplied photograph of this same person. Change only the lips and the necessary lower-jaw motion. Keep the exact reference head angle, gaze, nose perspective, upper jaw, facial proportions, skin texture, hair, neck, shoulders, camera, crop, lighting and background. Preserve the natural lip color, texture, thickness and asymmetry. Keep the upper lip border and Cupid's bow aligned with the reference philtrum and head perspective; do not twist the mouth sideways. The rest of the face stays relaxed, without a smile or raised cheeks.",
+      "angle": "front",
+      "expression": {
+        "jawOpen": 0.5,
+        "mouthWidth": -1
+      }
+    },
+    {
+      "kind": "oral",
+      "role": "front-neutral-small",
+      "prompt": "The person holds the middle of a spoken vowel. Lower the jaw so the opening between the lips is a clearly visible oval, halfway between closed and fully open. The upper and lower lips separate enough to reveal the inner mouth, while the upper lip remains relaxed. Keep the lips at their natural resting width and thickness, without stretching the corners sideways. Edit the supplied photograph of this same person. Change only the lips and the necessary lower-jaw motion. Keep the exact reference head angle, gaze, nose perspective, upper jaw, facial proportions, skin texture, hair, neck, shoulders, camera, crop, lighting and background. Preserve the natural lip color, texture, thickness and asymmetry. Keep the upper lip border and Cupid's bow aligned with the reference philtrum and head perspective; do not twist the mouth sideways. The rest of the face stays relaxed, without a smile or raised cheeks.",
+      "angle": "front",
+      "expression": {
+        "jawOpen": 0.5,
+        "mouthWidth": 0
+      }
+    },
+    {
+      "kind": "oral",
+      "role": "front-wide-small",
+      "prompt": "The person holds the middle of a spoken vowel. Lower the jaw so the opening between the lips is a clearly visible oval, halfway between closed and fully open. The upper and lower lips separate enough to reveal the inner mouth, while the upper lip remains relaxed. Spread the lip corners sideways for eh, making a wider oval while maintaining the specified vertical opening. Keep the upper lip naturally thick, the cheeks relaxed and the expression unsmiling. Edit the supplied photograph of this same person. Change only the lips and the necessary lower-jaw motion. Keep the exact reference head angle, gaze, nose perspective, upper jaw, facial proportions, skin texture, hair, neck, shoulders, camera, crop, lighting and background. Preserve the natural lip color, texture, thickness and asymmetry. Keep the upper lip border and Cupid's bow aligned with the reference philtrum and head perspective; do not twist the mouth sideways. The rest of the face stays relaxed, without a smile or raised cheeks.",
+      "angle": "front",
+      "expression": {
+        "jawOpen": 0.5,
+        "mouthWidth": 1
+      }
+    },
+    {
+      "kind": "oral",
+      "role": "front-narrow-open-correction",
+      "prompt": "Fully open the mouth to articulate a clear sustained vowel. Lower the lower jaw naturally while retaining the original upper-jaw position and facial proportions, creating a tall, clearly visible opening between the lips. The upper lip stays relaxed and the lower lip moves down with the jaw, revealing the oral cavity and naturally visible teeth and tongue. The mouth is fully open for speech, not merely parted. Shape the lips into a gently rounded, narrower oval for oo. Maintain the specified vertical opening inside the rounded shape and preserve the natural lip thickness, without pushing the lips forward. Edit the supplied photograph of this same person. Change only the lips and the necessary lower-jaw motion. Keep the exact reference head angle, gaze, nose perspective, upper jaw, facial proportions, skin texture, hair, neck, shoulders, camera, crop, lighting and background. Preserve the natural lip color, texture, thickness and asymmetry. Keep the upper lip border and Cupid's bow aligned with the reference philtrum and head perspective; do not twist the mouth sideways. The rest of the face stays relaxed, without a smile or raised cheeks.",
+      "angle": "front",
+      "expression": {
+        "jawOpen": 1,
+        "mouthWidth": -1
+      }
+    },
+    {
+      "kind": "oral",
+      "role": "front-neutral-open",
+      "prompt": "Fully open the mouth to articulate a clear sustained vowel. Lower the lower jaw naturally while retaining the original upper-jaw position and facial proportions, creating a tall, clearly visible opening between the lips. The upper lip stays relaxed and the lower lip moves down with the jaw, revealing the oral cavity and naturally visible teeth and tongue. The mouth is fully open for speech, not merely parted. Keep the lips at their natural resting width and thickness, without stretching the corners sideways. Edit the supplied photograph of this same person. Change only the lips and the necessary lower-jaw motion. Keep the exact reference head angle, gaze, nose perspective, upper jaw, facial proportions, skin texture, hair, neck, shoulders, camera, crop, lighting and background. Preserve the natural lip color, texture, thickness and asymmetry. Keep the upper lip border and Cupid's bow aligned with the reference philtrum and head perspective; do not twist the mouth sideways. The rest of the face stays relaxed, without a smile or raised cheeks.",
+      "angle": "front",
+      "expression": {
+        "jawOpen": 1,
+        "mouthWidth": 0
+      }
+    },
+    {
+      "kind": "oral",
+      "role": "front-wide-open",
+      "prompt": "Fully open the mouth to articulate a clear sustained vowel. Lower the lower jaw naturally while retaining the original upper-jaw position and facial proportions, creating a tall, clearly visible opening between the lips. The upper lip stays relaxed and the lower lip moves down with the jaw, revealing the oral cavity and naturally visible teeth and tongue. The mouth is fully open for speech, not merely parted. Spread the lip corners sideways for eh, making a wider oval while maintaining the specified vertical opening. Keep the upper lip naturally thick, the cheeks relaxed and the expression unsmiling. Edit the supplied photograph of this same person. Change only the lips and the necessary lower-jaw motion. Keep the exact reference head angle, gaze, nose perspective, upper jaw, facial proportions, skin texture, hair, neck, shoulders, camera, crop, lighting and background. Preserve the natural lip color, texture, thickness and asymmetry. Keep the upper lip border and Cupid's bow aligned with the reference philtrum and head perspective; do not twist the mouth sideways. The rest of the face stays relaxed, without a smile or raised cheeks.",
+      "angle": "front",
+      "expression": {
+        "jawOpen": 1,
+        "mouthWidth": 1
+      }
+    },
+    {
+      "kind": "oral",
+      "role": "left-narrow-closed",
+      "prompt": "The upper and lower lips touch along the entire seam, including both corners, as the person hums mmm. There is no opening between the lips and no visible teeth. Gently round and narrow the closed lips without protruding them. Preserve their natural thickness and keep the entire seam closed. Edit the supplied photograph of this same person. Change only the lips and the necessary lower-jaw motion. Keep the exact reference head angle, gaze, nose perspective, upper jaw, facial proportions, skin texture, hair, neck, shoulders, camera, crop, lighting and background. Preserve the natural lip color, texture, thickness and asymmetry. Keep the upper lip border and Cupid's bow aligned with the reference philtrum and head perspective; do not twist the mouth sideways. The rest of the face stays relaxed, without a smile or raised cheeks.",
+      "angle": "left",
+      "expression": {
+        "jawOpen": 0,
+        "mouthWidth": -1
+      }
+    },
+    {
+      "kind": "oral",
+      "role": "left-wide-closed",
+      "prompt": "The upper and lower lips touch along the entire seam, including both corners, as the person hums mmm. There is no opening between the lips and no visible teeth. Gently spread the closed lip corners sideways. Preserve their natural thickness and keep the entire seam closed, without smiling or lifting the cheeks. Edit the supplied photograph of this same person. Change only the lips and the necessary lower-jaw motion. Keep the exact reference head angle, gaze, nose perspective, upper jaw, facial proportions, skin texture, hair, neck, shoulders, camera, crop, lighting and background. Preserve the natural lip color, texture, thickness and asymmetry. Keep the upper lip border and Cupid's bow aligned with the reference philtrum and head perspective; do not twist the mouth sideways. The rest of the face stays relaxed, without a smile or raised cheeks.",
+      "angle": "left",
+      "expression": {
+        "jawOpen": 0,
+        "mouthWidth": 1
+      }
+    },
+    {
+      "kind": "oral",
+      "role": "left-narrow-small",
+      "prompt": "The person begins a quiet spoken vowel. The lower jaw is slightly lowered and the upper and lower lips are gently parted, leaving a small but clearly visible opening into the inner mouth. Shape the lips into a gently rounded, narrower oval for oo. Maintain the specified vertical opening inside the rounded shape and preserve the natural lip thickness, without pushing the lips forward. Edit the supplied photograph of this same person. Change only the lips and the necessary lower-jaw motion. Keep the exact reference head angle, gaze, nose perspective, upper jaw, facial proportions, skin texture, hair, neck, shoulders, camera, crop, lighting and background. Preserve the natural lip color, texture, thickness and asymmetry. Keep the upper lip border and Cupid's bow aligned with the reference philtrum and head perspective; do not twist the mouth sideways. The rest of the face stays relaxed, without a smile or raised cheeks.",
+      "angle": "left",
+      "expression": {
+        "jawOpen": 0.5,
+        "mouthWidth": -1
+      }
+    },
+    {
+      "kind": "oral",
+      "role": "left-neutral-small",
+      "prompt": "The person begins a quiet spoken vowel. The lower jaw is slightly lowered and the upper and lower lips are gently parted, leaving a small but clearly visible opening into the inner mouth. Keep the lips at their natural resting width and thickness, without stretching the corners sideways. Edit the supplied photograph of this same person. Change only the lips and the necessary lower-jaw motion. Keep the exact reference head angle, gaze, nose perspective, upper jaw, facial proportions, skin texture, hair, neck, shoulders, camera, crop, lighting and background. Preserve the natural lip color, texture, thickness and asymmetry. Keep the upper lip border and Cupid's bow aligned with the reference philtrum and head perspective; do not twist the mouth sideways. The rest of the face stays relaxed, without a smile or raised cheeks.",
+      "angle": "left",
+      "expression": {
+        "jawOpen": 0.5,
+        "mouthWidth": 0
+      }
+    },
+    {
+      "kind": "oral",
+      "role": "left-wide-small",
+      "prompt": "The person begins a quiet spoken vowel. The lower jaw is slightly lowered and the upper and lower lips are gently parted, leaving a small but clearly visible opening into the inner mouth. Spread the lip corners sideways for eh, making a wider oval while maintaining the specified vertical opening. Keep the upper lip naturally thick, the cheeks relaxed and the expression unsmiling. Edit the supplied photograph of this same person. Change only the lips and the necessary lower-jaw motion. Keep the exact reference head angle, gaze, nose perspective, upper jaw, facial proportions, skin texture, hair, neck, shoulders, camera, crop, lighting and background. Preserve the natural lip color, texture, thickness and asymmetry. Keep the upper lip border and Cupid's bow aligned with the reference philtrum and head perspective; do not twist the mouth sideways. The rest of the face stays relaxed, without a smile or raised cheeks.",
+      "angle": "left",
+      "expression": {
+        "jawOpen": 0.5,
+        "mouthWidth": 1
+      }
+    },
+    {
+      "kind": "oral",
+      "role": "left-narrow-open",
+      "prompt": "The person sustains a spoken vowel with a comfortably open mouth. The lower jaw drops naturally and the upper and lower lips separate into a clearly visible open oval, revealing the oral cavity and naturally visible teeth. The opening is distinctly larger than a slightly parted mouth. Shape the lips into a gently rounded, narrower oval for oo. Maintain the specified vertical opening inside the rounded shape and preserve the natural lip thickness, without pushing the lips forward. Edit the supplied photograph of this same person. Change only the lips and the necessary lower-jaw motion. Keep the exact reference head angle, gaze, nose perspective, upper jaw, facial proportions, skin texture, hair, neck, shoulders, camera, crop, lighting and background. Preserve the natural lip color, texture, thickness and asymmetry. Keep the upper lip border and Cupid's bow aligned with the reference philtrum and head perspective; do not twist the mouth sideways. The rest of the face stays relaxed, without a smile or raised cheeks.",
+      "angle": "left",
+      "expression": {
+        "jawOpen": 1,
+        "mouthWidth": -1
+      }
+    },
+    {
+      "kind": "oral",
+      "role": "left-neutral-open",
+      "prompt": "The person sustains a spoken vowel with a comfortably open mouth. The lower jaw drops naturally and the upper and lower lips separate into a clearly visible open oval, revealing the oral cavity and naturally visible teeth. The opening is distinctly larger than a slightly parted mouth. Keep the lips at their natural resting width and thickness, without stretching the corners sideways. Edit the supplied photograph of this same person. Change only the lips and the necessary lower-jaw motion. Keep the exact reference head angle, gaze, nose perspective, upper jaw, facial proportions, skin texture, hair, neck, shoulders, camera, crop, lighting and background. Preserve the natural lip color, texture, thickness and asymmetry. Keep the upper lip border and Cupid's bow aligned with the reference philtrum and head perspective; do not twist the mouth sideways. The rest of the face stays relaxed, without a smile or raised cheeks.",
+      "angle": "left",
+      "expression": {
+        "jawOpen": 1,
+        "mouthWidth": 0
+      }
+    },
+    {
+      "kind": "oral",
+      "role": "left-wide-open",
+      "prompt": "The person sustains a spoken vowel with a comfortably open mouth. The lower jaw drops naturally and the upper and lower lips separate into a clearly visible open oval, revealing the oral cavity and naturally visible teeth. The opening is distinctly larger than a slightly parted mouth. Spread the lip corners sideways for eh, making a wider oval while maintaining the specified vertical opening. Keep the upper lip naturally thick, the cheeks relaxed and the expression unsmiling. Edit the supplied photograph of this same person. Change only the lips and the necessary lower-jaw motion. Keep the exact reference head angle, gaze, nose perspective, upper jaw, facial proportions, skin texture, hair, neck, shoulders, camera, crop, lighting and background. Preserve the natural lip color, texture, thickness and asymmetry. Keep the upper lip border and Cupid's bow aligned with the reference philtrum and head perspective; do not twist the mouth sideways. The rest of the face stays relaxed, without a smile or raised cheeks.",
+      "angle": "left",
+      "expression": {
+        "jawOpen": 1,
+        "mouthWidth": 1
+      }
+    },
+    {
+      "kind": "oral",
+      "role": "up-narrow-closed",
+      "prompt": "The upper and lower lips touch along the entire seam, including both corners, as the person hums mmm. There is no opening between the lips and no visible teeth. Gently round and narrow the closed lips without protruding them. Preserve their natural thickness and keep the entire seam closed. Edit the supplied photograph of this same person. Change only the lips and the necessary lower-jaw motion. Keep the exact reference head angle, gaze, nose perspective, upper jaw, facial proportions, skin texture, hair, neck, shoulders, camera, crop, lighting and background. Preserve the natural lip color, texture, thickness and asymmetry. Keep the upper lip border and Cupid's bow aligned with the reference philtrum and head perspective; do not twist the mouth sideways. The rest of the face stays relaxed, without a smile or raised cheeks.",
+      "angle": "up",
+      "expression": {
+        "jawOpen": 0,
+        "mouthWidth": -1
+      }
+    },
+    {
+      "kind": "oral",
+      "role": "up-wide-closed",
+      "prompt": "The upper and lower lips touch along the entire seam, including both corners, as the person hums mmm. There is no opening between the lips and no visible teeth. Gently spread the closed lip corners sideways. Preserve their natural thickness and keep the entire seam closed, without smiling or lifting the cheeks. Edit the supplied photograph of this same person. Change only the lips and the necessary lower-jaw motion. Keep the exact reference head angle, gaze, nose perspective, upper jaw, facial proportions, skin texture, hair, neck, shoulders, camera, crop, lighting and background. Preserve the natural lip color, texture, thickness and asymmetry. Keep the upper lip border and Cupid's bow aligned with the reference philtrum and head perspective; do not twist the mouth sideways. The rest of the face stays relaxed, without a smile or raised cheeks.",
+      "angle": "up",
+      "expression": {
+        "jawOpen": 0,
+        "mouthWidth": 1
+      }
+    },
+    {
+      "kind": "oral",
+      "role": "up-narrow-small",
+      "prompt": "The person begins a quiet spoken vowel. The lower jaw is slightly lowered and the upper and lower lips are gently parted, leaving a small but clearly visible opening into the inner mouth. Shape the lips into a gently rounded, narrower oval for oo. Maintain the specified vertical opening inside the rounded shape and preserve the natural lip thickness, without pushing the lips forward. Edit the supplied photograph of this same person. Change only the lips and the necessary lower-jaw motion. Keep the exact reference head angle, gaze, nose perspective, upper jaw, facial proportions, skin texture, hair, neck, shoulders, camera, crop, lighting and background. Preserve the natural lip color, texture, thickness and asymmetry. Keep the upper lip border and Cupid's bow aligned with the reference philtrum and head perspective; do not twist the mouth sideways. The rest of the face stays relaxed, without a smile or raised cheeks.",
+      "angle": "up",
+      "expression": {
+        "jawOpen": 0.5,
+        "mouthWidth": -1
+      }
+    },
+    {
+      "kind": "oral",
+      "role": "up-neutral-small",
+      "prompt": "The person begins a quiet spoken vowel. The lower jaw is slightly lowered and the upper and lower lips are gently parted, leaving a small but clearly visible opening into the inner mouth. Keep the lips at their natural resting width and thickness, without stretching the corners sideways. Edit the supplied photograph of this same person. Change only the lips and the necessary lower-jaw motion. Keep the exact reference head angle, gaze, nose perspective, upper jaw, facial proportions, skin texture, hair, neck, shoulders, camera, crop, lighting and background. Preserve the natural lip color, texture, thickness and asymmetry. Keep the upper lip border and Cupid's bow aligned with the reference philtrum and head perspective; do not twist the mouth sideways. The rest of the face stays relaxed, without a smile or raised cheeks.",
+      "angle": "up",
+      "expression": {
+        "jawOpen": 0.5,
+        "mouthWidth": 0
+      }
+    },
+    {
+      "kind": "oral",
+      "role": "up-wide-small",
+      "prompt": "The person begins a quiet spoken vowel. The lower jaw is slightly lowered and the upper and lower lips are gently parted, leaving a small but clearly visible opening into the inner mouth. Spread the lip corners sideways for eh, making a wider oval while maintaining the specified vertical opening. Keep the upper lip naturally thick, the cheeks relaxed and the expression unsmiling. Edit the supplied photograph of this same person. Change only the lips and the necessary lower-jaw motion. Keep the exact reference head angle, gaze, nose perspective, upper jaw, facial proportions, skin texture, hair, neck, shoulders, camera, crop, lighting and background. Preserve the natural lip color, texture, thickness and asymmetry. Keep the upper lip border and Cupid's bow aligned with the reference philtrum and head perspective; do not twist the mouth sideways. The rest of the face stays relaxed, without a smile or raised cheeks.",
+      "angle": "up",
+      "expression": {
+        "jawOpen": 0.5,
+        "mouthWidth": 1
+      }
+    },
+    {
+      "kind": "oral",
+      "role": "up-narrow-open",
+      "prompt": "The person sustains a spoken vowel with a comfortably open mouth. The lower jaw drops naturally and the upper and lower lips separate into a clearly visible open oval, revealing the oral cavity and naturally visible teeth. The opening is distinctly larger than a slightly parted mouth. Shape the lips into a gently rounded, narrower oval for oo. Maintain the specified vertical opening inside the rounded shape and preserve the natural lip thickness, without pushing the lips forward. Edit the supplied photograph of this same person. Change only the lips and the necessary lower-jaw motion. Keep the exact reference head angle, gaze, nose perspective, upper jaw, facial proportions, skin texture, hair, neck, shoulders, camera, crop, lighting and background. Preserve the natural lip color, texture, thickness and asymmetry. Keep the upper lip border and Cupid's bow aligned with the reference philtrum and head perspective; do not twist the mouth sideways. The rest of the face stays relaxed, without a smile or raised cheeks.",
+      "angle": "up",
+      "expression": {
+        "jawOpen": 1,
+        "mouthWidth": -1
+      }
+    },
+    {
+      "kind": "oral",
+      "role": "up-neutral-open",
+      "prompt": "The person sustains a spoken vowel with a comfortably open mouth. The lower jaw drops naturally and the upper and lower lips separate into a clearly visible open oval, revealing the oral cavity and naturally visible teeth. The opening is distinctly larger than a slightly parted mouth. Keep the lips at their natural resting width and thickness, without stretching the corners sideways. Edit the supplied photograph of this same person. Change only the lips and the necessary lower-jaw motion. Keep the exact reference head angle, gaze, nose perspective, upper jaw, facial proportions, skin texture, hair, neck, shoulders, camera, crop, lighting and background. Preserve the natural lip color, texture, thickness and asymmetry. Keep the upper lip border and Cupid's bow aligned with the reference philtrum and head perspective; do not twist the mouth sideways. The rest of the face stays relaxed, without a smile or raised cheeks.",
+      "angle": "up",
+      "expression": {
+        "jawOpen": 1,
+        "mouthWidth": 0
+      }
+    },
+    {
+      "kind": "oral",
+      "role": "up-wide-open",
+      "prompt": "The person sustains a spoken vowel with a comfortably open mouth. The lower jaw drops naturally and the upper and lower lips separate into a clearly visible open oval, revealing the oral cavity and naturally visible teeth. The opening is distinctly larger than a slightly parted mouth. Spread the lip corners sideways for eh, making a wider oval while maintaining the specified vertical opening. Keep the upper lip naturally thick, the cheeks relaxed and the expression unsmiling. Edit the supplied photograph of this same person. Change only the lips and the necessary lower-jaw motion. Keep the exact reference head angle, gaze, nose perspective, upper jaw, facial proportions, skin texture, hair, neck, shoulders, camera, crop, lighting and background. Preserve the natural lip color, texture, thickness and asymmetry. Keep the upper lip border and Cupid's bow aligned with the reference philtrum and head perspective; do not twist the mouth sideways. The rest of the face stays relaxed, without a smile or raised cheeks.",
+      "angle": "up",
+      "expression": {
+        "jawOpen": 1,
+        "mouthWidth": 1
+      }
+    },
+    {
+      "kind": "oral",
+      "role": "right-narrow-closed",
+      "prompt": "The upper and lower lips touch along the entire seam, including both corners, as the person hums mmm. There is no opening between the lips and no visible teeth. Gently round and narrow the closed lips without protruding them. Preserve their natural thickness and keep the entire seam closed. Edit the supplied photograph of this same person. Change only the lips and the necessary lower-jaw motion. Keep the exact reference head angle, gaze, nose perspective, upper jaw, facial proportions, skin texture, hair, neck, shoulders, camera, crop, lighting and background. Preserve the natural lip color, texture, thickness and asymmetry. Keep the upper lip border and Cupid's bow aligned with the reference philtrum and head perspective; do not twist the mouth sideways. The rest of the face stays relaxed, without a smile or raised cheeks.",
+      "angle": "right",
+      "expression": {
+        "jawOpen": 0,
+        "mouthWidth": -1
+      }
+    },
+    {
+      "kind": "oral",
+      "role": "right-wide-closed",
+      "prompt": "The upper and lower lips touch along the entire seam, including both corners, as the person hums mmm. There is no opening between the lips and no visible teeth. Gently spread the closed lip corners sideways. Preserve their natural thickness and keep the entire seam closed, without smiling or lifting the cheeks. Edit the supplied photograph of this same person. Change only the lips and the necessary lower-jaw motion. Keep the exact reference head angle, gaze, nose perspective, upper jaw, facial proportions, skin texture, hair, neck, shoulders, camera, crop, lighting and background. Preserve the natural lip color, texture, thickness and asymmetry. Keep the upper lip border and Cupid's bow aligned with the reference philtrum and head perspective; do not twist the mouth sideways. The rest of the face stays relaxed, without a smile or raised cheeks.",
+      "angle": "right",
+      "expression": {
+        "jawOpen": 0,
+        "mouthWidth": 1
+      }
+    },
+    {
+      "kind": "oral",
+      "role": "right-narrow-small",
+      "prompt": "The person begins a quiet spoken vowel. The lower jaw is slightly lowered and the upper and lower lips are gently parted, leaving a small but clearly visible opening into the inner mouth. Shape the lips into a gently rounded, narrower oval for oo. Maintain the specified vertical opening inside the rounded shape and preserve the natural lip thickness, without pushing the lips forward. Edit the supplied photograph of this same person. Change only the lips and the necessary lower-jaw motion. Keep the exact reference head angle, gaze, nose perspective, upper jaw, facial proportions, skin texture, hair, neck, shoulders, camera, crop, lighting and background. Preserve the natural lip color, texture, thickness and asymmetry. Keep the upper lip border and Cupid's bow aligned with the reference philtrum and head perspective; do not twist the mouth sideways. The rest of the face stays relaxed, without a smile or raised cheeks.",
+      "angle": "right",
+      "expression": {
+        "jawOpen": 0.5,
+        "mouthWidth": -1
+      }
+    },
+    {
+      "kind": "oral",
+      "role": "right-neutral-small",
+      "prompt": "The person begins a quiet spoken vowel. The lower jaw is slightly lowered and the upper and lower lips are gently parted, leaving a small but clearly visible opening into the inner mouth. Keep the lips at their natural resting width and thickness, without stretching the corners sideways. Edit the supplied photograph of this same person. Change only the lips and the necessary lower-jaw motion. Keep the exact reference head angle, gaze, nose perspective, upper jaw, facial proportions, skin texture, hair, neck, shoulders, camera, crop, lighting and background. Preserve the natural lip color, texture, thickness and asymmetry. Keep the upper lip border and Cupid's bow aligned with the reference philtrum and head perspective; do not twist the mouth sideways. The rest of the face stays relaxed, without a smile or raised cheeks.",
+      "angle": "right",
+      "expression": {
+        "jawOpen": 0.5,
+        "mouthWidth": 0
+      }
+    },
+    {
+      "kind": "oral",
+      "role": "right-wide-small",
+      "prompt": "The person begins a quiet spoken vowel. The lower jaw is slightly lowered and the upper and lower lips are gently parted, leaving a small but clearly visible opening into the inner mouth. Spread the lip corners sideways for eh, making a wider oval while maintaining the specified vertical opening. Keep the upper lip naturally thick, the cheeks relaxed and the expression unsmiling. Edit the supplied photograph of this same person. Change only the lips and the necessary lower-jaw motion. Keep the exact reference head angle, gaze, nose perspective, upper jaw, facial proportions, skin texture, hair, neck, shoulders, camera, crop, lighting and background. Preserve the natural lip color, texture, thickness and asymmetry. Keep the upper lip border and Cupid's bow aligned with the reference philtrum and head perspective; do not twist the mouth sideways. The rest of the face stays relaxed, without a smile or raised cheeks.",
+      "angle": "right",
+      "expression": {
+        "jawOpen": 0.5,
+        "mouthWidth": 1
+      }
+    },
+    {
+      "kind": "oral",
+      "role": "right-narrow-open",
+      "prompt": "The person sustains a spoken vowel with a comfortably open mouth. The lower jaw drops naturally and the upper and lower lips separate into a clearly visible open oval, revealing the oral cavity and naturally visible teeth. The opening is distinctly larger than a slightly parted mouth. Shape the lips into a gently rounded, narrower oval for oo. Maintain the specified vertical opening inside the rounded shape and preserve the natural lip thickness, without pushing the lips forward. Edit the supplied photograph of this same person. Change only the lips and the necessary lower-jaw motion. Keep the exact reference head angle, gaze, nose perspective, upper jaw, facial proportions, skin texture, hair, neck, shoulders, camera, crop, lighting and background. Preserve the natural lip color, texture, thickness and asymmetry. Keep the upper lip border and Cupid's bow aligned with the reference philtrum and head perspective; do not twist the mouth sideways. The rest of the face stays relaxed, without a smile or raised cheeks.",
+      "angle": "right",
+      "expression": {
+        "jawOpen": 1,
+        "mouthWidth": -1
+      }
+    },
+    {
+      "kind": "oral",
+      "role": "right-neutral-open",
+      "prompt": "The person sustains a spoken vowel with a comfortably open mouth. The lower jaw drops naturally and the upper and lower lips separate into a clearly visible open oval, revealing the oral cavity and naturally visible teeth. The opening is distinctly larger than a slightly parted mouth. Keep the lips at their natural resting width and thickness, without stretching the corners sideways. Edit the supplied photograph of this same person. Change only the lips and the necessary lower-jaw motion. Keep the exact reference head angle, gaze, nose perspective, upper jaw, facial proportions, skin texture, hair, neck, shoulders, camera, crop, lighting and background. Preserve the natural lip color, texture, thickness and asymmetry. Keep the upper lip border and Cupid's bow aligned with the reference philtrum and head perspective; do not twist the mouth sideways. The rest of the face stays relaxed, without a smile or raised cheeks.",
+      "angle": "right",
+      "expression": {
+        "jawOpen": 1,
+        "mouthWidth": 0
+      }
+    },
+    {
+      "kind": "oral",
+      "role": "right-wide-open",
+      "prompt": "The person sustains a spoken vowel with a comfortably open mouth. The lower jaw drops naturally and the upper and lower lips separate into a clearly visible open oval, revealing the oral cavity and naturally visible teeth. The opening is distinctly larger than a slightly parted mouth. Spread the lip corners sideways for eh, making a wider oval while maintaining the specified vertical opening. Keep the upper lip naturally thick, the cheeks relaxed and the expression unsmiling. Edit the supplied photograph of this same person. Change only the lips and the necessary lower-jaw motion. Keep the exact reference head angle, gaze, nose perspective, upper jaw, facial proportions, skin texture, hair, neck, shoulders, camera, crop, lighting and background. Preserve the natural lip color, texture, thickness and asymmetry. Keep the upper lip border and Cupid's bow aligned with the reference philtrum and head perspective; do not twist the mouth sideways. The rest of the face stays relaxed, without a smile or raised cheeks.",
+      "angle": "right",
+      "expression": {
+        "jawOpen": 1,
+        "mouthWidth": 1
+      }
+    },
+    {
+      "kind": "oral",
+      "role": "down-narrow-closed",
+      "prompt": "The upper and lower lips touch along the entire seam, including both corners, as the person hums mmm. There is no opening between the lips and no visible teeth. Gently round and narrow the closed lips without protruding them. Preserve their natural thickness and keep the entire seam closed. Edit the supplied photograph of this same person. Change only the lips and the necessary lower-jaw motion. Keep the exact reference head angle, gaze, nose perspective, upper jaw, facial proportions, skin texture, hair, neck, shoulders, camera, crop, lighting and background. Preserve the natural lip color, texture, thickness and asymmetry. Keep the upper lip border and Cupid's bow aligned with the reference philtrum and head perspective; do not twist the mouth sideways. The rest of the face stays relaxed, without a smile or raised cheeks.",
+      "angle": "down",
+      "expression": {
+        "jawOpen": 0,
+        "mouthWidth": -1
+      }
+    },
+    {
+      "kind": "oral",
+      "role": "down-wide-closed",
+      "prompt": "The upper and lower lips touch along the entire seam, including both corners, as the person hums mmm. There is no opening between the lips and no visible teeth. Gently spread the closed lip corners sideways. Preserve their natural thickness and keep the entire seam closed, without smiling or lifting the cheeks. Edit the supplied photograph of this same person. Change only the lips and the necessary lower-jaw motion. Keep the exact reference head angle, gaze, nose perspective, upper jaw, facial proportions, skin texture, hair, neck, shoulders, camera, crop, lighting and background. Preserve the natural lip color, texture, thickness and asymmetry. Keep the upper lip border and Cupid's bow aligned with the reference philtrum and head perspective; do not twist the mouth sideways. The rest of the face stays relaxed, without a smile or raised cheeks.",
+      "angle": "down",
+      "expression": {
+        "jawOpen": 0,
+        "mouthWidth": 1
+      }
+    },
+    {
+      "kind": "oral",
+      "role": "down-narrow-small",
+      "prompt": "The person begins a quiet spoken vowel. The lower jaw is slightly lowered and the upper and lower lips are gently parted, leaving a small but clearly visible opening into the inner mouth. Shape the lips into a gently rounded, narrower oval for oo. Maintain the specified vertical opening inside the rounded shape and preserve the natural lip thickness, without pushing the lips forward. Edit the supplied photograph of this same person. Change only the lips and the necessary lower-jaw motion. Keep the exact reference head angle, gaze, nose perspective, upper jaw, facial proportions, skin texture, hair, neck, shoulders, camera, crop, lighting and background. Preserve the natural lip color, texture, thickness and asymmetry. Keep the upper lip border and Cupid's bow aligned with the reference philtrum and head perspective; do not twist the mouth sideways. The rest of the face stays relaxed, without a smile or raised cheeks.",
+      "angle": "down",
+      "expression": {
+        "jawOpen": 0.5,
+        "mouthWidth": -1
+      }
+    },
+    {
+      "kind": "oral",
+      "role": "down-neutral-small",
+      "prompt": "The person begins a quiet spoken vowel. The lower jaw is slightly lowered and the upper and lower lips are gently parted, leaving a small but clearly visible opening into the inner mouth. Keep the lips at their natural resting width and thickness, without stretching the corners sideways. Edit the supplied photograph of this same person. Change only the lips and the necessary lower-jaw motion. Keep the exact reference head angle, gaze, nose perspective, upper jaw, facial proportions, skin texture, hair, neck, shoulders, camera, crop, lighting and background. Preserve the natural lip color, texture, thickness and asymmetry. Keep the upper lip border and Cupid's bow aligned with the reference philtrum and head perspective; do not twist the mouth sideways. The rest of the face stays relaxed, without a smile or raised cheeks.",
+      "angle": "down",
+      "expression": {
+        "jawOpen": 0.5,
+        "mouthWidth": 0
+      }
+    },
+    {
+      "kind": "oral",
+      "role": "down-wide-small",
+      "prompt": "The person begins a quiet spoken vowel. The lower jaw is slightly lowered and the upper and lower lips are gently parted, leaving a small but clearly visible opening into the inner mouth. Spread the lip corners sideways for eh, making a wider oval while maintaining the specified vertical opening. Keep the upper lip naturally thick, the cheeks relaxed and the expression unsmiling. Edit the supplied photograph of this same person. Change only the lips and the necessary lower-jaw motion. Keep the exact reference head angle, gaze, nose perspective, upper jaw, facial proportions, skin texture, hair, neck, shoulders, camera, crop, lighting and background. Preserve the natural lip color, texture, thickness and asymmetry. Keep the upper lip border and Cupid's bow aligned with the reference philtrum and head perspective; do not twist the mouth sideways. The rest of the face stays relaxed, without a smile or raised cheeks.",
+      "angle": "down",
+      "expression": {
+        "jawOpen": 0.5,
+        "mouthWidth": 1
+      }
+    },
+    {
+      "kind": "oral",
+      "role": "down-narrow-open",
+      "prompt": "The person sustains a spoken vowel with a comfortably open mouth. The lower jaw drops naturally and the upper and lower lips separate into a clearly visible open oval, revealing the oral cavity and naturally visible teeth. The opening is distinctly larger than a slightly parted mouth. Shape the lips into a gently rounded, narrower oval for oo. Maintain the specified vertical opening inside the rounded shape and preserve the natural lip thickness, without pushing the lips forward. Edit the supplied photograph of this same person. Change only the lips and the necessary lower-jaw motion. Keep the exact reference head angle, gaze, nose perspective, upper jaw, facial proportions, skin texture, hair, neck, shoulders, camera, crop, lighting and background. Preserve the natural lip color, texture, thickness and asymmetry. Keep the upper lip border and Cupid's bow aligned with the reference philtrum and head perspective; do not twist the mouth sideways. The rest of the face stays relaxed, without a smile or raised cheeks.",
+      "angle": "down",
+      "expression": {
+        "jawOpen": 1,
+        "mouthWidth": -1
+      }
+    },
+    {
+      "kind": "oral",
+      "role": "down-neutral-open",
+      "prompt": "The person sustains a spoken vowel with a comfortably open mouth. The lower jaw drops naturally and the upper and lower lips separate into a clearly visible open oval, revealing the oral cavity and naturally visible teeth. The opening is distinctly larger than a slightly parted mouth. Keep the lips at their natural resting width and thickness, without stretching the corners sideways. Edit the supplied photograph of this same person. Change only the lips and the necessary lower-jaw motion. Keep the exact reference head angle, gaze, nose perspective, upper jaw, facial proportions, skin texture, hair, neck, shoulders, camera, crop, lighting and background. Preserve the natural lip color, texture, thickness and asymmetry. Keep the upper lip border and Cupid's bow aligned with the reference philtrum and head perspective; do not twist the mouth sideways. The rest of the face stays relaxed, without a smile or raised cheeks.",
+      "angle": "down",
+      "expression": {
+        "jawOpen": 1,
+        "mouthWidth": 0
+      }
+    },
+    {
+      "kind": "oral",
+      "role": "down-wide-open",
+      "prompt": "The person sustains a spoken vowel with a comfortably open mouth. The lower jaw drops naturally and the upper and lower lips separate into a clearly visible open oval, revealing the oral cavity and naturally visible teeth. The opening is distinctly larger than a slightly parted mouth. Spread the lip corners sideways for eh, making a wider oval while maintaining the specified vertical opening. Keep the upper lip naturally thick, the cheeks relaxed and the expression unsmiling. Edit the supplied photograph of this same person. Change only the lips and the necessary lower-jaw motion. Keep the exact reference head angle, gaze, nose perspective, upper jaw, facial proportions, skin texture, hair, neck, shoulders, camera, crop, lighting and background. Preserve the natural lip color, texture, thickness and asymmetry. Keep the upper lip border and Cupid's bow aligned with the reference philtrum and head perspective; do not twist the mouth sideways. The rest of the face stays relaxed, without a smile or raised cheeks.",
+      "angle": "down",
+      "expression": {
+        "jawOpen": 1,
+        "mouthWidth": 1
+      }
+    }
+  ]
+}

@@ -1,0 +1,4 @@
+import test from 'node:test';import assert from 'node:assert/strict';import {selectStaticSpeechSamples} from '../lib/portrait-review/static-speech-selection.mjs';
+const p=(seconds,opening,width,closure,activity='speaking')=>({seconds,pose:{opening,width,closure,activity}});
+test('selection keeps first maxima, ignores idle and returns complete sampled objects',()=>{const a=p(.04,.2,.1,1),b=p(.08,.8,.2,0),c=p(.12,.8,-.9,1),idle=p(.16,9,9,9,'idle');const r=selectStaticSpeechSamples([a,b,c,idle]);assert.equal(r.closure,a);assert.equal(r.opening,b);assert.equal(r.transition,c);});
+test('equal adjacent motion retains earliest transition and no-speaking refuses',()=>{const a=p(.04,0,0,0),b=p(.08,1,0,0),c=p(.12,0,0,0);assert.equal(selectStaticSpeechSamples([a,b,c]).transition,b);assert.throws(()=>selectStaticSpeechSamples([p(.1,0,0,0,'idle')]),/No speaking/);});

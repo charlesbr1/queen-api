@@ -1,0 +1,14 @@
+{
+  "files": [],
+  "references": [
+    {
+      "path": "packages/queen-commons"
+    },
+    {
+      "path": "packages/queen-client"
+    },
+    {
+      "path": "packages/queen-server"
+    }
+  ]
+}

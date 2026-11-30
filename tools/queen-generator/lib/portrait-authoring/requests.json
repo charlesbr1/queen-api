@@ -1,0 +1,343 @@
+{
+  "schema": "queen.oral-prompts.v1",
+  "grids": {
+    "front": [
+      {
+        "id": "front-narrow-closed",
+        "expression": {
+          "jawOpen": 0,
+          "mouthWidth": -1
+        },
+        "prompt": "Edit only the mouth articulation of the woman in this photograph. Keep the exact same woman, head orientation, head position, gaze, open eyes, eyebrows, nose, cheekbones, hairstyle, neck, shoulders, framing, camera and lighting. Keep the head perfectly still: no head tilt, nod or turn. Keep her natural lip thickness and skin texture. The jaw may move only as needed for normal speech. Her lips are gently rounded and a little narrower horizontally, as just before saying the French sound \"ou\". The upper and lower lips touch completely, with no visible teeth and no hole between them. This is subtle natural speech, with a calm neutral expression. No smile, no grimace, no shout, no inflated lips, no exaggerated pout. All pixels away from the mouth should keep the same appearance."
+      },
+      {
+        "id": "front-wide-closed",
+        "expression": {
+          "jawOpen": 0,
+          "mouthWidth": 1
+        },
+        "prompt": "Edit only the mouth articulation of the woman in this photograph. Keep the exact same woman, head orientation, head position, gaze, open eyes, eyebrows, nose, cheekbones, hairstyle, neck, shoulders, framing, camera and lighting. Keep the head perfectly still: no head tilt, nod or turn. Keep her natural lip thickness and skin texture. The jaw may move only as needed for normal speech. Her lips are gently spread a little wider horizontally while remaining completely closed. The upper and lower lips touch, with no visible teeth or mouth opening. The corners stay relaxed, without a smile. This is subtle natural speech, with a calm neutral expression. No smile, no grimace, no shout, no inflated lips, no exaggerated pout. All pixels away from the mouth should keep the same appearance."
+      },
+      {
+        "id": "front-narrow-small",
+        "expression": {
+          "jawOpen": 0.5,
+          "mouthWidth": -1
+        },
+        "prompt": "Edit only the mouth articulation of the woman in this photograph. Keep the exact same woman, head orientation, head position, gaze, open eyes, eyebrows, nose, cheekbones, hairstyle, neck, shoulders, framing, camera and lighting. Keep the head perfectly still: no head tilt, nod or turn. Keep her natural lip thickness and skin texture. The jaw may move only as needed for normal speech. She is softly saying the French sound \"ou\", with gently rounded lips and a small circular opening. The lip corners move inward a little. The oral opening is small and dark; avoid showing a broad row of teeth. This is subtle natural speech, with a calm neutral expression. No smile, no grimace, no shout, no inflated lips, no exaggerated pout. All pixels away from the mouth should keep the same appearance."
+      },
+      {
+        "id": "front-neutral-small",
+        "expression": {
+          "jawOpen": 0.5,
+          "mouthWidth": 0
+        },
+        "prompt": "Edit only the mouth articulation of the woman in this photograph. Keep the exact same woman, head orientation, head position, gaze, open eyes, eyebrows, nose, cheekbones, hairstyle, neck, shoulders, framing, camera and lighting. Keep the head perfectly still: no head tilt, nod or turn. Keep her natural lip thickness and skin texture. The jaw may move only as needed for normal speech. She is softly saying the French sound \"a\", with her mouth just slightly open at its normal width. Show a small relaxed speaking gap and only a narrow glimpse of her upper front teeth. The jaw is barely lowered. This is subtle natural speech, with a calm neutral expression. No smile, no grimace, no shout, no inflated lips, no exaggerated pout. All pixels away from the mouth should keep the same appearance."
+      },
+      {
+        "id": "front-wide-small",
+        "expression": {
+          "jawOpen": 0.5,
+          "mouthWidth": 1
+        },
+        "prompt": "Edit only the mouth articulation of the woman in this photograph. Keep the exact same woman, head orientation, head position, gaze, open eyes, eyebrows, nose, cheekbones, hairstyle, neck, shoulders, framing, camera and lighting. Keep the head perfectly still: no head tilt, nod or turn. Keep her natural lip thickness and skin texture. The jaw may move only as needed for normal speech. She is quietly saying the French sound \"i\", with her lips gently spread horizontally and parted only slightly. Show only a narrow strip of upper front teeth. The jaw is barely lowered and the corners are relaxed, without a smile. This is subtle natural speech, with a calm neutral expression. No smile, no grimace, no shout, no inflated lips, no exaggerated pout. All pixels away from the mouth should keep the same appearance."
+      },
+      {
+        "id": "front-narrow-open-correction",
+        "expression": {
+          "jawOpen": 1,
+          "mouthWidth": -1
+        },
+        "prompt": "Edit only the mouth articulation of the woman in this photograph. Keep the exact same woman, head orientation, head position, gaze, open eyes, eyebrows, nose, cheekbones, hairstyle, neck, shoulders, framing, camera and lighting. Keep the head perfectly still: no head tilt, nod or turn. She is in the clearly open phase of saying the French sound \"ou\" in a normal conversation. Her lips are naturally rounded and a little narrower horizontally. Lower her jaw enough that the upper and lower lips are clearly separated vertically. Show a small, clearly visible dark oval mouth cavity, with a rounded vertical opening and visible depth inside. The opening must be distinctly taller than a tiny whispering gap. Keep the overall opening moderate and comfortable for ordinary conversational speech. The corners move inward gently and remain relaxed. Her teeth stay mostly hidden. Preserve her original natural lip thickness and skin texture; the lips stay soft and uninflated. Keep a calm neutral expression, without a smile, grimace, shout or exaggerated pout. The jaw may move only as needed for this spoken vowel. All pixels away from the mouth should keep the same appearance."
+      },
+      {
+        "id": "front-neutral-open",
+        "expression": {
+          "jawOpen": 1,
+          "mouthWidth": 0
+        },
+        "prompt": "Edit only the mouth articulation of the woman in this photograph. Keep the exact same woman, head orientation, head position, gaze, open eyes, eyebrows, nose, cheekbones, hairstyle, neck, shoulders, framing, camera and lighting. Keep the head perfectly still: no head tilt, nod or turn. Keep her natural lip thickness and skin texture. The jaw may move only as needed for normal speech. She is midway through saying the French sound \"a\", with a comfortable medium speaking opening at normal mouth width. Show her upper front teeth and the dark mouth interior below them. The jaw is naturally lowered a little; this is an ordinary spoken vowel, not a shout. This is subtle natural speech, with a calm neutral expression. No smile, no grimace, no shout, no inflated lips, no exaggerated pout. All pixels away from the mouth should keep the same appearance."
+      },
+      {
+        "id": "front-wide-open",
+        "expression": {
+          "jawOpen": 1,
+          "mouthWidth": 1
+        },
+        "prompt": "Edit only the mouth articulation of the woman in this photograph. Keep the exact same woman, head orientation, head position, gaze, open eyes, eyebrows, nose, cheekbones, hairstyle, neck, shoulders, framing, camera and lighting. Keep the head perfectly still: no head tilt, nod or turn. Keep her natural lip thickness and skin texture. The jaw may move only as needed for normal speech. She is saying the French sound \"e\" as in \"belle\", with her lips gently spread sideways and a comfortable medium speaking opening. Show her upper front teeth and some dark oral space below them. Keep the corners relaxed, without smiling. This is subtle natural speech, with a calm neutral expression. No smile, no grimace, no shout, no inflated lips, no exaggerated pout. All pixels away from the mouth should keep the same appearance."
+      }
+    ],
+    "left": [
+      {
+        "id": "left-narrow-closed",
+        "expression": {
+          "jawOpen": 0,
+          "mouthWidth": -1
+        },
+        "prompt": "Use the exact head perspective already visible in this input photograph, preserving the same amount of each cheek, nostril and ear that is visible. Edit only the mouth articulation of the woman in this photograph. Keep the exact same woman, head orientation, head position, gaze, open eyes, eyebrows, nose, cheekbones, hairstyle, neck, shoulders, framing, camera and lighting. Keep the existing head angle completely unchanged. Do not rotate, tilt, nod or straighten the head, and do not turn it back to a frontal view. Keep her natural lip thickness and skin texture. The jaw may move only as needed for normal speech. Her lips are gently rounded and a little narrower horizontally, as just before saying the French sound \"ou\". The upper and lower lips touch completely, with no visible teeth and no hole between them. This is subtle natural speech, with a calm neutral expression. No smile, no grimace, no shout, no inflated lips, no exaggerated pout. All pixels away from the mouth should keep the same appearance."
+      },
+      {
+        "id": "left-wide-closed",
+        "expression": {
+          "jawOpen": 0,
+          "mouthWidth": 1
+        },
+        "prompt": "Use the exact head perspective already visible in this input photograph, preserving the same amount of each cheek, nostril and ear that is visible. Edit only the mouth articulation of the woman in this photograph. Keep the exact same woman, head orientation, head position, gaze, open eyes, eyebrows, nose, cheekbones, hairstyle, neck, shoulders, framing, camera and lighting. Keep the existing head angle completely unchanged. Do not rotate, tilt, nod or straighten the head, and do not turn it back to a frontal view. Keep her natural lip thickness and skin texture. The jaw may move only as needed for normal speech. Her lips are gently spread a little wider horizontally while remaining completely closed. The upper and lower lips touch, with no visible teeth or mouth opening. The corners stay relaxed, without a smile. This is subtle natural speech, with a calm neutral expression. No smile, no grimace, no shout, no inflated lips, no exaggerated pout. All pixels away from the mouth should keep the same appearance."
+      },
+      {
+        "id": "left-narrow-small",
+        "expression": {
+          "jawOpen": 0.5,
+          "mouthWidth": -1
+        },
+        "prompt": "Use the exact head perspective already visible in this input photograph, preserving the same amount of each cheek, nostril and ear that is visible. Edit only the mouth articulation of the woman in this photograph. Keep the exact same woman, head orientation, head position, gaze, open eyes, eyebrows, nose, cheekbones, hairstyle, neck, shoulders, framing, camera and lighting. Keep the existing head angle completely unchanged. Do not rotate, tilt, nod or straighten the head, and do not turn it back to a frontal view. Keep her natural lip thickness and skin texture. The jaw may move only as needed for normal speech. She is softly saying the French sound \"ou\", with gently rounded lips and a small circular opening. The lip corners move inward a little. The oral opening is small and dark; avoid showing a broad row of teeth. This is subtle natural speech, with a calm neutral expression. No smile, no grimace, no shout, no inflated lips, no exaggerated pout. All pixels away from the mouth should keep the same appearance."
+      },
+      {
+        "id": "left-neutral-small",
+        "expression": {
+          "jawOpen": 0.5,
+          "mouthWidth": 0
+        },
+        "prompt": "Use the exact head perspective already visible in this input photograph, preserving the same amount of each cheek, nostril and ear that is visible. Edit only the mouth articulation of the woman in this photograph. Keep the exact same woman, head orientation, head position, gaze, open eyes, eyebrows, nose, cheekbones, hairstyle, neck, shoulders, framing, camera and lighting. Keep the existing head angle completely unchanged. Do not rotate, tilt, nod or straighten the head, and do not turn it back to a frontal view. Keep her natural lip thickness and skin texture. The jaw may move only as needed for normal speech. She is softly saying the French sound \"a\", with her mouth just slightly open at its normal width. Show a small relaxed speaking gap and only a narrow glimpse of her upper front teeth. The jaw is barely lowered. This is subtle natural speech, with a calm neutral expression. No smile, no grimace, no shout, no inflated lips, no exaggerated pout. All pixels away from the mouth should keep the same appearance."
+      },
+      {
+        "id": "left-wide-small",
+        "expression": {
+          "jawOpen": 0.5,
+          "mouthWidth": 1
+        },
+        "prompt": "Use the exact head perspective already visible in this input photograph, preserving the same amount of each cheek, nostril and ear that is visible. Edit only the mouth articulation of the woman in this photograph. Keep the exact same woman, head orientation, head position, gaze, open eyes, eyebrows, nose, cheekbones, hairstyle, neck, shoulders, framing, camera and lighting. Keep the existing head angle completely unchanged. Do not rotate, tilt, nod or straighten the head, and do not turn it back to a frontal view. Keep her natural lip thickness and skin texture. The jaw may move only as needed for normal speech. She is quietly saying the French sound \"i\", with her lips gently spread horizontally and parted only slightly. Show only a narrow strip of upper front teeth. The jaw is barely lowered and the corners are relaxed, without a smile. This is subtle natural speech, with a calm neutral expression. No smile, no grimace, no shout, no inflated lips, no exaggerated pout. All pixels away from the mouth should keep the same appearance."
+      },
+      {
+        "id": "left-narrow-open",
+        "expression": {
+          "jawOpen": 1,
+          "mouthWidth": -1
+        },
+        "prompt": "Use the exact head perspective already visible in this input photograph, preserving the same amount of each cheek, nostril and ear that is visible. Edit only the mouth articulation of the woman in this photograph. Keep the exact same woman, head orientation, head position, gaze, open eyes, eyebrows, nose, cheekbones, hairstyle, neck, shoulders, framing, camera and lighting. Keep the existing head angle completely unchanged. Do not rotate, tilt, nod or straighten the head, and do not turn it back to a frontal view. Keep her natural lip thickness and skin texture. The jaw may move only as needed for normal speech. She is saying the French sound \"ou\", with naturally rounded lips and a comfortable medium rounded opening, wider vertically than a soft whistle. The corners move inward gently. The opening stays suitable for conversational speech, with the teeth mostly hidden. This is subtle natural speech, with a calm neutral expression. No smile, no grimace, no shout, no inflated lips, no exaggerated pout. All pixels away from the mouth should keep the same appearance."
+      },
+      {
+        "id": "left-neutral-open",
+        "expression": {
+          "jawOpen": 1,
+          "mouthWidth": 0
+        },
+        "prompt": "Use the exact head perspective already visible in this input photograph, preserving the same amount of each cheek, nostril and ear that is visible. Edit only the mouth articulation of the woman in this photograph. Keep the exact same woman, head orientation, head position, gaze, open eyes, eyebrows, nose, cheekbones, hairstyle, neck, shoulders, framing, camera and lighting. Keep the existing head angle completely unchanged. Do not rotate, tilt, nod or straighten the head, and do not turn it back to a frontal view. Keep her natural lip thickness and skin texture. The jaw may move only as needed for normal speech. She is midway through saying the French sound \"a\", with a comfortable medium speaking opening at normal mouth width. Show her upper front teeth and the dark mouth interior below them. The jaw is naturally lowered a little; this is an ordinary spoken vowel, not a shout. This is subtle natural speech, with a calm neutral expression. No smile, no grimace, no shout, no inflated lips, no exaggerated pout. All pixels away from the mouth should keep the same appearance."
+      },
+      {
+        "id": "left-wide-open",
+        "expression": {
+          "jawOpen": 1,
+          "mouthWidth": 1
+        },
+        "prompt": "Use the exact head perspective already visible in this input photograph, preserving the same amount of each cheek, nostril and ear that is visible. Edit only the mouth articulation of the woman in this photograph. Keep the exact same woman, head orientation, head position, gaze, open eyes, eyebrows, nose, cheekbones, hairstyle, neck, shoulders, framing, camera and lighting. Keep the existing head angle completely unchanged. Do not rotate, tilt, nod or straighten the head, and do not turn it back to a frontal view. Keep her natural lip thickness and skin texture. The jaw may move only as needed for normal speech. She is saying the French sound \"e\" as in \"belle\", with her lips gently spread sideways and a comfortable medium speaking opening. Show her upper front teeth and some dark oral space below them. Keep the corners relaxed, without smiling. This is subtle natural speech, with a calm neutral expression. No smile, no grimace, no shout, no inflated lips, no exaggerated pout. All pixels away from the mouth should keep the same appearance."
+      }
+    ],
+    "up": [
+      {
+        "id": "up-narrow-closed",
+        "expression": {
+          "jawOpen": 0,
+          "mouthWidth": -1
+        },
+        "prompt": "Use the exact head perspective already visible in this input photograph, preserving the same amount of each cheek, nostril and ear that is visible. Edit only the mouth articulation of the woman in this photograph. Keep the exact same woman, head orientation, head position, gaze, open eyes, eyebrows, nose, cheekbones, hairstyle, neck, shoulders, framing, camera and lighting. Keep the existing head angle completely unchanged. Do not rotate, tilt, nod or straighten the head, and do not turn it back to a frontal view. Keep her natural lip thickness and skin texture. The jaw may move only as needed for normal speech. Her lips are gently rounded and a little narrower horizontally, as just before saying the French sound \"ou\". The upper and lower lips touch completely, with no visible teeth and no hole between them. This is subtle natural speech, with a calm neutral expression. No smile, no grimace, no shout, no inflated lips, no exaggerated pout. All pixels away from the mouth should keep the same appearance."
+      },
+      {
+        "id": "up-wide-closed",
+        "expression": {
+          "jawOpen": 0,
+          "mouthWidth": 1
+        },
+        "prompt": "Use the exact head perspective already visible in this input photograph, preserving the same amount of each cheek, nostril and ear that is visible. Edit only the mouth articulation of the woman in this photograph. Keep the exact same woman, head orientation, head position, gaze, open eyes, eyebrows, nose, cheekbones, hairstyle, neck, shoulders, framing, camera and lighting. Keep the existing head angle completely unchanged. Do not rotate, tilt, nod or straighten the head, and do not turn it back to a frontal view. Keep her natural lip thickness and skin texture. The jaw may move only as needed for normal speech. Her lips are gently spread a little wider horizontally while remaining completely closed. The upper and lower lips touch, with no visible teeth or mouth opening. The corners stay relaxed, without a smile. This is subtle natural speech, with a calm neutral expression. No smile, no grimace, no shout, no inflated lips, no exaggerated pout. All pixels away from the mouth should keep the same appearance."
+      },
+      {
+        "id": "up-narrow-small",
+        "expression": {
+          "jawOpen": 0.5,
+          "mouthWidth": -1
+        },
+        "prompt": "Use the exact head perspective already visible in this input photograph, preserving the same amount of each cheek, nostril and ear that is visible. Edit only the mouth articulation of the woman in this photograph. Keep the exact same woman, head orientation, head position, gaze, open eyes, eyebrows, nose, cheekbones, hairstyle, neck, shoulders, framing, camera and lighting. Keep the existing head angle completely unchanged. Do not rotate, tilt, nod or straighten the head, and do not turn it back to a frontal view. Keep her natural lip thickness and skin texture. The jaw may move only as needed for normal speech. She is softly saying the French sound \"ou\", with gently rounded lips and a small circular opening. The lip corners move inward a little. The oral opening is small and dark; avoid showing a broad row of teeth. This is subtle natural speech, with a calm neutral expression. No smile, no grimace, no shout, no inflated lips, no exaggerated pout. All pixels away from the mouth should keep the same appearance."
+      },
+      {
+        "id": "up-neutral-small",
+        "expression": {
+          "jawOpen": 0.5,
+          "mouthWidth": 0
+        },
+        "prompt": "Use the exact head perspective already visible in this input photograph, preserving the same amount of each cheek, nostril and ear that is visible. Edit only the mouth articulation of the woman in this photograph. Keep the exact same woman, head orientation, head position, gaze, open eyes, eyebrows, nose, cheekbones, hairstyle, neck, shoulders, framing, camera and lighting. Keep the existing head angle completely unchanged. Do not rotate, tilt, nod or straighten the head, and do not turn it back to a frontal view. Keep her natural lip thickness and skin texture. The jaw may move only as needed for normal speech. She is softly saying the French sound \"a\", with her mouth just slightly open at its normal width. Show a small relaxed speaking gap and only a narrow glimpse of her upper front teeth. The jaw is barely lowered. This is subtle natural speech, with a calm neutral expression. No smile, no grimace, no shout, no inflated lips, no exaggerated pout. All pixels away from the mouth should keep the same appearance."
+      },
+      {
+        "id": "up-wide-small",
+        "expression": {
+          "jawOpen": 0.5,
+          "mouthWidth": 1
+        },
+        "prompt": "Use the exact head perspective already visible in this input photograph, preserving the same amount of each cheek, nostril and ear that is visible. Edit only the mouth articulation of the woman in this photograph. Keep the exact same woman, head orientation, head position, gaze, open eyes, eyebrows, nose, cheekbones, hairstyle, neck, shoulders, framing, camera and lighting. Keep the existing head angle completely unchanged. Do not rotate, tilt, nod or straighten the head, and do not turn it back to a frontal view. Keep her natural lip thickness and skin texture. The jaw may move only as needed for normal speech. She is quietly saying the French sound \"i\", with her lips gently spread horizontally and parted only slightly. Show only a narrow strip of upper front teeth. The jaw is barely lowered and the corners are relaxed, without a smile. This is subtle natural speech, with a calm neutral expression. No smile, no grimace, no shout, no inflated lips, no exaggerated pout. All pixels away from the mouth should keep the same appearance."
+      },
+      {
+        "id": "up-narrow-open",
+        "expression": {
+          "jawOpen": 1,
+          "mouthWidth": -1
+        },
+        "prompt": "Use the exact head perspective already visible in this input photograph, preserving the same amount of each cheek, nostril and ear that is visible. Edit only the mouth articulation of the woman in this photograph. Keep the exact same woman, head orientation, head position, gaze, open eyes, eyebrows, nose, cheekbones, hairstyle, neck, shoulders, framing, camera and lighting. Keep the existing head angle completely unchanged. Do not rotate, tilt, nod or straighten the head, and do not turn it back to a frontal view. Keep her natural lip thickness and skin texture. The jaw may move only as needed for normal speech. She is saying the French sound \"ou\", with naturally rounded lips and a comfortable medium rounded opening, wider vertically than a soft whistle. The corners move inward gently. The opening stays suitable for conversational speech, with the teeth mostly hidden. This is subtle natural speech, with a calm neutral expression. No smile, no grimace, no shout, no inflated lips, no exaggerated pout. All pixels away from the mouth should keep the same appearance."
+      },
+      {
+        "id": "up-neutral-open",
+        "expression": {
+          "jawOpen": 1,
+          "mouthWidth": 0
+        },
+        "prompt": "Use the exact head perspective already visible in this input photograph, preserving the same amount of each cheek, nostril and ear that is visible. Edit only the mouth articulation of the woman in this photograph. Keep the exact same woman, head orientation, head position, gaze, open eyes, eyebrows, nose, cheekbones, hairstyle, neck, shoulders, framing, camera and lighting. Keep the existing head angle completely unchanged. Do not rotate, tilt, nod or straighten the head, and do not turn it back to a frontal view. Keep her natural lip thickness and skin texture. The jaw may move only as needed for normal speech. She is midway through saying the French sound \"a\", with a comfortable medium speaking opening at normal mouth width. Show her upper front teeth and the dark mouth interior below them. The jaw is naturally lowered a little; this is an ordinary spoken vowel, not a shout. This is subtle natural speech, with a calm neutral expression. No smile, no grimace, no shout, no inflated lips, no exaggerated pout. All pixels away from the mouth should keep the same appearance."
+      },
+      {
+        "id": "up-wide-open",
+        "expression": {
+          "jawOpen": 1,
+          "mouthWidth": 1
+        },
+        "prompt": "Use the exact head perspective already visible in this input photograph, preserving the same amount of each cheek, nostril and ear that is visible. Edit only the mouth articulation of the woman in this photograph. Keep the exact same woman, head orientation, head position, gaze, open eyes, eyebrows, nose, cheekbones, hairstyle, neck, shoulders, framing, camera and lighting. Keep the existing head angle completely unchanged. Do not rotate, tilt, nod or straighten the head, and do not turn it back to a frontal view. Keep her natural lip thickness and skin texture. The jaw may move only as needed for normal speech. She is saying the French sound \"e\" as in \"belle\", with her lips gently spread sideways and a comfortable medium speaking opening. Show her upper front teeth and some dark oral space below them. Keep the corners relaxed, without smiling. This is subtle natural speech, with a calm neutral expression. No smile, no grimace, no shout, no inflated lips, no exaggerated pout. All pixels away from the mouth should keep the same appearance."
+      }
+    ],
+    "right": [
+      {
+        "id": "right-narrow-closed",
+        "expression": {
+          "jawOpen": 0,
+          "mouthWidth": -1
+        },
+        "prompt": "Use the exact head perspective already visible in this input photograph, preserving the same amount of each cheek, nostril and ear that is visible. Edit only the mouth articulation of the woman in this photograph. Keep the exact same woman, head orientation, head position, gaze, open eyes, eyebrows, nose, cheekbones, hairstyle, neck, shoulders, framing, camera and lighting. Keep the existing head angle completely unchanged. Do not rotate, tilt, nod or straighten the head, and do not turn it back to a frontal view. Keep her natural lip thickness and skin texture. The jaw may move only as needed for normal speech. Her lips are gently rounded and a little narrower horizontally, as just before saying the French sound \"ou\". The upper and lower lips touch completely, with no visible teeth and no hole between them. This is subtle natural speech, with a calm neutral expression. No smile, no grimace, no shout, no inflated lips, no exaggerated pout. All pixels away from the mouth should keep the same appearance."
+      },
+      {
+        "id": "right-wide-closed",
+        "expression": {
+          "jawOpen": 0,
+          "mouthWidth": 1
+        },
+        "prompt": "Use the exact head perspective already visible in this input photograph, preserving the same amount of each cheek, nostril and ear that is visible. Edit only the mouth articulation of the woman in this photograph. Keep the exact same woman, head orientation, head position, gaze, open eyes, eyebrows, nose, cheekbones, hairstyle, neck, shoulders, framing, camera and lighting. Keep the existing head angle completely unchanged. Do not rotate, tilt, nod or straighten the head, and do not turn it back to a frontal view. Keep her natural lip thickness and skin texture. The jaw may move only as needed for normal speech. Her lips are gently spread a little wider horizontally while remaining completely closed. The upper and lower lips touch, with no visible teeth or mouth opening. The corners stay relaxed, without a smile. This is subtle natural speech, with a calm neutral expression. No smile, no grimace, no shout, no inflated lips, no exaggerated pout. All pixels away from the mouth should keep the same appearance."
+      },
+      {
+        "id": "right-narrow-small",
+        "expression": {
+          "jawOpen": 0.5,
+          "mouthWidth": -1
+        },
+        "prompt": "Use the exact head perspective already visible in this input photograph, preserving the same amount of each cheek, nostril and ear that is visible. Edit only the mouth articulation of the woman in this photograph. Keep the exact same woman, head orientation, head position, gaze, open eyes, eyebrows, nose, cheekbones, hairstyle, neck, shoulders, framing, camera and lighting. Keep the existing head angle completely unchanged. Do not rotate, tilt, nod or straighten the head, and do not turn it back to a frontal view. Keep her natural lip thickness and skin texture. The jaw may move only as needed for normal speech. She is softly saying the French sound \"ou\", with gently rounded lips and a small circular opening. The lip corners move inward a little. The oral opening is small and dark; avoid showing a broad row of teeth. This is subtle natural speech, with a calm neutral expression. No smile, no grimace, no shout, no inflated lips, no exaggerated pout. All pixels away from the mouth should keep the same appearance."
+      },
+      {
+        "id": "right-neutral-small",
+        "expression": {
+          "jawOpen": 0.5,
+          "mouthWidth": 0
+        },
+        "prompt": "Use the exact head perspective already visible in this input photograph, preserving the same amount of each cheek, nostril and ear that is visible. Edit only the mouth articulation of the woman in this photograph. Keep the exact same woman, head orientation, head position, gaze, open eyes, eyebrows, nose, cheekbones, hairstyle, neck, shoulders, framing, camera and lighting. Keep the existing head angle completely unchanged. Do not rotate, tilt, nod or straighten the head, and do not turn it back to a frontal view. Keep her natural lip thickness and skin texture. The jaw may move only as needed for normal speech. She is softly saying the French sound \"a\", with her mouth just slightly open at its normal width. Show a small relaxed speaking gap and only a narrow glimpse of her upper front teeth. The jaw is barely lowered. This is subtle natural speech, with a calm neutral expression. No smile, no grimace, no shout, no inflated lips, no exaggerated pout. All pixels away from the mouth should keep the same appearance."
+      },
+      {
+        "id": "right-wide-small",
+        "expression": {
+          "jawOpen": 0.5,
+          "mouthWidth": 1
+        },
+        "prompt": "Use the exact head perspective already visible in this input photograph, preserving the same amount of each cheek, nostril and ear that is visible. Edit only the mouth articulation of the woman in this photograph. Keep the exact same woman, head orientation, head position, gaze, open eyes, eyebrows, nose, cheekbones, hairstyle, neck, shoulders, framing, camera and lighting. Keep the existing head angle completely unchanged. Do not rotate, tilt, nod or straighten the head, and do not turn it back to a frontal view. Keep her natural lip thickness and skin texture. The jaw may move only as needed for normal speech. She is quietly saying the French sound \"i\", with her lips gently spread horizontally and parted only slightly. Show only a narrow strip of upper front teeth. The jaw is barely lowered and the corners are relaxed, without a smile. This is subtle natural speech, with a calm neutral expression. No smile, no grimace, no shout, no inflated lips, no exaggerated pout. All pixels away from the mouth should keep the same appearance."
+      },
+      {
+        "id": "right-narrow-open",
+        "expression": {
+          "jawOpen": 1,
+          "mouthWidth": -1
+        },
+        "prompt": "Use the exact head perspective already visible in this input photograph, preserving the same amount of each cheek, nostril and ear that is visible. Edit only the mouth articulation of the woman in this photograph. Keep the exact same woman, head orientation, head position, gaze, open eyes, eyebrows, nose, cheekbones, hairstyle, neck, shoulders, framing, camera and lighting. Keep the existing head angle completely unchanged. Do not rotate, tilt, nod or straighten the head, and do not turn it back to a frontal view. Keep her natural lip thickness and skin texture. The jaw may move only as needed for normal speech. She is saying the French sound \"ou\", with naturally rounded lips and a comfortable medium rounded opening, wider vertically than a soft whistle. The corners move inward gently. The opening stays suitable for conversational speech, with the teeth mostly hidden. This is subtle natural speech, with a calm neutral expression. No smile, no grimace, no shout, no inflated lips, no exaggerated pout. All pixels away from the mouth should keep the same appearance."
+      },
+      {
+        "id": "right-neutral-open",
+        "expression": {
+          "jawOpen": 1,
+          "mouthWidth": 0
+        },
+        "prompt": "Use the exact head perspective already visible in this input photograph, preserving the same amount of each cheek, nostril and ear that is visible. Edit only the mouth articulation of the woman in this photograph. Keep the exact same woman, head orientation, head position, gaze, open eyes, eyebrows, nose, cheekbones, hairstyle, neck, shoulders, framing, camera and lighting. Keep the existing head angle completely unchanged. Do not rotate, tilt, nod or straighten the head, and do not turn it back to a frontal view. Keep her natural lip thickness and skin texture. The jaw may move only as needed for normal speech. She is midway through saying the French sound \"a\", with a comfortable medium speaking opening at normal mouth width. Show her upper front teeth and the dark mouth interior below them. The jaw is naturally lowered a little; this is an ordinary spoken vowel, not a shout. This is subtle natural speech, with a calm neutral expression. No smile, no grimace, no shout, no inflated lips, no exaggerated pout. All pixels away from the mouth should keep the same appearance."
+      },
+      {
+        "id": "right-wide-open",
+        "expression": {
+          "jawOpen": 1,
+          "mouthWidth": 1
+        },
+        "prompt": "Use the exact head perspective already visible in this input photograph, preserving the same amount of each cheek, nostril and ear that is visible. Edit only the mouth articulation of the woman in this photograph. Keep the exact same woman, head orientation, head position, gaze, open eyes, eyebrows, nose, cheekbones, hairstyle, neck, shoulders, framing, camera and lighting. Keep the existing head angle completely unchanged. Do not rotate, tilt, nod or straighten the head, and do not turn it back to a frontal view. Keep her natural lip thickness and skin texture. The jaw may move only as needed for normal speech. She is saying the French sound \"e\" as in \"belle\", with her lips gently spread sideways and a comfortable medium speaking opening. Show her upper front teeth and some dark oral space below them. Keep the corners relaxed, without smiling. This is subtle natural speech, with a calm neutral expression. No smile, no grimace, no shout, no inflated lips, no exaggerated pout. All pixels away from the mouth should keep the same appearance."
+      }
+    ],
+    "down": [
+      {
+        "id": "down-narrow-closed",
+        "expression": {
+          "jawOpen": 0,
+          "mouthWidth": -1
+        },
+        "prompt": "Preserve this exact bowed-down head pose. Her chin stays tucked down toward her chest, her forehead tilts toward the camera, and she looks upward with her eyes from under her eyebrows. Keep the same top-of-nose view, with the nostrils hidden as in the input. Do not lift the chin or make the head upright. Keep the face at the exact same position, size, perspective and pitch as this input photograph. Preserve the same woman, skin texture, hair, eyes, eyebrows, cheeks, nose, neck, shoulders, framing and lighting. Change only the lips and the necessary small lower-jaw articulation, while the upper face and the downward head angle stay fixed. Her lips are gently rounded and a little narrower horizontally, as just before saying the French sound \"ou\". The upper and lower lips touch completely, with no visible teeth and no hole between them. This is subtle natural speech, with a calm neutral expression. No smile, no grimace, no shout, no inflated lips, no exaggerated pout. All pixels away from the mouth should keep the same appearance."
+      },
+      {
+        "id": "down-wide-closed",
+        "expression": {
+          "jawOpen": 0,
+          "mouthWidth": 1
+        },
+        "prompt": "Preserve this exact bowed-down head pose. Her chin stays tucked down toward her chest, her forehead tilts toward the camera, and she looks upward with her eyes from under her eyebrows. Keep the same top-of-nose view, with the nostrils hidden as in the input. Do not lift the chin or make the head upright. Keep the face at the exact same position, size, perspective and pitch as this input photograph. Preserve the same woman, skin texture, hair, eyes, eyebrows, cheeks, nose, neck, shoulders, framing and lighting. Change only the lips and the necessary small lower-jaw articulation, while the upper face and the downward head angle stay fixed. Her lips are gently spread a little wider horizontally while remaining completely closed. The upper and lower lips touch, with no visible teeth or mouth opening. The corners stay relaxed, without a smile. This is subtle natural speech, with a calm neutral expression. No smile, no grimace, no shout, no inflated lips, no exaggerated pout. All pixels away from the mouth should keep the same appearance."
+      },
+      {
+        "id": "down-narrow-small",
+        "expression": {
+          "jawOpen": 0.5,
+          "mouthWidth": -1
+        },
+        "prompt": "Preserve this exact bowed-down head pose. Her chin stays tucked down toward her chest, her forehead tilts toward the camera, and she looks upward with her eyes from under her eyebrows. Keep the same top-of-nose view, with the nostrils hidden as in the input. Do not lift the chin or make the head upright. Keep the face at the exact same position, size, perspective and pitch as this input photograph. Preserve the same woman, skin texture, hair, eyes, eyebrows, cheeks, nose, neck, shoulders, framing and lighting. Change only the lips and the necessary small lower-jaw articulation, while the upper face and the downward head angle stay fixed. She is softly saying the French sound \"ou\", with gently rounded lips and a small circular opening. The lip corners move inward a little. The oral opening is small and dark; avoid showing a broad row of teeth. This is subtle natural speech, with a calm neutral expression. No smile, no grimace, no shout, no inflated lips, no exaggerated pout. All pixels away from the mouth should keep the same appearance."
+      },
+      {
+        "id": "down-neutral-small",
+        "expression": {
+          "jawOpen": 0.5,
+          "mouthWidth": 0
+        },
+        "prompt": "Preserve this exact bowed-down head pose. Her chin stays tucked down toward her chest, her forehead tilts toward the camera, and she looks upward with her eyes from under her eyebrows. Keep the same top-of-nose view, with the nostrils hidden as in the input. Do not lift the chin or make the head upright. Keep the face at the exact same position, size, perspective and pitch as this input photograph. Preserve the same woman, skin texture, hair, eyes, eyebrows, cheeks, nose, neck, shoulders, framing and lighting. Change only the lips and the necessary small lower-jaw articulation, while the upper face and the downward head angle stay fixed. She is softly saying the French sound \"a\", with her mouth just slightly open at its normal width. Show a small relaxed speaking gap and only a narrow glimpse of her upper front teeth. The jaw is barely lowered. This is subtle natural speech, with a calm neutral expression. No smile, no grimace, no shout, no inflated lips, no exaggerated pout. All pixels away from the mouth should keep the same appearance."
+      },
+      {
+        "id": "down-wide-small",
+        "expression": {
+          "jawOpen": 0.5,
+          "mouthWidth": 1
+        },
+        "prompt": "Preserve this exact bowed-down head pose. Her chin stays tucked down toward her chest, her forehead tilts toward the camera, and she looks upward with her eyes from under her eyebrows. Keep the same top-of-nose view, with the nostrils hidden as in the input. Do not lift the chin or make the head upright. Keep the face at the exact same position, size, perspective and pitch as this input photograph. Preserve the same woman, skin texture, hair, eyes, eyebrows, cheeks, nose, neck, shoulders, framing and lighting. Change only the lips and the necessary small lower-jaw articulation, while the upper face and the downward head angle stay fixed. She is quietly saying the French sound \"i\", with her lips gently spread horizontally and parted only slightly. Show only a narrow strip of upper front teeth. The jaw is barely lowered and the corners are relaxed, without a smile. This is subtle natural speech, with a calm neutral expression. No smile, no grimace, no shout, no inflated lips, no exaggerated pout. All pixels away from the mouth should keep the same appearance."
+      },
+      {
+        "id": "down-narrow-open",
+        "expression": {
+          "jawOpen": 1,
+          "mouthWidth": -1
+        },
+        "prompt": "Preserve this exact bowed-down head pose. Her chin stays tucked down toward her chest, her forehead tilts toward the camera, and she looks upward with her eyes from under her eyebrows. Keep the same top-of-nose view, with the nostrils hidden as in the input. Do not lift the chin or make the head upright. Keep the face at the exact same position, size, perspective and pitch as this input photograph. Preserve the same woman, skin texture, hair, eyes, eyebrows, cheeks, nose, neck, shoulders, framing and lighting. Change only the lips and the necessary small lower-jaw articulation, while the upper face and the downward head angle stay fixed. She is saying the French sound \"ou\", with naturally rounded lips and a comfortable medium rounded opening, wider vertically than a soft whistle. The corners move inward gently. The opening stays suitable for conversational speech, with the teeth mostly hidden. This is subtle natural speech, with a calm neutral expression. No smile, no grimace, no shout, no inflated lips, no exaggerated pout. All pixels away from the mouth should keep the same appearance."
+      },
+      {
+        "id": "down-neutral-open",
+        "expression": {
+          "jawOpen": 1,
+          "mouthWidth": 0
+        },
+        "prompt": "Preserve this exact bowed-down head pose. Her chin stays tucked down toward her chest, her forehead tilts toward the camera, and she looks upward with her eyes from under her eyebrows. Keep the same top-of-nose view, with the nostrils hidden as in the input. Do not lift the chin or make the head upright. Keep the face at the exact same position, size, perspective and pitch as this input photograph. Preserve the same woman, skin texture, hair, eyes, eyebrows, cheeks, nose, neck, shoulders, framing and lighting. Change only the lips and the necessary small lower-jaw articulation, while the upper face and the downward head angle stay fixed. She is midway through saying the French sound \"a\", with a comfortable medium speaking opening at normal mouth width. Show her upper front teeth and the dark mouth interior below them. The jaw is naturally lowered a little; this is an ordinary spoken vowel, not a shout. This is subtle natural speech, with a calm neutral expression. No smile, no grimace, no shout, no inflated lips, no exaggerated pout. All pixels away from the mouth should keep the same appearance."
+      },
+      {
+        "id": "down-wide-open",
+        "expression": {
+          "jawOpen": 1,
+          "mouthWidth": 1
+        },
+        "prompt": "Preserve this exact bowed-down head pose. Her chin stays tucked down toward her chest, her forehead tilts toward the camera, and she looks upward with her eyes from under her eyebrows. Keep the same top-of-nose view, with the nostrils hidden as in the input. Do not lift the chin or make the head upright. Keep the face at the exact same position, size, perspective and pitch as this input photograph. Preserve the same woman, skin texture, hair, eyes, eyebrows, cheeks, nose, neck, shoulders, framing and lighting. Change only the lips and the necessary small lower-jaw articulation, while the upper face and the downward head angle stay fixed. She is saying the French sound \"e\" as in \"belle\", with her lips gently spread sideways and a comfortable medium speaking opening. Show her upper front teeth and some dark oral space below them. Keep the corners relaxed, without smiling. This is subtle natural speech, with a calm neutral expression. No smile, no grimace, no shout, no inflated lips, no exaggerated pout. All pixels away from the mouth should keep the same appearance."
+      }
+    ]
+  },
+  "mandible": {
+    "id": "front-separated-open",
+    "expression": {
+      "jawOpen": 1,
+      "mouthWidth": 0
+    },
+    "prompt": "A photograph of this exact same woman speaking the vowel ee with her jaw comfortably lowered and her mouth open. The upper teeth and lower teeth are apart: a visible DARK GAP separates the two dental rows. Show the small front faces and naturally rounded individual incisal edges of the LOWER FRONT TEETH immediately above her lower lip. Her lower lip uncovers only the upper part of the normal lower incisor crowns. The lower front teeth sit close behind the lower lip at the front of the mouth, in sharp focus. The tongue is not visible. Natural open speaking expression, relaxed mouth corners and natural small teeth. Preserve the exact woman, identity, head angle, face position, eyes, nose, cheekbones, skin, lip thickness, hair, shoulders, camera framing and lighting. Only mouth articulation changes."
+  }
+}

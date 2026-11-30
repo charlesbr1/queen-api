@@ -1,0 +1,16 @@
+import {requireThat,proceduralQ14} from './schema.mjs';
+const MAGIC=[78,50,68,71],HEADER=32,Q=16384;
+export function encodeNodalFields(fields,m){const n=m.nodes.length,v=m.grid[0]*m.grid[1],neutral=m.neutralNode;requireThat(fields instanceof Float32Array&&fields.length===n*v*2,'Wrong field length');const q=new Int32Array(fields.length);for(let i=0;i<q.length;i++){const x=fields[i]*Q;requireThat(Number.isInteger(x)&&x>=0&&x<=Q,'Expected exact finite normalized Q14 source fields');q[i]=x;}
+ const proc=proceduralQ14(m.grid),base=q.subarray(neutral*v*2,(neutral+1)*v*2),omit=base.every((x,i)=>x===proc[i]);requireThat(m.geometry.neutralOmitted===omit,'Neutral omission flag does not match actual fields');
+ const nodes=[...(omit?[]:[neutral]),...Array.from({length:n},(_,i)=>i).filter(i=>i!==neutral)],bytes=[];
+ for(const node of nodes)for(let axis=0;axis<2;axis++){let previous=0;for(let j=0;j<v;j++){const k=j*2+axis,r=q[node*v*2+k]-(node===neutral?proc[k]:base[k]),d=r-previous;previous=r;let u=d>=0?d*2:-d*2-1;do{const b=u&127;u=Math.floor(u/128);bytes.push(b|(u?128:0));}while(u);}}
+ const out=new Uint8Array(HEADER+bytes.length),view=new DataView(out.buffer);out.set(MAGIC);view.setUint8(4,1);view.setUint8(5,14);view.setUint8(6,omit?1:0);view.setUint16(8,m.grid[0],true);view.setUint16(10,m.grid[1],true);view.setUint16(12,n,true);view.setUint16(14,neutral,true);view.setUint32(16,v,true);view.setUint32(20,nodes.length*v*2,true);out.set(bytes,HEADER);return out;
+}
+export function decodeNodalFields(bytes,info){const {manifest:m,n,vertices:v,geometryValueCount:count}=info;requireThat(bytes instanceof Uint8Array&&bytes.length>=HEADER+count&&bytes.length<=HEADER+3*count,'Invalid field payload length');const view=new DataView(bytes.buffer,bytes.byteOffset,bytes.byteLength);requireThat(MAGIC.every((x,i)=>bytes[i]===x)&&bytes[4]===1&&bytes[5]===14&&bytes[6]===(m.geometry.neutralOmitted?1:0)&&bytes[7]===0,'Invalid nodal field header');requireThat(view.getUint16(8,true)===m.grid[0]&&view.getUint16(10,true)===m.grid[1]&&view.getUint16(12,true)===n&&view.getUint16(14,true)===m.neutralNode&&view.getUint32(16,true)===v&&view.getUint32(20,true)===count&&bytes.subarray(24,32).every(x=>x===0),'Field cardinality/dimensions mismatch');
+ const base=proceduralQ14(m.grid),out=new Float32Array(n*v*2);let cursor=HEADER;
+ function signed(){let u=0,shift=0,length=0,b;do{requireThat(cursor<bytes.length&&length<3,'Truncated/oversized field varint');b=bytes[cursor++];u+=(b&127)*2**shift;shift+=7;length++;}while(b&128);requireThat(u<=65536&&(length===1||u>=2**(7*(length-1))),'Noncanonical/out-of-range field varint');return (u>>>1)^-(u&1);}
+ const order=[...(m.geometry.neutralOmitted?[]:[m.neutralNode]),...Array.from({length:n},(_,i)=>i).filter(i=>i!==m.neutralNode)];
+ for(const node of order){for(let axis=0;axis<2;axis++){let r=0;for(let j=0;j<v;j++){r+=signed();requireThat(r>=-Q&&r<=Q,'Nodal residual overflow');const k=j*2+axis,q=base[k]+r;requireThat(q>=0&&q<=Q,'Nodal field outside normalized image');out[node*v*2+k]=q/Q;}}if(node===m.neutralNode)for(let j=0;j<v*2;j++)base[j]=out[node*v*2+j]*Q;}
+ if(m.geometry.neutralOmitted)for(let j=0;j<v*2;j++)out[m.neutralNode*v*2+j]=base[j]/Q;
+ requireThat(cursor===bytes.length,'Trailing field payload');return out;
+}

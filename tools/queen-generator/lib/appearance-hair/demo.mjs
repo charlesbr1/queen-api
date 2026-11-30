@@ -1,0 +1,12 @@
+import fs from'node:fs/promises';import path from'node:path';import{parseArgs}from'node:util';import{createServer}from'node:http';import{createHash}from'node:crypto';import{build}from'esbuild';
+import{inspectPortraitHair}from'./inspect.mjs';import{decodePortraitStyle}from'../../../../packages/queen-client/src/appearance/portrait-style.mjs';
+const{values:v}=parseArgs({strict:true,options:{base:{type:'string'},hair:{type:'string'},makeup:{type:'string'},port:{type:'string'},help:{type:'boolean'}}});
+if(v.help){console.log('queen:hair:demo --base BASE.queen --hair CUT.hair [--makeup MAKEUPS.makeup] [--port 8953]');process.exit(0);}
+if(!v.base||!v.hair)throw Error('--base and --hair required');const port=Number(v.port??8953);if(!Number.isSafeInteger(port)||port<1024||port>65535)throw Error('Invalid local port');
+const root=path.resolve(import.meta.dirname,'../../../..'),bytes=await fs.readFile(v.hair),base=await fs.readFile(v.base),inspection=await inspectPortraitHair(bytes),makeup=v.makeup?await fs.readFile(v.makeup):null,sha=b=>createHash('sha256').update(b).digest('hex');
+if(inspection.hair.manifest.baseSha256!==sha(base))throw Error('Hair belongs to another base');
+const variants=makeup?(await decodePortraitStyle(makeup)).variants:[],info={baseSha256:sha(base),hair:{id:inspection.hair.manifest.id,name:inspection.hair.manifest.name,bytes:bytes.length},makeupVariants:variants};
+const bundle=await build({entryPoints:[path.join(import.meta.dirname,'demo/entry.mjs')],absWorkingDir:root,bundle:true,format:'esm',platform:'browser',write:false}),html=await fs.readFile(path.join(import.meta.dirname,'demo/index.html'));
+const routes=new Map([['/',[html,'text/html; charset=utf-8']],['/client.js',[bundle.outputFiles[0].contents,'text/javascript']],['/base.queen',[base,'application/octet-stream']],['/cut.hair',[bytes,'application/octet-stream']],['/info.json',[JSON.stringify(info),'application/json']],['/textures/',[inspection.html,'text/html; charset=utf-8']]]);
+if(makeup)routes.set('/makeup.makeup',[makeup,'application/octet-stream']);for(const r of inspection.rows)routes.set('/textures/'+r.file,[r.image,'image/webp']);
+createServer((req,res)=>{const route=routes.get(new URL(req.url,'http://localhost').pathname);if(!route){res.writeHead(404);return res.end();}res.setHeader('Cache-Control','no-store');res.setHeader('Content-Type',route[1]);res.end(route[0]);}).listen(port,'127.0.0.1',()=>console.log(`http://127.0.0.1:${port}/`));

@@ -1,0 +1,32 @@
+{
+  "name": "queen-api",
+  "version": "1.0.0",
+  "description": "Local avatar generation API, portrait format, and browser renderer",
+  "private": true,
+  "type": "module",
+  "license": "MIT",
+  "engines": {
+    "node": ">=26.8.1 <27"
+  },
+  "workspaces": [
+    "packages/queen-commons",
+    "packages/queen-client",
+    "packages/queen-server"
+  ],
+  "scripts": {
+    "build": "npm run build -w @cercle/queen-commons && npm run build -w @cercle/queen-client && npm run build -w @cercle/queen-server",
+    "test": "npm run build && npm run test:sdk && npm run test:generator",
+    "test:sdk": "npm run test -w @cercle/queen-commons && npm run test -w @cercle/queen-client",
+    "test:generator": "npm --prefix tools/queen-generator test",
+    "generate": "node tools/queen-generator/scripts/generate.mjs",
+    "serve": "node tools/queen-generator/scripts/serve-generator.mjs",
+    "generator:api": "node tools/queen-generator/scripts/serve-generator.mjs",
+    "demo": "node examples/browser/serve.mjs"
+  },
+  "devDependencies": {
+    "@types/node": "26.4.0",
+    "esbuild": "0.28.2",
+    "tsc7": "npm:typescript@7.0.2",
+    "typescript": "6.0.3"
+  }
+}

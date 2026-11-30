@@ -1,0 +1,2 @@
+# Local independent native eyelid measurement; never used for texture synthesis.
+mediapipe==0.10.21

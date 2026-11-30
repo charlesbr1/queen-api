@@ -1,0 +1,9 @@
+{
+  "name": "@queen-local/nodal2d",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "exports": {
+    "./compiler": "./compile-observed-head.mjs"
+  }
+}
